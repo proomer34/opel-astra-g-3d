@@ -1,0 +1,7810 @@
+{
+ "_meta": {
+  "owner": "Ajan E (sistem verisi)",
+  "car": "Opel Astra G Caravan NJOY 2003, Z16XE 1.6 16V, AF13 otomatik, LHD, manuel klima (C60)",
+  "coords": "Blender metre: +X sağ, +Y ileri, +Z yukarı; orijin dingil ortası zeminde (docs/05 §1)",
+  "generated": "2026-10-09",
+  "schema_notes_tr": {
+   "trigger": "{control, states} ya da {condition}; 'also' ek koşullar. Kontak: control='ignition_key', states 0/I/II/III.",
+   "requires.ignition": "any (0+), acc (I+), on (II+), start (III); ignition_min sayısal karşılığı (0-3).",
+   "requires.controls": "Ek kumanda koşulları {control_id: [states]}; controls_apply_to_states varsa yalnız o tetik durumlarında geçerli.",
+   "path": "Artı besleme yolu: akü + → (büyük) sigorta → kontak/röle → anahtar → yük. Eleman anchor adı ya da [x,y,z].",
+   "branches": "Aynı devrede ikinci/üçüncü yük ya da röle bobini kontrol yolu: {from, path, label_tr}.",
+   "ground": "Yükten şaseye ve akü eksisine dönüş yolu.",
+   "fuse": "Ana sigorta {id, box: engine|cabin, rating_a, verified}; fuses = zincirdeki tüm sigortalar.",
+   "verified": "Devrenin bütünü kaynakla doğrulandıysa true. Renkler opelbook Astra G şemalarından (Almanca kısaltma: Bl mavi, Br kahverengi, Ge sarı, Gr gri, Gn yeşil, Ro kırmızı, Sw siyah, Vi mor, Ws beyaz)."
+  },
+  "ground_points_tr": {
+   "E1": "Akü şase barası",
+   "E2": "Motor şase barası",
+   "E3": "Ateşleme bobini gövdesi",
+   "E4": "Ön direk (A sütunu)",
+   "E5": "Direksiyon kolonu",
+   "E6": "Şanzıman tüneli",
+   "E7": "Motor",
+   "E8": "Motor kablo demeti",
+   "E9": "Arka panel",
+   "E10": "Bagaj kapağı",
+   "E11": "Kalorifer"
+  },
+  "terminals_tr": {
+   "30": "Akü sürekli +",
+   "15": "Kontak açık (II, III)",
+   "15A": "Kontak açık, marşta kesilir",
+   "50": "Marş (III)",
+   "31": "Şase",
+   "56/56a/56b": "Far / uzun / kısa",
+   "58": "Park lambası",
+   "87": "Röle çıkışı"
+  },
+  "donanim_notu": "Kullanıcı doğrulaması 09.10.2026: ön sis farı yok; arka camlar manuel. fog_front, window_rl, window_rr devreleri kaldırıldı."
+ },
+ "circuits": [
+  {
+   "id": "starting_control",
+   "name_tr": "Marş kumanda devresi (kontak III → P/N anahtarı → marş otomatiği)",
+   "group": "starting",
+   "trigger": {
+    "control": "ignition_key",
+    "states": [
+     "III"
+    ]
+   },
+   "requires": {
+    "ignition": "start",
+    "ignition_min": 3,
+    "controls": {
+     "gear_selector": [
+      "P",
+      "N"
+     ]
+    }
+   },
+   "path": [
+    "anchor__battery__pos",
+    [
+     -0.45,
+     1.42,
+     0.82
+    ],
+    [
+     -0.56,
+     1.15,
+     0.83
+    ],
+    "anchor__fuse_box_engine__f1",
+    [
+     -0.45,
+     0.82,
+     0.79
+    ],
+    [
+     -0.55,
+     0.62,
+     0.74
+    ],
+    [
+     -0.55,
+     0.42,
+     0.66
+    ],
+    [
+     -0.38,
+     0.34,
+     0.66
+    ],
+    "anchor__ctl_ignition_key__in",
+    "anchor__ctl_ignition_key__out_50",
+    [
+     -0.38,
+     0.34,
+     0.66
+    ],
+    [
+     -0.55,
+     0.42,
+     0.66
+    ],
+    [
+     -0.45,
+     0.82,
+     0.79
+    ],
+    [
+     -0.5,
+     1.1,
+     0.75
+    ],
+    "anchor__selector_switch__conn",
+    [
+     -0.4,
+     1.25,
+     0.5
+    ],
+    "anchor__starter__solenoid"
+   ],
+   "branches": [
+    {
+     "from": "anchor__ctl_gear_selector__out",
+     "path": [
+      "anchor__ctl_gear_selector__out",
+      [
+       0.0,
+       0.4,
+       0.3
+      ],
+      "anchor__selector_cable__cabin_end",
+      [
+       -0.25,
+       0.95,
+       0.45
+      ],
+      "anchor__selector_switch__conn"
+     ],
+     "label_tr": "Mekanik bağlantı: vites kolu → seçici kablosu → şanzımandaki seçici mili ve konum anahtarı (elektrik değil, konum bilgisi)",
+     "kind": "mechanical"
+    }
+   ],
+   "ground": [
+    "anchor__starter__gnd",
+    "anchor__engine__gnd_strap",
+    "anchor__body__gnd_e1",
+    "anchor__battery__neg"
+   ],
+   "fuse": {
+    "id": "F1",
+    "box": "engine",
+    "rating_a": 60,
+    "verified": true,
+    "note_tr": "F1 motor bölmesi 60 A: kontak anahtarının 30 beslemesi (şema 2)"
+   },
+   "fuses": [
+    {
+     "id": "F1",
+     "box": "engine",
+     "rating_a": 60,
+     "verified": true,
+     "note_tr": "F1 motor bölmesi 60 A: kontak anahtarının 30 beslemesi (şema 2)"
+    }
+   ],
+   "relay": null,
+   "wire_colors": [
+    "Sw (siyah): akü + → F1 → kontak 30",
+    "Sw/Ro (siyah/kırmızı): kontak 50 → şanzıman seçici konum anahtarı (151) pim 6 (Sw/Ge)",
+    "Sw/Ro: seçici anahtar pim 10 → marş otomatiği terminal 50",
+    "Br (kahverengi): akü − → E1 şase"
+   ],
+   "loads": [
+    "starter_solenoid"
+   ],
+   "aciklama_tr": "Anahtar III'e çevrilince kontak anahtarının 50 ucu enerjilenir. Otomatik şanzımanda bu sinyal doğrudan marşa gitmez: önce şanzıman gövdesindeki seçici konum (marş kilidi) anahtarından geçer. Kol yalnızca P veya N'deyse anahtar kapalıdır ve akım marş otomatiğinin (solenoid) 50 ucuna ulaşır; otomatik çeker, pinyonu volana iter ve ana kontakları kapatır. D, R, 3, 2, 1'de devre açıktır, marş hiç dönmez.",
+   "sources": [
+    "opelbook Astra G elektrik şeması 2 (Marş ve şarj), https://www.opelbook.ru/img/astra/1848.jpg",
+    "opelbook Astra G elektrik şeması 17 (Klima + otomatik şanzıman), https://www.opelbook.ru/img/astra/1861.jpg",
+    "opelbook transmission/automatic 'Şanzıman kumanda anahtarları': marş/geri vites kilit anahtarı şanzıman gövdesinde, marşa yalnız P/N'de izin verir, R'de geri vites lambasını yakar"
+   ],
+   "verified": true,
+   "notes_tr": [
+    "Şema 17'deki 154 numaralı 'marş rölesi' etiketi konum listesinde var ama çizimde 50 hattı doğrudan 151 → marş gidiyor; ayrı röle yok kabul edildi.",
+    "Kablo renkleri X16XEL/Astra G genel şemasından; Z16XE+AF13'te aynı olması beklenir ama araç üzerinde doğrulanmadı."
+   ]
+  },
+  {
+   "id": "starter_motor_main",
+   "name_tr": "Marş motoru ana akımı (akü → marş 30)",
+   "group": "starting",
+   "trigger": {
+    "control": "ignition_key",
+    "states": [
+     "III"
+    ],
+    "condition": "cranking"
+   },
+   "requires": {
+    "ignition": "start",
+    "ignition_min": 3,
+    "controls": {
+     "gear_selector": [
+      "P",
+      "N"
+     ]
+    }
+   },
+   "path": [
+    "anchor__battery__pos",
+    [
+     -0.5,
+     1.45,
+     0.6
+    ],
+    [
+     -0.35,
+     1.3,
+     0.42
+    ],
+    [
+     -0.22,
+     1.2,
+     0.36
+    ],
+    "anchor__starter__b_plus"
+   ],
+   "branches": [],
+   "ground": [
+    "anchor__starter__gnd",
+    "anchor__engine__gnd_strap",
+    "anchor__body__gnd_e1",
+    "anchor__battery__neg"
+   ],
+   "fuse": null,
+   "fuses": [],
+   "relay": null,
+   "wire_colors": [
+    "Sw (siyah, kalın, sigortasız): akü + → marş terminal 30"
+   ],
+   "loads": [
+    "starter_motor"
+   ],
+   "aciklama_tr": "Otomatik çekince akünün kalın artı kablosu doğrudan marş motorunun bobinlerine bağlanır (sigorta yok, 100-200 A mertebesi). Marş, volanı/tork konvertörü tahrik plakasını çevirir; krank yaklaşık 200-300 dev/dk döner. Akım motor gövdesi ve şase örgüsü üzerinden akü eksisine döner.",
+   "sources": [
+    "opelbook Astra G elektrik şeması 2 (Marş ve şarj), https://www.opelbook.ru/img/astra/1848.jpg"
+   ],
+   "verified": true,
+   "notes_tr": [
+    "Marş akımı ve krank devri tipik değerdir, doğrulanmadı."
+   ]
+  },
+  {
+   "id": "charging",
+   "name_tr": "Şarj devresi (alternatör B+ → akü)",
+   "group": "charging",
+   "trigger": {
+    "condition": "engine_running"
+   },
+   "requires": {
+    "ignition": "on",
+    "ignition_min": 2
+   },
+   "path": [
+    "anchor__alternator__b_plus",
+    [
+     0.3,
+     1.55,
+     0.32
+    ],
+    [
+     0.05,
+     1.45,
+     0.25
+    ],
+    [
+     -0.12,
+     1.25,
+     0.3
+    ],
+    "anchor__starter__b_plus",
+    [
+     -0.22,
+     1.2,
+     0.36
+    ],
+    [
+     -0.35,
+     1.3,
+     0.42
+    ],
+    [
+     -0.5,
+     1.45,
+     0.6
+    ],
+    "anchor__battery__pos"
+   ],
+   "branches": [],
+   "ground": [
+    "anchor__battery__neg",
+    "anchor__body__gnd_e1",
+    "anchor__engine__gnd_strap",
+    [
+     0.3,
+     1.6,
+     0.35
+    ]
+   ],
+   "fuse": null,
+   "fuses": [],
+   "relay": null,
+   "wire_colors": [
+    "Sw (siyah, kalın): alternatör B+ → marş 30 / akü +"
+   ],
+   "loads": [
+    "battery"
+   ],
+   "aciklama_tr": "Motor çalışınca kayışla dönen alternatör 13-14 V üretir. Akım B+ ucundan marş motorunun 30 terminali üzerinden akünün artı kutbuna gider; aküyü doldurur ve tüm tüketicileri besler. Dahili regülatör voltajı yaklaşık 14 V'ta tutar.",
+   "sources": [
+    "opelbook Astra G elektrik şeması 2 (Marş ve şarj), https://www.opelbook.ru/img/astra/1848.jpg",
+    "opelbook power/starter 'Şarj sistemi kontrolü': çalışırken 13-14 V"
+   ],
+   "verified": true,
+   "notes_tr": [
+    "Alternatörden çıkan kalın kablonun marş 30'a mı yoksa doğrudan aküye mi bağlandığı araçta doğrulanmadı; şemada aynı Sw hattındalar."
+   ]
+  },
+  {
+   "id": "charge_telltale",
+   "name_tr": "Şarj ikaz lambası",
+   "group": "charging",
+   "trigger": {
+    "control": "ignition_key",
+    "states": [
+     "II",
+     "III"
+    ]
+   },
+   "requires": {
+    "ignition": "on",
+    "ignition_min": 2,
+    "engine_running": false
+   },
+   "path": [
+    "anchor__battery__pos",
+    [
+     -0.45,
+     1.42,
+     0.82
+    ],
+    [
+     -0.56,
+     1.15,
+     0.83
+    ],
+    "anchor__fuse_box_engine__f1",
+    [
+     -0.45,
+     0.82,
+     0.79
+    ],
+    [
+     -0.55,
+     0.62,
+     0.74
+    ],
+    [
+     -0.55,
+     0.42,
+     0.66
+    ],
+    [
+     -0.38,
+     0.34,
+     0.66
+    ],
+    "anchor__ctl_ignition_key__in",
+    "anchor__ctl_ignition_key__out",
+    [
+     -0.38,
+     0.34,
+     0.66
+    ],
+    [
+     -0.55,
+     0.42,
+     0.66
+    ],
+    "anchor__fuse_box_cabin__f13",
+    [
+     -0.55,
+     0.5,
+     0.78
+    ],
+    "anchor__instrument_cluster__conn",
+    [
+     -0.45,
+     0.7,
+     0.7
+    ],
+    [
+     -0.45,
+     0.82,
+     0.79
+    ],
+    [
+     -0.3,
+     1.4,
+     0.7
+    ],
+    [
+     0.2,
+     1.6,
+     0.5
+    ],
+    "anchor__alternator__d_plus"
+   ],
+   "branches": [],
+   "ground": [
+    "anchor__alternator__d_plus",
+    [
+     0.3,
+     1.6,
+     0.35
+    ],
+    "anchor__engine__gnd_strap",
+    "anchor__body__gnd_e1",
+    "anchor__battery__neg"
+   ],
+   "fuse": {
+    "id": "F13",
+    "box": "cabin",
+    "rating_a": 7.5,
+    "verified": true,
+    "note_tr": "Şemada F13 → gösterge kl.15 beslemesi. Kılavuz tablosunda F13 'ekran 7,5 A'."
+   },
+   "fuses": [
+    {
+     "id": "F13",
+     "box": "cabin",
+     "rating_a": 7.5,
+     "verified": true,
+     "note_tr": "Şemada F13 → gösterge kl.15 beslemesi. Kılavuz tablosunda F13 'ekran 7,5 A'."
+    }
+   ],
+   "relay": null,
+   "wire_colors": [
+    "Sw: kl.15 → F13 → gösterge pim 22",
+    "Bl/Ws (mavi/beyaz): gösterge pim 16 (şarj lambası) → alternatör D+/L"
+   ],
+   "loads": [
+    "lamp_charge"
+   ],
+   "aciklama_tr": "Kontak II'de akım F13 üzerinden göstergeye gelir; şarj lambasının diğer ucu Bl/Ws kabloyla alternatörün D+ (L) ucuna bağlıdır. Motor dururken alternatör bu ucu şaseye çeker, lamba yanar; bu küçük akım aynı zamanda alternatörü uyarır. Motor çalışıp alternatör voltaj üretince D+ ucu da ~14 V olur, lambanın iki ucu eşitlenir ve lamba söner.",
+   "sources": [
+    "opelbook Astra G elektrik şeması 2 (Marş ve şarj), https://www.opelbook.ru/img/astra/1848.jpg",
+    "opelbook Astra G elektrik şeması 20 (Gösterge paneli), https://www.opelbook.ru/img/astra/1864.jpg"
+   ],
+   "verified": true,
+   "notes_tr": [
+    "Motor çalışınca alternatör D+ gerilimi lambanın iki ucunu eşitler, lamba söner (requires.engine_running=false)."
+   ]
+  },
+  {
+   "id": "ecu_power",
+   "name_tr": "Motor beyni (ECU) beslemesi",
+   "group": "engine_management",
+   "trigger": {
+    "control": "ignition_key",
+    "states": [
+     "II",
+     "III"
+    ]
+   },
+   "requires": {
+    "ignition": "on",
+    "ignition_min": 2
+   },
+   "path": [
+    "anchor__battery__pos",
+    [
+     -0.45,
+     1.42,
+     0.82
+    ],
+    [
+     -0.56,
+     1.15,
+     0.83
+    ],
+    "anchor__fuse_box_engine__f1",
+    [
+     -0.45,
+     0.82,
+     0.79
+    ],
+    [
+     -0.55,
+     0.62,
+     0.74
+    ],
+    [
+     -0.55,
+     0.42,
+     0.66
+    ],
+    [
+     -0.38,
+     0.34,
+     0.66
+    ],
+    "anchor__ctl_ignition_key__in",
+    "anchor__ctl_ignition_key__out",
+    [
+     -0.38,
+     0.34,
+     0.66
+    ],
+    [
+     -0.55,
+     0.42,
+     0.66
+    ],
+    [
+     -0.55,
+     0.62,
+     0.74
+    ],
+    [
+     -0.45,
+     0.82,
+     0.79
+    ],
+    [
+     -0.5,
+     1.0,
+     0.8
+    ],
+    [
+     -0.4,
+     0.98,
+     0.8
+    ],
+    [
+     -0.2,
+     1.06,
+     0.8
+    ],
+    "anchor__ecu__conn"
+   ],
+   "branches": [
+    {
+     "from": "anchor__battery__pos",
+     "path": [
+      "anchor__battery__pos",
+      [
+       -0.45,
+       1.42,
+       0.82
+      ],
+      [
+       -0.56,
+       1.15,
+       0.83
+      ],
+      "anchor__fuse_box_engine__f2",
+      [
+       -0.3,
+       1.0,
+       0.8
+      ],
+      "anchor__ecu__conn"
+     ],
+     "label_tr": "Sürekli + (Sw/Ro → Ro, F2): hafıza ve adaptasyon değerleri"
+    }
+   ],
+   "ground": [
+    "anchor__ecu__conn",
+    "anchor__engine__gnd_e2",
+    "anchor__engine__gnd_strap",
+    "anchor__body__gnd_e1",
+    "anchor__battery__neg"
+   ],
+   "fuse": {
+    "id": "F2",
+    "box": "engine",
+    "rating_a": 60,
+    "verified": false,
+    "note_tr": "Şema 3'te ECU'nun Ro beslemesi F2'den (Sw/Ro). Z16XE için doğrulanmadı."
+   },
+   "fuses": [
+    {
+     "id": "F1",
+     "box": "engine",
+     "rating_a": 60,
+     "verified": true
+    },
+    {
+     "id": "F2",
+     "box": "engine",
+     "rating_a": 60,
+     "verified": false
+    }
+   ],
+   "relay": null,
+   "wire_colors": [
+    "Sw: kl.15 → ECU 1/31 (X16XEL)",
+    "Ro (kırmızı): F2 → ECU 1/3 ve 1/18 (sürekli)",
+    "Br: ECU şase → E3/E2"
+   ],
+   "loads": [
+    "ecu"
+   ],
+   "aciklama_tr": "Motor beyni iki besleme alır: kalıcı artı (F2, hafızayı tutar) ve kontak artısı (kl.15). Kontak II'de ECU açılır, sensörleri okur, yakıt pompasını kısa süre çalıştırır ve gaz kelebeği motorunu test eder. Bütün bujiler, enjektörler ve pompa rölesi bu beyin tarafından şaseye çekilerek (negatif anahtarlama) kumanda edilir.",
+   "sources": [
+    "opelbook Astra G elektrik şeması 3 (Motor yönetimi X14XE/X16XEL (Multec-S)), https://www.opelbook.ru/img/astra/1847_1.jpg",
+    "web araması (ebay/forum): Astra G 2002 Z16XE ECU = Delphi HSFI 2.1 (Multec-S ailesi)"
+   ],
+   "verified": false,
+   "notes_tr": [
+    "Kaynak şema X14XE/X16XEL (Multec-S) içindir. Z16XE'de ECU Delphi HSFI-2.1 (Multec-S ailesi) ve elektronik gaz kelebeği vardır; pim numaraları farklıdır. ECU'nun araçtaki yeri doğrulanmadı."
+   ]
+  },
+  {
+   "id": "fuel_pump",
+   "name_tr": "Yakıt pompası rölesi ve pompa",
+   "group": "fuel",
+   "trigger": {
+    "control": "ignition_key",
+    "states": [
+     "II",
+     "III"
+    ],
+    "condition": "fuel_pump_running"
+   },
+   "requires": {
+    "ignition": "on",
+    "ignition_min": 2
+   },
+   "path": [
+    "anchor__battery__pos",
+    [
+     -0.45,
+     1.42,
+     0.82
+    ],
+    [
+     -0.56,
+     1.15,
+     0.83
+    ],
+    "anchor__fuse_box_engine__f6",
+    "anchor__relay_box__fuel_pump_relay",
+    [
+     -0.45,
+     0.82,
+     0.79
+    ],
+    [
+     -0.7,
+     0.4,
+     0.32
+    ],
+    [
+     -0.71,
+     -0.6,
+     0.3
+    ],
+    [
+     -0.2,
+     -0.85,
+     0.42
+    ],
+    "anchor__fuel_tank__pump_conn"
+   ],
+   "branches": [
+    {
+     "from": "anchor__ctl_ignition_key__out",
+     "path": [
+      "anchor__ctl_ignition_key__out",
+      [
+       -0.38,
+       0.34,
+       0.66
+      ],
+      [
+       -0.55,
+       0.42,
+       0.66
+      ],
+      [
+       -0.55,
+       0.62,
+       0.74
+      ],
+      [
+       -0.45,
+       0.82,
+       0.79
+      ],
+      [
+       -0.5,
+       1.0,
+       0.8
+      ],
+      "anchor__relay_box__fuel_pump_relay",
+      [
+       -0.35,
+       1.0,
+       0.8
+      ],
+      "anchor__ecu__conn"
+     ],
+     "label_tr": "Röle bobini: kl.15 (Sw) → röle 86 → röle 85 → Br/Gn → ECU (ECU şaseye çekince röle çeker)"
+    }
+   ],
+   "ground": [
+    "anchor__fuel_tank__pump_conn",
+    [
+     -0.2,
+     -0.85,
+     0.42
+    ],
+    [
+     -0.71,
+     -0.6,
+     0.3
+    ],
+    [
+     -0.7,
+     0.4,
+     0.32
+    ],
+    "anchor__body__gnd_e4"
+   ],
+   "fuse": {
+    "id": "F6",
+    "box": "engine",
+    "rating_a": 20,
+    "verified": false,
+    "note_tr": "Şema 3: pompa rölesi 30 ucu F6'dan (Sw). Motor bölmesi tablosu F6 = 20 A."
+   },
+   "fuses": [
+    {
+     "id": "F6",
+     "box": "engine",
+     "rating_a": 20,
+     "verified": false,
+     "note_tr": "Şema 3: pompa rölesi 30 ucu F6'dan (Sw). Motor bölmesi tablosu F6 = 20 A."
+    }
+   ],
+   "relay": {
+    "id": "fuel_pump_relay",
+    "location_tr": "Motor bölmesi röle kutusu, sol dodik yanı (opelbook: macenta renkli röle)",
+    "pins": {
+     "30": "F6 (Sw)",
+     "86": "kl.15 (Sw)",
+     "85": "ECU (Br/Gn) şaseye çeker",
+     "87": "Ro/Bl → pompa, enjektörler, kanister valfi, lambda ısıtıcı"
+    },
+    "verified": false
+   },
+   "wire_colors": [
+    "Sw: F6 → röle 30",
+    "Sw: kl.15 → röle 86",
+    "Br/Gn (kahve/yeşil): röle 85 → ECU 1/26 (X16XEL)",
+    "Ro/Bl (kırmızı/mavi): röle 87 → yakıt pompası",
+    "Br: pompa şasesi → E4"
+   ],
+   "loads": [
+    "fuel_pump"
+   ],
+   "aciklama_tr": "Kontak II'de ECU pompa rölesinin bobinini yaklaşık 2 saniye şaseye çeker: röle kapanır, F6 sigortasından gelen akım Ro/Bl kabloyla arka koltuk altındaki depo içi pompaya gider ve hatta basınç oluşturur (ön basınç). Motor dönmüyorsa ECU röleyi bırakır. Marşta ve motor çalışırken krank sinyali geldikçe röle sürekli çekili kalır; motor durursa ~1 saniye içinde kesilir (güvenlik).",
+   "sources": [
+    "opelbook Astra G elektrik şeması 3 (Motor yönetimi X14XE/X16XEL (Multec-S)), https://www.opelbook.ru/img/astra/1847_1.jpg",
+    "opelbook power/fuel 'Yakıt sistemi basıncını boşaltma': kontak kapandıktan sonra basınç bir süre kalır; pompa rölesi (macenta) sol dodik yanındaki blokta",
+    "opelbook power/fuel 'Yakıt pompası sökme': pompa depoda, arka koltuk altındaki kapaktan erişilir"
+   ],
+   "verified": false,
+   "notes_tr": [
+    "Ön basınç süresi (2 s) tipik Opel değeridir, Z16XE için kaynakla doğrulanmadı.",
+    "Z16XE'de röle 87 çıkışının enjektörleri de beslediği X16XEL şemasından çıkarım; doğrulanmadı."
+   ],
+   "timing": {
+    "prime_s": 2.0,
+    "prime_verified": false,
+    "runs_when": [
+     "cranking",
+     "engine_running"
+    ],
+    "stops_s_after_stall": 1.0
+   }
+  },
+  {
+   "id": "injectors",
+   "name_tr": "Enjektörler (sıralı püskürtme)",
+   "group": "fuel",
+   "trigger": {
+    "condition": "engine_running",
+    "also": [
+     "cranking"
+    ]
+   },
+   "requires": {
+    "ignition": "on",
+    "ignition_min": 2
+   },
+   "path": [
+    "anchor__battery__pos",
+    [
+     -0.45,
+     1.42,
+     0.82
+    ],
+    [
+     -0.56,
+     1.15,
+     0.83
+    ],
+    "anchor__fuse_box_engine__f6",
+    "anchor__relay_box__fuel_pump_relay",
+    [
+     -0.4,
+     0.98,
+     0.8
+    ],
+    [
+     -0.2,
+     1.06,
+     0.8
+    ],
+    [
+     0.0,
+     1.1,
+     0.79
+    ],
+    [
+     -0.11,
+     1.15,
+     0.77
+    ],
+    "anchor__injector_4__conn"
+   ],
+   "branches": [
+    {
+     "from": [
+      -0.11,
+      1.15,
+      0.77
+     ],
+     "path": [
+      [
+       -0.11,
+       1.15,
+       0.77
+      ],
+      "anchor__injector_1__conn",
+      "anchor__injector_1__tip"
+     ],
+     "label_tr": "1. silindir enjektörü"
+    },
+    {
+     "from": [
+      -0.11,
+      1.15,
+      0.77
+     ],
+     "path": [
+      [
+       -0.11,
+       1.15,
+       0.77
+      ],
+      "anchor__injector_2__conn",
+      "anchor__injector_2__tip"
+     ],
+     "label_tr": "2. silindir enjektörü"
+    },
+    {
+     "from": [
+      -0.11,
+      1.15,
+      0.77
+     ],
+     "path": [
+      [
+       -0.11,
+       1.15,
+       0.77
+      ],
+      "anchor__injector_3__conn",
+      "anchor__injector_3__tip"
+     ],
+     "label_tr": "3. silindir enjektörü"
+    },
+    {
+     "from": [
+      -0.11,
+      1.15,
+      0.77
+     ],
+     "path": [
+      [
+       -0.11,
+       1.15,
+       0.77
+      ],
+      "anchor__injector_4__conn",
+      "anchor__injector_4__tip"
+     ],
+     "label_tr": "4. silindir enjektörü"
+    }
+   ],
+   "ground": [
+    "anchor__injector_1__conn",
+    [
+     0.1,
+     1.12,
+     0.74
+    ],
+    "anchor__ecu__conn",
+    "anchor__engine__gnd_e2"
+   ],
+   "fuse": {
+    "id": "F6",
+    "box": "engine",
+    "rating_a": 20,
+    "verified": false
+   },
+   "fuses": [
+    {
+     "id": "F6",
+     "box": "engine",
+     "rating_a": 20,
+     "verified": false
+    }
+   ],
+   "relay": {
+    "id": "fuel_pump_relay",
+    "verified": false
+   },
+   "wire_colors": [
+    "Ro/Bl: röle 87 → enjektör pim 1 (dört enjektör ortak)",
+    "Br/Ro, Br/Ws, Br/Sw, Br/Gn: enjektör pim 2 → ECU 2/8, 2/9, 2/24, 2/25 (X16XEL; hangi rengin hangi silindire gittiği şemada okunamadı)"
+   ],
+   "loads": [
+    "injector_1",
+    "injector_2",
+    "injector_3",
+    "injector_4"
+   ],
+   "aciklama_tr": "Dört enjektörün artı ucu pompa rölesinden ortak beslenir. ECU her enjektörün eksi ucunu ayrı kabloyla, o silindirin emme supabı açılmadan hemen önce birkaç milisaniye (rölantide ~3,2 ms) şaseye çeker: bobin iğneyi kaldırır, 3,8 bar civarındaki benzin emme kanalına ve supabın arkasına püskürür. Sıra ateşleme sırasıyla aynıdır: 1-3-4-2.",
+   "sources": [
+    "opelbook Astra G elektrik şeması 3 (Motor yönetimi X14XE/X16XEL (Multec-S)), https://www.opelbook.ru/img/astra/1847_1.jpg",
+    "opelbook power/fuel teknik veriler, img/astra_1197.jpg (Multec-S çok noktalı, pompa depoda, 1.6 rölanti teşhis değerleri)"
+   ],
+   "verified": false,
+   "notes_tr": [
+    "Z16XE'de kam mili sensörü olduğu için sıralı püskürtme yapıldığı varsayıldı (opelbook Multec-S yapısında kam sensörü var). Doğrulanmadı."
+   ],
+   "sequence": {
+    "order": [
+     1,
+     3,
+     4,
+     2
+    ],
+    "mode": "sequential",
+    "mode_verified": false,
+    "idle_pulse_ms": 3.2,
+    "idle_pulse_source": "opelbook power/fuel teknik veriler, img/astra_1197.jpg (Multec-S çok noktalı, pompa depoda, 1.6 rölanti teşhis değerleri) (X16XEL 1.6 rölanti, 3,2 ms)"
+   }
+  },
+  {
+   "id": "ignition",
+   "name_tr": "Ateşleme (ECU → DIS kaseti → bujiler)",
+   "group": "ignition",
+   "trigger": {
+    "condition": "engine_running",
+    "also": [
+     "cranking"
+    ]
+   },
+   "requires": {
+    "ignition": "on",
+    "ignition_min": 2
+   },
+   "path": [
+    "anchor__battery__pos",
+    [
+     -0.45,
+     1.42,
+     0.82
+    ],
+    [
+     -0.56,
+     1.15,
+     0.83
+    ],
+    "anchor__fuse_box_engine__f1",
+    [
+     -0.45,
+     0.82,
+     0.79
+    ],
+    [
+     -0.55,
+     0.62,
+     0.74
+    ],
+    [
+     -0.55,
+     0.42,
+     0.66
+    ],
+    [
+     -0.38,
+     0.34,
+     0.66
+    ],
+    "anchor__ctl_ignition_key__in",
+    "anchor__ctl_ignition_key__out",
+    [
+     -0.38,
+     0.34,
+     0.66
+    ],
+    [
+     -0.55,
+     0.42,
+     0.66
+    ],
+    [
+     -0.55,
+     0.62,
+     0.74
+    ],
+    [
+     -0.45,
+     0.82,
+     0.79
+    ],
+    [
+     -0.5,
+     1.0,
+     0.8
+    ],
+    [
+     -0.4,
+     0.98,
+     0.8
+    ],
+    [
+     -0.2,
+     1.06,
+     0.8
+    ],
+    [
+     0.0,
+     1.1,
+     0.79
+    ],
+    [
+     0.0,
+     1.1,
+     0.8
+    ],
+    [
+     0.25,
+     1.25,
+     0.88
+    ],
+    "anchor__ignition_module__conn"
+   ],
+   "branches": [
+    {
+     "from": "anchor__ignition_module__conn",
+     "path": [
+      "anchor__ignition_module__conn",
+      [
+       0.2,
+       1.38,
+       0.88
+      ],
+      "anchor__spark_plug_1__tip"
+     ],
+     "label_tr": "1. silindir bujisi"
+    },
+    {
+     "from": "anchor__ignition_module__conn",
+     "path": [
+      "anchor__ignition_module__conn",
+      [
+       0.028,
+       1.38,
+       0.88
+      ],
+      "anchor__spark_plug_3__tip"
+     ],
+     "label_tr": "3. silindir bujisi"
+    },
+    {
+     "from": "anchor__ignition_module__conn",
+     "path": [
+      "anchor__ignition_module__conn",
+      [
+       -0.058,
+       1.38,
+       0.88
+      ],
+      "anchor__spark_plug_4__tip"
+     ],
+     "label_tr": "4. silindir bujisi"
+    },
+    {
+     "from": "anchor__ignition_module__conn",
+     "path": [
+      "anchor__ignition_module__conn",
+      [
+       0.114,
+       1.38,
+       0.88
+      ],
+      "anchor__spark_plug_2__tip"
+     ],
+     "label_tr": "2. silindir bujisi"
+    },
+    {
+     "from": "anchor__ecu__conn",
+     "path": [
+      "anchor__ecu__conn",
+      [
+       0.0,
+       1.1,
+       0.8
+      ],
+      [
+       0.25,
+       1.25,
+       0.88
+      ],
+      "anchor__ignition_module__conn"
+     ],
+     "label_tr": "ECU tetik sinyalleri (Sw/Ge, Sw/Ws, Sw/Ro, Sw/Bl)"
+    }
+   ],
+   "ground": [
+    "anchor__ignition_module__conn",
+    "anchor__ignition_module__gnd_e3",
+    "anchor__engine__gnd_e2"
+   ],
+   "fuse": {
+    "id": "F1",
+    "box": "engine",
+    "rating_a": 60,
+    "verified": true
+   },
+   "fuses": [
+    {
+     "id": "F1",
+     "box": "engine",
+     "rating_a": 60,
+     "verified": true
+    }
+   ],
+   "relay": null,
+   "wire_colors": [
+    "Sw: kl.15 → ateşleme modülü besleme (F)",
+    "Sw/Ge, Sw/Ws, Sw/Ro, Sw/Bl: ECU 2/16, 2/1, 2/2 … → modül A-D (X16XEL şeması)",
+    "Br: modül şasesi → E3 (bobin gövdesi)"
+   ],
+   "loads": [
+    "spark_plug_1",
+    "spark_plug_3",
+    "spark_plug_4",
+    "spark_plug_2"
+   ],
+   "aciklama_tr": "Bujilerin üstüne oturan uzun siyah kaset (DIS) kontak artısıyla beslenir. ECU krank sensöründen pistonun yerini bilir ve her silindir sıkıştırma sonuna gelmeden ~5-8° önce ilgili bobinin primer akımını keser. Bobin 20-30 kV üretir, kıvılcım bujiden atlar. Sıra 1-3-4-2'dir; 1. silindir triger kayışı (sağ) tarafındadır.",
+   "sources": [
+    "opelbook Astra G elektrik şeması 3 (Motor yönetimi X14XE/X16XEL (Multec-S)), https://www.opelbook.ru/img/astra/1847_1.jpg",
+    "opelbook power/ignition teknik veriler, img/astra_1318.jpg (distribütörsüz, ateşleme sırası 1-3-4-2, 1. silindir triger kayışı tarafında)",
+    "opelbook power/ignition genel bilgi (1.4/1.6/1.8: tek gövdede 4 bobin, doğrudan bujilerin üstünde)",
+    "docs/02-foto-analiz-raporu.md (ateşleme kaseti 2020'de değişti)"
+   ],
+   "verified": false,
+   "notes_tr": [
+    "opelbook 1.6 DOHC için '4 bobin tek gövdede' diyor; birçok forum Z16XE kasetini 2 bobinli (1+4, 2+3 boşa kıvılcım) olarak tanımlıyor. Kesin değil; simülasyon her silindirde sıkıştırma sonunda çakma gösterir."
+   ],
+   "sequence": {
+    "firing_order": [
+     1,
+     3,
+     4,
+     2
+    ],
+    "firing_order_verified": true,
+    "firing_order_source": "opelbook power/ignition teknik veriler, img/astra_1318.jpg (distribütörsüz, ateşleme sırası 1-3-4-2, 1. silindir triger kayışı tarafında)",
+    "idle_advance_deg_btdc": [
+     5,
+     8
+    ],
+    "idle_advance_source": "opelbook power/fuel teknik veriler, img/astra_1197.jpg (Multec-S çok noktalı, pompa depoda, 1.6 rölanti teşhis değerleri)",
+    "wasted_spark_pairs": [
+     [
+      1,
+      4
+     ],
+     [
+      2,
+      3
+     ]
+    ],
+    "wasted_spark_verified": false
+   }
+  },
+  {
+   "id": "throttle_actuator",
+   "name_tr": "Elektronik gaz kelebeği (drive-by-wire)",
+   "group": "engine_management",
+   "trigger": {
+    "control": "ignition_key",
+    "states": [
+     "II",
+     "III"
+    ]
+   },
+   "requires": {
+    "ignition": "on",
+    "ignition_min": 2
+   },
+   "path": [
+    "anchor__ecu__conn",
+    [
+     0.05,
+     1.08,
+     0.7
+    ],
+    "anchor__throttle_body__conn"
+   ],
+   "branches": [],
+   "ground": [
+    "anchor__throttle_body__conn",
+    "anchor__ecu__conn"
+   ],
+   "fuse": null,
+   "fuses": [],
+   "relay": null,
+   "wire_colors": [
+    "?"
+   ],
+   "loads": [
+    "throttle_body_motor"
+   ],
+   "aciklama_tr": "Z16XE'de gaz pedalı kabloyla değil sensörle çalışır. ECU pedal sensörünü okur ve gaz kelebeği gövdesindeki küçük motoru sürer; rölantide kelebeği hafif açarak devri ~830 dev/dk'da tutar (ayrı rölanti valfi yoktur).",
+   "sources": [
+    "forum (vauxhallownersnetwork / astraownersnetwork özetleri, web araması 2026-10): Z16XE elektronik gaz kelebeği (drive-by-wire), ayrı rölanti valfi yok"
+   ],
+   "verified": false,
+   "notes_tr": [
+    "Yalnızca forum kaynaklı. opelbook şeması (X16XEL) step motorlu rölanti valfi gösterir; Z16XE'de farklıdır."
+   ]
+  },
+  {
+   "id": "cooling_fan_low",
+   "name_tr": "Radyatör fanı – düşük hız",
+   "group": "cooling",
+   "trigger": {
+    "condition": "fan_on",
+    "fan_speed": "low"
+   },
+   "requires": {
+    "ignition": "on",
+    "ignition_min": 2
+   },
+   "path": [
+    "anchor__battery__pos",
+    [
+     -0.45,
+     1.42,
+     0.82
+    ],
+    [
+     -0.56,
+     1.15,
+     0.83
+    ],
+    "anchor__fuse_box_engine__f8",
+    [
+     -0.45,
+     1.15,
+     0.8
+    ],
+    [
+     -0.66,
+     1.7,
+     0.6
+    ],
+    [
+     -0.62,
+     2.0,
+     0.45
+    ],
+    "anchor__fan_control_unit__conn",
+    [
+     -0.3,
+     1.9,
+     0.5
+    ],
+    "anchor__radiator_fan__motor"
+   ],
+   "branches": [
+    {
+     "from": "anchor__ecu__conn",
+     "path": [
+      "anchor__ecu__conn",
+      [
+       -0.4,
+       1.1,
+       0.7
+      ],
+      [
+       -0.55,
+       1.4,
+       0.7
+      ],
+      "anchor__fan_control_unit__conn"
+     ],
+     "label_tr": "ECU fan isteği (Br/Gn, Br/Vi) → fan kontrol ünitesi"
+    },
+    {
+     "from": "anchor__ctl_ignition_key__out",
+     "path": [
+      "anchor__ctl_ignition_key__out",
+      [
+       -0.38,
+       0.34,
+       0.66
+      ],
+      [
+       -0.55,
+       0.42,
+       0.66
+      ],
+      "anchor__fuse_box_cabin__f40",
+      [
+       -0.55,
+       0.62,
+       0.74
+      ],
+      [
+       -0.45,
+       0.82,
+       0.79
+      ],
+      [
+       -0.5,
+       1.0,
+       0.8
+      ],
+      [
+       -0.45,
+       1.15,
+       0.8
+      ],
+      [
+       -0.66,
+       1.7,
+       0.6
+      ],
+      [
+       -0.62,
+       2.0,
+       0.45
+      ],
+      "anchor__fan_control_unit__conn"
+     ],
+     "label_tr": "Kontrol ünitesi kl.15 beslemesi (F39/F40)"
+    }
+   ],
+   "ground": [
+    "anchor__radiator_fan__gnd",
+    "anchor__body__gnd_e8"
+   ],
+   "fuse": {
+    "id": "F8",
+    "box": "engine",
+    "rating_a": 40,
+    "verified": false,
+    "note_tr": "Klimalı araçta fan gücü F8 40 A (tablo: 'F8 40A klimalı/X20XEV'). Şema 10: fan kontrol ünitesine F1, F2, F4, F8 hatları."
+   },
+   "fuses": [
+    {
+     "id": "F8",
+     "box": "engine",
+     "rating_a": 40,
+     "verified": false
+    },
+    {
+     "id": "F39",
+     "box": "cabin",
+     "rating_a": 7.5,
+     "verified": true
+    },
+    {
+     "id": "F40",
+     "box": "cabin",
+     "rating_a": 7.5,
+     "verified": true
+    },
+    {
+     "id": "F35",
+     "box": "cabin",
+     "rating_a": 10,
+     "verified": true
+    }
+   ],
+   "relay": {
+    "id": "fan_control_unit",
+    "location_tr": "Sol ön, tampon arkası (opelbook)",
+    "verified": true
+   },
+   "wire_colors": [
+    "Ro/Ws, Ro/Ge (kırmızı/beyaz, kırmızı/sarı): kontrol ünitesi → fan motorları",
+    "Br/Ws, Br/Gn, Br/Vi: ECU ↔ kontrol ünitesi",
+    "Br: fan şasesi → E11/E8"
+   ],
+   "loads": [
+    "radiator_fan"
+   ],
+   "aciklama_tr": "Soğutma sıvısı sıcaklığını ECU okur (~100 °C) ve sol ön tamponun arkasındaki fan kontrol ünitesine istek gönderir. Ünitedeki röleler motor bölmesindeki büyük sigortadan gelen akımı fana verir: 1. kademe (seri bağlı/dirençli, yavaş). Klima açıkken basınç sensörüne göre fan ayrıca çalışır.",
+   "sources": [
+    "opelbook Astra G elektrik şeması 10 (Motor soğutma (fan) + bilgi ekranı), https://www.opelbook.ru/img/astra/1854.jpg",
+    "opelbook power/cooling 'Fan kontrol': fanı ayrı bir kontrol ünitesi yönetir, sol ön tampon arkasında, sıcaklık sensöründen sinyal alır",
+    "opelbook 'Elektrik şemaları genel açıklama' sigorta tabloları (electrics/astra/obschee-opisanie-i-oboznacheniya-elektroshem-astra)"
+   ],
+   "verified": false,
+   "notes_tr": [
+    "Açma sıcaklıkları doğrulanmadı (tipik değer).",
+    "Klimalı Astra G'de şema iki fan motoru (81) gösterir; bu araçta tek mi çift mi fan olduğu fotoğrafta doğrulanmadı."
+   ]
+  },
+  {
+   "id": "cooling_fan_high",
+   "name_tr": "Radyatör fanı – yüksek hız",
+   "group": "cooling",
+   "trigger": {
+    "condition": "fan_on",
+    "fan_speed": "high"
+   },
+   "requires": {
+    "ignition": "on",
+    "ignition_min": 2
+   },
+   "path": [
+    "anchor__battery__pos",
+    [
+     -0.45,
+     1.42,
+     0.82
+    ],
+    [
+     -0.56,
+     1.15,
+     0.83
+    ],
+    "anchor__fuse_box_engine__f8",
+    [
+     -0.45,
+     1.15,
+     0.8
+    ],
+    [
+     -0.66,
+     1.7,
+     0.6
+    ],
+    [
+     -0.62,
+     2.0,
+     0.45
+    ],
+    "anchor__fan_control_unit__conn",
+    [
+     -0.3,
+     1.9,
+     0.5
+    ],
+    "anchor__radiator_fan__motor"
+   ],
+   "branches": [
+    {
+     "from": "anchor__ecu__conn",
+     "path": [
+      "anchor__ecu__conn",
+      [
+       -0.4,
+       1.1,
+       0.7
+      ],
+      [
+       -0.55,
+       1.4,
+       0.7
+      ],
+      "anchor__fan_control_unit__conn"
+     ],
+     "label_tr": "ECU fan isteği (Br/Gn, Br/Vi) → fan kontrol ünitesi"
+    },
+    {
+     "from": "anchor__ctl_ignition_key__out",
+     "path": [
+      "anchor__ctl_ignition_key__out",
+      [
+       -0.38,
+       0.34,
+       0.66
+      ],
+      [
+       -0.55,
+       0.42,
+       0.66
+      ],
+      "anchor__fuse_box_cabin__f40",
+      [
+       -0.55,
+       0.62,
+       0.74
+      ],
+      [
+       -0.45,
+       0.82,
+       0.79
+      ],
+      [
+       -0.5,
+       1.0,
+       0.8
+      ],
+      [
+       -0.45,
+       1.15,
+       0.8
+      ],
+      [
+       -0.66,
+       1.7,
+       0.6
+      ],
+      [
+       -0.62,
+       2.0,
+       0.45
+      ],
+      "anchor__fan_control_unit__conn"
+     ],
+     "label_tr": "Kontrol ünitesi kl.15 beslemesi (F39/F40)"
+    }
+   ],
+   "ground": [
+    "anchor__radiator_fan__gnd",
+    "anchor__body__gnd_e8"
+   ],
+   "fuse": {
+    "id": "F8",
+    "box": "engine",
+    "rating_a": 40,
+    "verified": false,
+    "note_tr": "Klimalı araçta fan gücü F8 40 A (tablo: 'F8 40A klimalı/X20XEV'). Şema 10: fan kontrol ünitesine F1, F2, F4, F8 hatları."
+   },
+   "fuses": [
+    {
+     "id": "F8",
+     "box": "engine",
+     "rating_a": 40,
+     "verified": false
+    },
+    {
+     "id": "F39",
+     "box": "cabin",
+     "rating_a": 7.5,
+     "verified": true
+    },
+    {
+     "id": "F40",
+     "box": "cabin",
+     "rating_a": 7.5,
+     "verified": true
+    },
+    {
+     "id": "F35",
+     "box": "cabin",
+     "rating_a": 10,
+     "verified": true
+    }
+   ],
+   "relay": {
+    "id": "fan_control_unit",
+    "location_tr": "Sol ön, tampon arkası (opelbook)",
+    "verified": true
+   },
+   "wire_colors": [
+    "Ro/Ws, Ro/Ge (kırmızı/beyaz, kırmızı/sarı): kontrol ünitesi → fan motorları",
+    "Br/Ws, Br/Gn, Br/Vi: ECU ↔ kontrol ünitesi",
+    "Br: fan şasesi → E11/E8"
+   ],
+   "loads": [
+    "radiator_fan"
+   ],
+   "aciklama_tr": "Soğutma sıvısı sıcaklığını ECU okur (~105 °C veya klima yüksek basınç) ve sol ön tamponun arkasındaki fan kontrol ünitesine istek gönderir. Ünitedeki röleler motor bölmesindeki büyük sigortadan gelen akımı fana verir: 2. kademe (tam hız). Klima açıkken basınç sensörüne göre fan ayrıca çalışır.",
+   "sources": [
+    "opelbook Astra G elektrik şeması 10 (Motor soğutma (fan) + bilgi ekranı), https://www.opelbook.ru/img/astra/1854.jpg",
+    "opelbook power/cooling 'Fan kontrol': fanı ayrı bir kontrol ünitesi yönetir, sol ön tampon arkasında, sıcaklık sensöründen sinyal alır",
+    "opelbook 'Elektrik şemaları genel açıklama' sigorta tabloları (electrics/astra/obschee-opisanie-i-oboznacheniya-elektroshem-astra)"
+   ],
+   "verified": false,
+   "notes_tr": [
+    "Açma sıcaklıkları doğrulanmadı (tipik değer).",
+    "Klimalı Astra G'de şema iki fan motoru (81) gösterir; bu araçta tek mi çift mi fan olduğu fotoğrafta doğrulanmadı."
+   ]
+  },
+  {
+   "id": "ac_compressor_clutch",
+   "name_tr": "Klima kompresörü manyetik kavraması",
+   "group": "hvac",
+   "trigger": {
+    "control": "ac_button",
+    "states": [
+     "on"
+    ]
+   },
+   "requires": {
+    "ignition": "on",
+    "ignition_min": 2,
+    "controls": {
+     "fan_knob": [
+      "1",
+      "2",
+      "3",
+      "4"
+     ]
+    },
+    "conditions": [
+     "engine_running"
+    ]
+   },
+   "path": [
+    "anchor__battery__pos",
+    [
+     -0.45,
+     1.42,
+     0.82
+    ],
+    [
+     -0.56,
+     1.15,
+     0.83
+    ],
+    "anchor__fuse_box_engine__f1",
+    [
+     -0.45,
+     0.82,
+     0.79
+    ],
+    [
+     -0.55,
+     0.62,
+     0.74
+    ],
+    [
+     -0.55,
+     0.42,
+     0.66
+    ],
+    [
+     -0.38,
+     0.34,
+     0.66
+    ],
+    "anchor__ctl_ignition_key__in",
+    "anchor__ctl_ignition_key__out",
+    [
+     -0.38,
+     0.34,
+     0.66
+    ],
+    [
+     -0.55,
+     0.42,
+     0.66
+    ],
+    "anchor__fuse_box_cabin__f2",
+    [
+     -0.45,
+     0.5,
+     0.62
+    ],
+    [
+     -0.1,
+     0.48,
+     0.62
+    ],
+    "anchor__ctl_ac_button__in",
+    "anchor__ctl_ac_button__out",
+    "anchor__hvac_panel__ac_module",
+    [
+     -0.2,
+     0.55,
+     0.6
+    ],
+    [
+     -0.45,
+     0.82,
+     0.79
+    ],
+    [
+     -0.35,
+     1.0,
+     0.75
+    ],
+    "anchor__ecu__conn",
+    [
+     -0.55,
+     1.4,
+     0.7
+    ],
+    "anchor__fan_control_unit__conn",
+    [
+     -0.2,
+     1.8,
+     0.3
+    ],
+    "anchor__ac_compressor__clutch"
+   ],
+   "branches": [],
+   "ground": [
+    "anchor__ac_compressor__clutch",
+    [
+     0.1,
+     1.6,
+     0.3
+    ],
+    "anchor__body__gnd_e11"
+   ],
+   "fuse": {
+    "id": "F35",
+    "box": "cabin",
+    "rating_a": 10,
+    "verified": true,
+    "note_tr": "F35/F39/F40: 'otomatik şanzıman, motor soğutma, klima'"
+   },
+   "fuses": [
+    {
+     "id": "F35",
+     "box": "cabin",
+     "rating_a": 10,
+     "verified": true
+    },
+    {
+     "id": "F39",
+     "box": "cabin",
+     "rating_a": 7.5,
+     "verified": true
+    },
+    {
+     "id": "F40",
+     "box": "cabin",
+     "rating_a": 7.5,
+     "verified": true
+    }
+   ],
+   "relay": null,
+   "wire_colors": [
+    "Sw/Gn (siyah/yeşil): klima modülü 2/6 → ECU (klima isteği, şema 17 ok X)",
+    "Br/Gn, Br/Ws: buharlaştırıcı termik anahtarı",
+    "kontrol ünitesi → kompresör kavraması (şema 10, 82)"
+   ],
+   "loads": [
+    "ac_compressor_clutch"
+   ],
+   "aciklama_tr": "Klima düğmesine basınca (fan en az 1. kademedeyken) kalorifer panelindeki klima modülü motor beynine 'klima istiyorum' sinyali yollar. ECU basınç sensörüne ve motor durumuna bakar, rölantiyi biraz yükseltir ve fan kontrol ünitesi üzerinden kompresörün manyetik kavramasını enerjilendirir. Kavrama çekince kayış kasnağı kompresör milini döndürür.",
+   "sources": [
+    "opelbook Astra G elektrik şeması 17 (Klima + otomatik şanzıman), https://www.opelbook.ru/img/astra/1861.jpg",
+    "opelbook Astra G elektrik şeması 10 (Motor soğutma (fan) + bilgi ekranı), https://www.opelbook.ru/img/astra/1854.jpg",
+    "docs/02-foto-analiz-raporu.md (RPO C60 manuel klima, R134a 600 g)"
+   ],
+   "verified": false,
+   "notes_tr": []
+  },
+  {
+   "id": "ac_request",
+   "name_tr": "Klima düğmesi isteği (LED)",
+   "group": "hvac",
+   "trigger": {
+    "control": "ac_button",
+    "states": [
+     "on"
+    ]
+   },
+   "requires": {
+    "ignition": "on",
+    "ignition_min": 2,
+    "controls": {
+     "fan_knob": [
+      "1",
+      "2",
+      "3",
+      "4"
+     ]
+    }
+   },
+   "path": [
+    "anchor__battery__pos",
+    [
+     -0.45,
+     1.42,
+     0.82
+    ],
+    [
+     -0.56,
+     1.15,
+     0.83
+    ],
+    "anchor__fuse_box_engine__f1",
+    [
+     -0.45,
+     0.82,
+     0.79
+    ],
+    [
+     -0.55,
+     0.62,
+     0.74
+    ],
+    [
+     -0.55,
+     0.42,
+     0.66
+    ],
+    [
+     -0.38,
+     0.34,
+     0.66
+    ],
+    "anchor__ctl_ignition_key__in",
+    "anchor__ctl_ignition_key__out",
+    [
+     -0.38,
+     0.34,
+     0.66
+    ],
+    [
+     -0.55,
+     0.42,
+     0.66
+    ],
+    "anchor__fuse_box_cabin__f2",
+    [
+     -0.45,
+     0.5,
+     0.62
+    ],
+    [
+     -0.1,
+     0.48,
+     0.62
+    ],
+    "anchor__ctl_ac_button__in",
+    "anchor__ctl_ac_button__out",
+    "anchor__hvac_panel__ac_module",
+    [
+     -0.2,
+     0.55,
+     0.6
+    ],
+    [
+     -0.45,
+     0.82,
+     0.79
+    ],
+    [
+     -0.35,
+     1.0,
+     0.75
+    ],
+    "anchor__ecu__conn",
+    [
+     -0.55,
+     1.4,
+     0.7
+    ],
+    "anchor__fan_control_unit__conn",
+    [
+     -0.2,
+     1.8,
+     0.3
+    ],
+    "anchor__ac_compressor__clutch"
+   ],
+   "ground": [
+    "anchor__ac_compressor__clutch",
+    [
+     0.1,
+     1.6,
+     0.3
+    ],
+    "anchor__body__gnd_e11"
+   ],
+   "fuse": {
+    "id": "F35",
+    "box": "cabin",
+    "rating_a": 10,
+    "verified": true,
+    "note_tr": "F35/F39/F40: 'otomatik şanzıman, motor soğutma, klima'"
+   },
+   "fuses": [
+    {
+     "id": "F35",
+     "box": "cabin",
+     "rating_a": 10,
+     "verified": true
+    },
+    {
+     "id": "F39",
+     "box": "cabin",
+     "rating_a": 7.5,
+     "verified": true
+    },
+    {
+     "id": "F40",
+     "box": "cabin",
+     "rating_a": 7.5,
+     "verified": true
+    }
+   ],
+   "relay": null,
+   "wire_colors": [
+    "Sw/Gn (siyah/yeşil): klima modülü 2/6 → ECU (klima isteği, şema 17 ok X)",
+    "Br/Gn, Br/Ws: buharlaştırıcı termik anahtarı",
+    "kontrol ünitesi → kompresör kavraması (şema 10, 82)"
+   ],
+   "loads": [
+    "lamp_ac"
+   ],
+   "aciklama_tr": "Klima düğmesi fan ≥1 ve kontak II'de ECU'ya istek gönderir; düğmedeki LED yanar. Kompresör kavraması ayrıca motorun çalışmasını ister (ac_compressor_clutch).",
+   "sources": [
+    "opelbook Astra G elektrik şeması 17 (Klima + otomatik şanzıman), https://www.opelbook.ru/img/astra/1861.jpg",
+    "opelbook Astra G elektrik şeması 10 (Motor soğutma (fan) + bilgi ekranı), https://www.opelbook.ru/img/astra/1854.jpg",
+    "docs/02-foto-analiz-raporu.md (RPO C60 manuel klima, R134a 600 g)"
+   ],
+   "verified": false,
+   "notes_tr": [
+    "LED'in fan 0'da sönük kaldığı varsayımı doğrulanmadı."
+   ]
+  },
+  {
+   "id": "heater_blower",
+   "name_tr": "Kalorifer fanı (0-4 kademe)",
+   "group": "hvac",
+   "trigger": {
+    "control": "fan_knob",
+    "states": [
+     "1",
+     "2",
+     "3",
+     "4"
+    ]
+   },
+   "requires": {
+    "ignition": "on",
+    "ignition_min": 2
+   },
+   "path": [
+    "anchor__battery__pos",
+    [
+     -0.45,
+     1.42,
+     0.82
+    ],
+    [
+     -0.56,
+     1.15,
+     0.83
+    ],
+    "anchor__fuse_box_engine__f1",
+    [
+     -0.45,
+     0.82,
+     0.79
+    ],
+    [
+     -0.55,
+     0.62,
+     0.74
+    ],
+    [
+     -0.55,
+     0.42,
+     0.66
+    ],
+    [
+     -0.38,
+     0.34,
+     0.66
+    ],
+    "anchor__ctl_ignition_key__in",
+    "anchor__ctl_ignition_key__out_15a",
+    [
+     -0.38,
+     0.34,
+     0.66
+    ],
+    [
+     -0.55,
+     0.42,
+     0.66
+    ],
+    "anchor__fuse_box_cabin__f2",
+    [
+     -0.45,
+     0.5,
+     0.62
+    ],
+    [
+     -0.1,
+     0.48,
+     0.62
+    ],
+    [
+     0.15,
+     0.58,
+     0.58
+    ],
+    "anchor__heater_blower__motor"
+   ],
+   "branches": [
+    {
+     "from": "anchor__heater_blower__motor",
+     "path": [
+      "anchor__heater_blower__motor",
+      "anchor__heater_blower__resistor",
+      [
+       0.05,
+       0.47,
+       0.55
+      ],
+      "anchor__ctl_fan_knob__out"
+     ],
+     "label_tr": "1-3. kademe: direnç bloğu üzerinden; 4. kademe dirençsiz"
+    }
+   ],
+   "ground": [
+    "anchor__ctl_fan_knob__out",
+    "anchor__body__gnd_e4"
+   ],
+   "fuse": {
+    "id": "F2",
+    "box": "cabin",
+    "rating_a": 30,
+    "verified": true,
+    "note_tr": "Kabin F2 30 A 'fanlar, koltuk ısıtma' (kılavuz) / 'fanlar' (şema tablosu)"
+   },
+   "fuses": [
+    {
+     "id": "F2",
+     "box": "cabin",
+     "rating_a": 30,
+     "verified": true,
+     "note_tr": "Kabin F2 30 A 'fanlar, koltuk ısıtma' (kılavuz) / 'fanlar' (şema tablosu)"
+    }
+   ],
+   "relay": null,
+   "wire_colors": [
+    "Sw: kl.15A → F2 → fan motoru",
+    "Ro: fan motoru → direnç bloğu (146)",
+    "Gn, Ge, Gr, Bl: direnç kademeleri → fan anahtarı (148/144)",
+    "Br: anahtar → E4"
+   ],
+   "loads": [
+    "heater_blower"
+   ],
+   "aciklama_tr": "Kalorifer fanı kontağın 15A ucundan (marş sırasında kesilen hat) F2 üzerinden beslenir. Fan düğmesi motorun eksi tarafını şaseye bağlar: 1-3. kademede akım direnç bloğundan geçtiği için fan yavaş döner, 4. kademede doğrudan şaseye gider.",
+   "sources": [
+    "opelbook Astra G elektrik şeması 16 (Hidrolik direksiyon pompası, aynalar, kalorifer), https://www.opelbook.ru/img/astra/1860.jpg",
+    "opelbook Astra G elektrik şeması 17 (Klima + otomatik şanzıman), https://www.opelbook.ru/img/astra/1861.jpg"
+   ],
+   "verified": true,
+   "notes_tr": [
+    "Kademe-direnç eşleşmesi şemadaki yapıdan çıkarım; kesin pim eşleşmesi doğrulanmadı."
+   ],
+   "states_behaviour": {
+    "1": "3 direnç seri, en yavaş",
+    "2": "2 direnç",
+    "3": "1 direnç",
+    "4": "doğrudan şase, tam hız"
+   }
+  },
+  {
+   "id": "dipped_beam_left",
+   "name_tr": "Sol kısa far (H7)",
+   "group": "lighting",
+   "trigger": {
+    "control": "light_switch",
+    "states": [
+     "dipped"
+    ]
+   },
+   "requires": {
+    "ignition": "any",
+    "ignition_min": 0
+   },
+   "path": [
+    "anchor__battery__pos",
+    [
+     -0.45,
+     1.42,
+     0.82
+    ],
+    [
+     -0.56,
+     1.15,
+     0.83
+    ],
+    "anchor__fuse_box_engine__f2",
+    [
+     -0.45,
+     0.82,
+     0.79
+    ],
+    [
+     -0.55,
+     0.62,
+     0.74
+    ],
+    [
+     -0.62,
+     0.45,
+     0.68
+    ],
+    "anchor__ctl_light_switch__in",
+    "anchor__ctl_light_switch__out",
+    "anchor__fuse_box_cabin__f24",
+    [
+     -0.55,
+     0.62,
+     0.74
+    ],
+    [
+     -0.45,
+     0.82,
+     0.79
+    ],
+    [
+     -0.5,
+     1.0,
+     0.8
+    ],
+    [
+     -0.45,
+     1.15,
+     0.8
+    ],
+    [
+     -0.52,
+     1.66,
+     0.74
+    ],
+    [
+     -0.67,
+     1.86,
+     0.73
+    ],
+    "anchor__headlamp_left__low_beam"
+   ],
+   "branches": [],
+   "ground": [
+    "anchor__headlamp_left__gnd",
+    "anchor__body__gnd_e8",
+    "anchor__body__gnd_e1",
+    "anchor__battery__neg"
+   ],
+   "fuse": {
+    "id": "F24",
+    "box": "cabin",
+    "rating_a": 10,
+    "verified": true,
+    "note_tr": "F24 'kısa far (sol), far ayar motoru' 10 A"
+   },
+   "fuses": [
+    {
+     "id": "F2",
+     "box": "engine",
+     "rating_a": 60,
+     "verified": true
+    },
+    {
+     "id": "F24",
+     "box": "cabin",
+     "rating_a": 10,
+     "verified": true
+    }
+   ],
+   "relay": null,
+   "wire_colors": [
+    "Sw/Ro → Ro: F2 → far anahtarı pim 1",
+    "Ge (sarı): far anahtarı pim 13 (56) → F24 → far 'c' ucu",
+    "Br: far şasesi → E8"
+   ],
+   "loads": [
+    "lamp_headlamp_left_low"
+   ],
+   "aciklama_tr": "Far anahtarı kısa far konumuna gelince akünün sürekli artısı (motor bölmesi F2 → kabin kutusu) anahtarın 56 çıkışından sarı kabloyla F24 sigortasına, oradan sol farın H7 kısa far ampulüne gider. Röle yoktur; akım anahtarın içinden geçer. Kısa far uzun far açıkken de yanık kalır.",
+   "sources": [
+    "opelbook Astra G elektrik şeması 11 (Ön aydınlatma), https://www.opelbook.ru/img/astra/1855.jpg",
+    "opelbook kullanıcı kılavuzu 'Sigortalar' kabin kutusu tablosu, work/web/opelbook/img/astra_0646.jpg",
+    "opelbook 'Elektrik şemaları genel açıklama' sigorta tabloları (electrics/astra/obschee-opisanie-i-oboznacheniya-elektroshem-astra)",
+    "docs/02-foto-analiz-raporu.md (far ampulü değişti; H7/H1 sözleşmeden)"
+   ],
+   "verified": true,
+   "notes_tr": [
+    "Far anahtarının sürekli artıdan beslendiği şemadan; kontak kapalıyken de far yanar (Astra G'de anahtar çıkınca uyarı sesi)."
+   ]
+  },
+  {
+   "id": "main_beam_left",
+   "name_tr": "Sol uzun far (H1)",
+   "group": "lighting",
+   "trigger": {
+    "control": "indicator_stalk",
+    "states": [
+     "main",
+     "flash"
+    ]
+   },
+   "requires": {
+    "ignition": "any",
+    "ignition_min": 0,
+    "controls_note_tr": "'main' için far anahtarı 'dipped' olmalı; 'flash' (selektör) anahtardan bağımsız çalışır",
+    "controls": {
+     "light_switch": [
+      "dipped"
+     ]
+    },
+    "controls_apply_to_states": [
+     "main"
+    ]
+   },
+   "path": [
+    "anchor__battery__pos",
+    [
+     -0.45,
+     1.42,
+     0.82
+    ],
+    [
+     -0.56,
+     1.15,
+     0.83
+    ],
+    "anchor__fuse_box_engine__f2",
+    [
+     -0.45,
+     0.82,
+     0.79
+    ],
+    [
+     -0.55,
+     0.62,
+     0.74
+    ],
+    "anchor__fuse_box_cabin__relay_high_beam",
+    "anchor__fuse_box_cabin__f26",
+    [
+     -0.55,
+     0.62,
+     0.74
+    ],
+    [
+     -0.45,
+     0.82,
+     0.79
+    ],
+    [
+     -0.5,
+     1.0,
+     0.8
+    ],
+    [
+     -0.45,
+     1.15,
+     0.8
+    ],
+    [
+     -0.52,
+     1.66,
+     0.74
+    ],
+    [
+     -0.67,
+     1.86,
+     0.73
+    ],
+    "anchor__headlamp_left__high_beam"
+   ],
+   "branches": [
+    {
+     "from": "anchor__ctl_light_switch__out",
+     "path": [
+      "anchor__ctl_light_switch__out",
+      [
+       -0.5,
+       0.38,
+       0.68
+      ],
+      "anchor__ctl_indicator_stalk__in",
+      "anchor__ctl_indicator_stalk__out",
+      [
+       -0.55,
+       0.45,
+       0.72
+      ],
+      "anchor__fuse_box_cabin__relay_high_beam"
+     ],
+     "label_tr": "Röle bobini: far anahtarı 56 (Ge) veya selektörde sürekli + (Ro) → sinyal kolu 56a → röle 86; röle 85 → E1"
+    }
+   ],
+   "ground": [
+    "anchor__headlamp_left__gnd",
+    "anchor__body__gnd_e8",
+    "anchor__body__gnd_e1",
+    "anchor__battery__neg"
+   ],
+   "fuse": {
+    "id": "F26",
+    "box": "cabin",
+    "rating_a": 10,
+    "verified": true
+   },
+   "fuses": [
+    {
+     "id": "F2",
+     "box": "engine",
+     "rating_a": 60,
+     "verified": true
+    },
+    {
+     "id": "F26",
+     "box": "cabin",
+     "rating_a": 10,
+     "verified": true
+    }
+   ],
+   "relay": {
+    "id": "high_beam_relay",
+    "location_tr": "Kabin sigorta kutusu röle yuvası (kutu kapağındaki uzun far simgesi)",
+    "verified": false
+   },
+   "wire_colors": [
+    "Ro: F2 hattı → uzun far rölesi 30",
+    "Ge → kol 56 / Ro → kol 30 (selektör)",
+    "röle 87 → F26 → Ws (beyaz) → far 'b' ucu",
+    "Br: E8"
+   ],
+   "loads": [
+    "lamp_headlamp_left_high",
+    "lamp_high_beam"
+   ],
+   "aciklama_tr": "Sol kolu ileri itince (kısa far açıkken) ya da kendinize çekince (selektör) kol uzun far rölesinin bobinine akım verir. Röle kapanır, sürekli artı F26 üzerinden beyaz kabloyla sol farın H1 uzun far ampulüne gider. Gösterge panelindeki mavi uzun far lambası da aynı hattan (Ws) yanar.",
+   "sources": [
+    "opelbook Astra G elektrik şeması 11 (Ön aydınlatma), https://www.opelbook.ru/img/astra/1855.jpg",
+    "opelbook Astra G elektrik şeması 20 (Gösterge paneli), https://www.opelbook.ru/img/astra/1864.jpg",
+    "opelbook kullanıcı kılavuzu 'Sigortalar' kabin kutusu tablosu, work/web/opelbook/img/astra_0646.jpg"
+   ],
+   "verified": true,
+   "notes_tr": []
+  },
+  {
+   "id": "parking_lights_left",
+   "name_tr": "Sol park/gabari lambaları (ön park + arka stop lambası)",
+   "group": "lighting",
+   "trigger": {
+    "control": "light_switch",
+    "states": [
+     "park",
+     "dipped"
+    ]
+   },
+   "requires": {
+    "ignition": "any",
+    "ignition_min": 0
+   },
+   "path": [
+    "anchor__battery__pos",
+    [
+     -0.45,
+     1.42,
+     0.82
+    ],
+    [
+     -0.56,
+     1.15,
+     0.83
+    ],
+    "anchor__fuse_box_engine__f2",
+    [
+     -0.45,
+     0.82,
+     0.79
+    ],
+    [
+     -0.55,
+     0.62,
+     0.74
+    ],
+    [
+     -0.62,
+     0.45,
+     0.68
+    ],
+    "anchor__ctl_light_switch__in",
+    "anchor__ctl_light_switch__out",
+    "anchor__fuse_box_cabin__f25",
+    [
+     -0.55,
+     0.62,
+     0.74
+    ],
+    [
+     -0.45,
+     0.82,
+     0.79
+    ],
+    [
+     -0.5,
+     1.0,
+     0.8
+    ],
+    [
+     -0.45,
+     1.15,
+     0.8
+    ],
+    [
+     -0.52,
+     1.66,
+     0.74
+    ],
+    [
+     -0.67,
+     1.86,
+     0.73
+    ],
+    "anchor__headlamp_left__side_light"
+   ],
+   "branches": [
+    {
+     "from": "anchor__fuse_box_cabin__f25",
+     "path": [
+      "anchor__fuse_box_cabin__f25",
+      [
+       -0.7,
+       0.4,
+       0.32
+      ],
+      [
+       -0.71,
+       -0.4,
+       0.3
+      ],
+      [
+       -0.71,
+       -1.2,
+       0.32
+      ],
+      [
+       -0.69,
+       -1.75,
+       0.7
+      ],
+      [
+       -0.7,
+       -2.0,
+       0.9
+      ],
+      "anchor__tail_lamp_left__tail"
+     ],
+     "label_tr": "Arka park (gabari) lambası"
+    }
+   ],
+   "ground": [
+    "anchor__headlamp_left__gnd",
+    "anchor__body__gnd_e8"
+   ],
+   "fuse": {
+    "id": "F25",
+    "box": "cabin",
+    "rating_a": 10,
+    "verified": true,
+    "note_tr": "F25 'park lambası sol, plaka lambası' 10 A"
+   },
+   "fuses": [
+    {
+     "id": "F25",
+     "box": "cabin",
+     "rating_a": 10,
+     "verified": true,
+     "note_tr": "F25 'park lambası sol, plaka lambası' 10 A"
+    }
+   ],
+   "relay": null,
+   "wire_colors": [
+    "Gr/Sw veya Gr/Ro: far anahtarı → F25 → ön park ('d') ve arka park lambası",
+    "Br: E8 (ön), E9 (arka)"
+   ],
+   "loads": [
+    "lamp_side_front_left",
+    "lamp_tail_left"
+   ],
+   "aciklama_tr": "Far anahtarı park ya da kısa far konumundayken F25 sigortasından sol ön park ampulüne ve aynı taraftaki arka park lambasına akım gider. Sol taraf Gr/Sw, sağ taraf Gr/Ro renkli kabloyla beslenir.",
+   "sources": [
+    "opelbook Astra G elektrik şeması 11 (Ön aydınlatma), https://www.opelbook.ru/img/astra/1855.jpg",
+    "opelbook Astra G elektrik şeması 12 (Sis, park, geri vites, sinyal), https://www.opelbook.ru/img/astra/1856.jpg",
+    "opelbook 'Elektrik şemaları genel açıklama' sigorta tabloları (electrics/astra/obschee-opisanie-i-oboznacheniya-elektroshem-astra)"
+   ],
+   "verified": true,
+   "notes_tr": []
+  },
+  {
+   "id": "dipped_beam_right",
+   "name_tr": "Sağ kısa far (H7)",
+   "group": "lighting",
+   "trigger": {
+    "control": "light_switch",
+    "states": [
+     "dipped"
+    ]
+   },
+   "requires": {
+    "ignition": "any",
+    "ignition_min": 0
+   },
+   "path": [
+    "anchor__battery__pos",
+    [
+     -0.45,
+     1.42,
+     0.82
+    ],
+    [
+     -0.56,
+     1.15,
+     0.83
+    ],
+    "anchor__fuse_box_engine__f2",
+    [
+     -0.45,
+     0.82,
+     0.79
+    ],
+    [
+     -0.55,
+     0.62,
+     0.74
+    ],
+    [
+     -0.62,
+     0.45,
+     0.68
+    ],
+    "anchor__ctl_light_switch__in",
+    "anchor__ctl_light_switch__out",
+    "anchor__fuse_box_cabin__f6",
+    [
+     -0.55,
+     0.62,
+     0.74
+    ],
+    [
+     -0.45,
+     0.82,
+     0.79
+    ],
+    [
+     -0.5,
+     1.0,
+     0.8
+    ],
+    [
+     -0.45,
+     1.15,
+     0.8
+    ],
+    [
+     -0.52,
+     1.66,
+     0.74
+    ],
+    [
+     -0.67,
+     1.86,
+     0.73
+    ],
+    [
+     -0.45,
+     1.98,
+     0.8
+    ],
+    [
+     0.0,
+     1.99,
+     0.81
+    ],
+    [
+     0.45,
+     1.98,
+     0.8
+    ],
+    [
+     0.66,
+     1.9,
+     0.73
+    ],
+    "anchor__headlamp_right__low_beam"
+   ],
+   "branches": [],
+   "ground": [
+    "anchor__headlamp_right__gnd",
+    "anchor__body__gnd_e8",
+    "anchor__body__gnd_e1",
+    "anchor__battery__neg"
+   ],
+   "fuse": {
+    "id": "F6",
+    "box": "cabin",
+    "rating_a": 10,
+    "verified": true,
+    "note_tr": "F6 'kısa far (sağ), far ayar motoru' 10 A"
+   },
+   "fuses": [
+    {
+     "id": "F2",
+     "box": "engine",
+     "rating_a": 60,
+     "verified": true
+    },
+    {
+     "id": "F6",
+     "box": "cabin",
+     "rating_a": 10,
+     "verified": true
+    }
+   ],
+   "relay": null,
+   "wire_colors": [
+    "Sw/Ro → Ro: F2 → far anahtarı pim 1",
+    "Ge (sarı): far anahtarı pim 13 (56) → F6 → far 'c' ucu",
+    "Br: far şasesi → E8"
+   ],
+   "loads": [
+    "lamp_headlamp_right_low"
+   ],
+   "aciklama_tr": "Far anahtarı kısa far konumuna gelince akünün sürekli artısı (motor bölmesi F2 → kabin kutusu) anahtarın 56 çıkışından sarı kabloyla F6 sigortasına, oradan sağ farın H7 kısa far ampulüne gider. Röle yoktur; akım anahtarın içinden geçer. Kısa far uzun far açıkken de yanık kalır.",
+   "sources": [
+    "opelbook Astra G elektrik şeması 11 (Ön aydınlatma), https://www.opelbook.ru/img/astra/1855.jpg",
+    "opelbook kullanıcı kılavuzu 'Sigortalar' kabin kutusu tablosu, work/web/opelbook/img/astra_0646.jpg",
+    "opelbook 'Elektrik şemaları genel açıklama' sigorta tabloları (electrics/astra/obschee-opisanie-i-oboznacheniya-elektroshem-astra)",
+    "docs/02-foto-analiz-raporu.md (far ampulü değişti; H7/H1 sözleşmeden)"
+   ],
+   "verified": true,
+   "notes_tr": [
+    "Far anahtarının sürekli artıdan beslendiği şemadan; kontak kapalıyken de far yanar (Astra G'de anahtar çıkınca uyarı sesi)."
+   ]
+  },
+  {
+   "id": "main_beam_right",
+   "name_tr": "Sağ uzun far (H1)",
+   "group": "lighting",
+   "trigger": {
+    "control": "indicator_stalk",
+    "states": [
+     "main",
+     "flash"
+    ]
+   },
+   "requires": {
+    "ignition": "any",
+    "ignition_min": 0,
+    "controls_note_tr": "'main' için far anahtarı 'dipped' olmalı; 'flash' (selektör) anahtardan bağımsız çalışır",
+    "controls": {
+     "light_switch": [
+      "dipped"
+     ]
+    },
+    "controls_apply_to_states": [
+     "main"
+    ]
+   },
+   "path": [
+    "anchor__battery__pos",
+    [
+     -0.45,
+     1.42,
+     0.82
+    ],
+    [
+     -0.56,
+     1.15,
+     0.83
+    ],
+    "anchor__fuse_box_engine__f2",
+    [
+     -0.45,
+     0.82,
+     0.79
+    ],
+    [
+     -0.55,
+     0.62,
+     0.74
+    ],
+    "anchor__fuse_box_cabin__relay_high_beam",
+    "anchor__fuse_box_cabin__f8",
+    [
+     -0.55,
+     0.62,
+     0.74
+    ],
+    [
+     -0.45,
+     0.82,
+     0.79
+    ],
+    [
+     -0.5,
+     1.0,
+     0.8
+    ],
+    [
+     -0.45,
+     1.15,
+     0.8
+    ],
+    [
+     -0.52,
+     1.66,
+     0.74
+    ],
+    [
+     -0.67,
+     1.86,
+     0.73
+    ],
+    [
+     -0.45,
+     1.98,
+     0.8
+    ],
+    [
+     0.0,
+     1.99,
+     0.81
+    ],
+    [
+     0.45,
+     1.98,
+     0.8
+    ],
+    [
+     0.66,
+     1.9,
+     0.73
+    ],
+    "anchor__headlamp_right__high_beam"
+   ],
+   "branches": [
+    {
+     "from": "anchor__ctl_light_switch__out",
+     "path": [
+      "anchor__ctl_light_switch__out",
+      [
+       -0.5,
+       0.38,
+       0.68
+      ],
+      "anchor__ctl_indicator_stalk__in",
+      "anchor__ctl_indicator_stalk__out",
+      [
+       -0.55,
+       0.45,
+       0.72
+      ],
+      "anchor__fuse_box_cabin__relay_high_beam"
+     ],
+     "label_tr": "Röle bobini: far anahtarı 56 (Ge) veya selektörde sürekli + (Ro) → sinyal kolu 56a → röle 86; röle 85 → E1"
+    }
+   ],
+   "ground": [
+    "anchor__headlamp_right__gnd",
+    "anchor__body__gnd_e8",
+    "anchor__body__gnd_e1",
+    "anchor__battery__neg"
+   ],
+   "fuse": {
+    "id": "F8",
+    "box": "cabin",
+    "rating_a": 10,
+    "verified": true
+   },
+   "fuses": [
+    {
+     "id": "F2",
+     "box": "engine",
+     "rating_a": 60,
+     "verified": true
+    },
+    {
+     "id": "F8",
+     "box": "cabin",
+     "rating_a": 10,
+     "verified": true
+    }
+   ],
+   "relay": {
+    "id": "high_beam_relay",
+    "location_tr": "Kabin sigorta kutusu röle yuvası (kutu kapağındaki uzun far simgesi)",
+    "verified": false
+   },
+   "wire_colors": [
+    "Ro: F2 hattı → uzun far rölesi 30",
+    "Ge → kol 56 / Ro → kol 30 (selektör)",
+    "röle 87 → F8 → Ws (beyaz) → far 'b' ucu",
+    "Br: E8"
+   ],
+   "loads": [
+    "lamp_headlamp_right_high",
+    "lamp_high_beam"
+   ],
+   "aciklama_tr": "Sol kolu ileri itince (kısa far açıkken) ya da kendinize çekince (selektör) kol uzun far rölesinin bobinine akım verir. Röle kapanır, sürekli artı F8 üzerinden beyaz kabloyla sağ farın H1 uzun far ampulüne gider. Gösterge panelindeki mavi uzun far lambası da aynı hattan (Ws) yanar.",
+   "sources": [
+    "opelbook Astra G elektrik şeması 11 (Ön aydınlatma), https://www.opelbook.ru/img/astra/1855.jpg",
+    "opelbook Astra G elektrik şeması 20 (Gösterge paneli), https://www.opelbook.ru/img/astra/1864.jpg",
+    "opelbook kullanıcı kılavuzu 'Sigortalar' kabin kutusu tablosu, work/web/opelbook/img/astra_0646.jpg"
+   ],
+   "verified": true,
+   "notes_tr": []
+  },
+  {
+   "id": "parking_lights_right",
+   "name_tr": "Sağ park/gabari lambaları (ön park + arka stop lambası)",
+   "group": "lighting",
+   "trigger": {
+    "control": "light_switch",
+    "states": [
+     "park",
+     "dipped"
+    ]
+   },
+   "requires": {
+    "ignition": "any",
+    "ignition_min": 0
+   },
+   "path": [
+    "anchor__battery__pos",
+    [
+     -0.45,
+     1.42,
+     0.82
+    ],
+    [
+     -0.56,
+     1.15,
+     0.83
+    ],
+    "anchor__fuse_box_engine__f2",
+    [
+     -0.45,
+     0.82,
+     0.79
+    ],
+    [
+     -0.55,
+     0.62,
+     0.74
+    ],
+    [
+     -0.62,
+     0.45,
+     0.68
+    ],
+    "anchor__ctl_light_switch__in",
+    "anchor__ctl_light_switch__out",
+    "anchor__fuse_box_cabin__f7",
+    [
+     -0.55,
+     0.62,
+     0.74
+    ],
+    [
+     -0.45,
+     0.82,
+     0.79
+    ],
+    [
+     -0.5,
+     1.0,
+     0.8
+    ],
+    [
+     -0.45,
+     1.15,
+     0.8
+    ],
+    [
+     -0.52,
+     1.66,
+     0.74
+    ],
+    [
+     -0.67,
+     1.86,
+     0.73
+    ],
+    [
+     -0.45,
+     1.98,
+     0.8
+    ],
+    [
+     0.0,
+     1.99,
+     0.81
+    ],
+    [
+     0.45,
+     1.98,
+     0.8
+    ],
+    [
+     0.66,
+     1.9,
+     0.73
+    ],
+    "anchor__headlamp_right__side_light"
+   ],
+   "branches": [
+    {
+     "from": "anchor__fuse_box_cabin__f7",
+     "path": [
+      "anchor__fuse_box_cabin__f7",
+      [
+       -0.7,
+       0.4,
+       0.32
+      ],
+      [
+       -0.71,
+       -0.4,
+       0.3
+      ],
+      [
+       -0.71,
+       -1.2,
+       0.32
+      ],
+      [
+       -0.69,
+       -1.75,
+       0.7
+      ],
+      [
+       -0.7,
+       -2.0,
+       0.9
+      ],
+      [
+       -0.5,
+       -2.03,
+       0.72
+      ],
+      [
+       0.0,
+       -2.04,
+       0.72
+      ],
+      [
+       0.5,
+       -2.03,
+       0.72
+      ],
+      [
+       0.7,
+       -2.0,
+       0.9
+      ],
+      "anchor__tail_lamp_right__tail"
+     ],
+     "label_tr": "Arka park (gabari) lambası"
+    }
+   ],
+   "ground": [
+    "anchor__headlamp_right__gnd",
+    "anchor__body__gnd_e8"
+   ],
+   "fuse": {
+    "id": "F7",
+    "box": "cabin",
+    "rating_a": 10,
+    "verified": true,
+    "note_tr": "F7 'park lambası sağ, plaka lambası' 10 A"
+   },
+   "fuses": [
+    {
+     "id": "F7",
+     "box": "cabin",
+     "rating_a": 10,
+     "verified": true,
+     "note_tr": "F7 'park lambası sağ, plaka lambası' 10 A"
+    }
+   ],
+   "relay": null,
+   "wire_colors": [
+    "Gr/Sw veya Gr/Ro: far anahtarı → F7 → ön park ('d') ve arka park lambası",
+    "Br: E8 (ön), E9 (arka)"
+   ],
+   "loads": [
+    "lamp_side_front_right",
+    "lamp_tail_right"
+   ],
+   "aciklama_tr": "Far anahtarı park ya da kısa far konumundayken F7 sigortasından sağ ön park ampulüne ve aynı taraftaki arka park lambasına akım gider. Sol taraf Gr/Sw, sağ taraf Gr/Ro renkli kabloyla beslenir.",
+   "sources": [
+    "opelbook Astra G elektrik şeması 11 (Ön aydınlatma), https://www.opelbook.ru/img/astra/1855.jpg",
+    "opelbook Astra G elektrik şeması 12 (Sis, park, geri vites, sinyal), https://www.opelbook.ru/img/astra/1856.jpg",
+    "opelbook 'Elektrik şemaları genel açıklama' sigorta tabloları (electrics/astra/obschee-opisanie-i-oboznacheniya-elektroshem-astra)"
+   ],
+   "verified": true,
+   "notes_tr": []
+  },
+  {
+   "id": "plate_lights",
+   "name_tr": "Plaka lambaları ve gösterge aydınlatması",
+   "group": "lighting",
+   "trigger": {
+    "control": "light_switch",
+    "states": [
+     "park",
+     "dipped"
+    ]
+   },
+   "requires": {
+    "ignition": "any",
+    "ignition_min": 0
+   },
+   "path": [
+    "anchor__battery__pos",
+    [
+     -0.45,
+     1.42,
+     0.82
+    ],
+    [
+     -0.56,
+     1.15,
+     0.83
+    ],
+    "anchor__fuse_box_engine__f2",
+    [
+     -0.45,
+     0.82,
+     0.79
+    ],
+    [
+     -0.55,
+     0.62,
+     0.74
+    ],
+    [
+     -0.62,
+     0.45,
+     0.68
+    ],
+    "anchor__ctl_light_switch__in",
+    "anchor__ctl_light_switch__out",
+    "anchor__fuse_box_cabin__f18",
+    [
+     -0.7,
+     0.4,
+     0.32
+    ],
+    [
+     -0.71,
+     -0.4,
+     0.3
+    ],
+    [
+     -0.71,
+     -1.2,
+     0.32
+    ],
+    [
+     -0.69,
+     -1.75,
+     0.7
+    ],
+    [
+     -0.7,
+     -2.0,
+     0.9
+    ],
+    [
+     -0.45,
+     -1.95,
+     1.3
+    ],
+    [
+     -0.2,
+     -2.02,
+     1.2
+    ],
+    [
+     -0.2,
+     -2.1,
+     0.7
+    ],
+    "anchor__plate_lamp_left__bulb"
+   ],
+   "branches": [
+    {
+     "from": "anchor__plate_lamp_left__bulb",
+     "path": [
+      "anchor__plate_lamp_left__bulb",
+      "anchor__plate_lamp_right__bulb"
+     ],
+     "label_tr": "Sağ plaka lambası"
+    },
+    {
+     "from": "anchor__fuse_box_cabin__f18",
+     "path": [
+      "anchor__fuse_box_cabin__f18",
+      [
+       -0.5,
+       0.5,
+       0.8
+      ],
+      "anchor__instrument_cluster__conn"
+     ],
+     "label_tr": "Gösterge/kumanda aydınlatması (58K, karartmalı)"
+    }
+   ],
+   "ground": [
+    "anchor__plate_lamp_right__bulb",
+    "anchor__body__gnd_e10"
+   ],
+   "fuse": {
+    "id": "F18",
+    "box": "cabin",
+    "rating_a": 10,
+    "verified": true,
+    "note_tr": "Şema tablosu F18 = 7,5 A, kılavuz kutu tablosu 10 A: çelişki."
+   },
+   "fuses": [
+    {
+     "id": "F18",
+     "box": "cabin",
+     "rating_a": 10,
+     "verified": true,
+     "note_tr": "Şema tablosu F18 = 7,5 A, kılavuz kutu tablosu 10 A: çelişki."
+    }
+   ],
+   "relay": null,
+   "wire_colors": [
+    "Gr/Gn (gri/yeşil): far anahtarı pim 2 → F18 → plaka lambaları (Caravan)",
+    "Br: E10 bagaj kapağı şasesi"
+   ],
+   "loads": [
+    "lamp_plate_left",
+    "lamp_plate_right"
+   ],
+   "aciklama_tr": "Park ışıkları açıldığında far anahtarı F18 üzerinden gri/yeşil kabloyla bagaj kapağındaki iki plaka lambasını ve gösterge aydınlatmasını besler.",
+   "sources": [
+    "opelbook Astra G elektrik şeması 11 (Ön aydınlatma), https://www.opelbook.ru/img/astra/1855.jpg",
+    "opelbook Astra G elektrik şeması 13 (Plaka, fren lambası, iç aydınlatma, arka cam ısıtma, çakmak), https://www.opelbook.ru/img/astra/1857.jpg"
+   ],
+   "verified": true,
+   "notes_tr": [
+    "F18 sigorta değeri kaynaklar arasında çelişkili (7,5 / 10 A)."
+   ]
+  },
+  {
+   "id": "fog_rear",
+   "name_tr": "Arka sis lambası",
+   "group": "lighting",
+   "trigger": {
+    "control": "fog_rear",
+    "states": [
+     "on"
+    ]
+   },
+   "requires": {
+    "ignition": "on",
+    "ignition_min": 2,
+    "controls": {
+     "light_switch": [
+      "dipped"
+     ]
+    },
+    "controls_note_tr": "Kısa far veya ön sis açıkken çalışır"
+   },
+   "path": [
+    "anchor__battery__pos",
+    [
+     -0.45,
+     1.42,
+     0.82
+    ],
+    [
+     -0.56,
+     1.15,
+     0.83
+    ],
+    "anchor__fuse_box_engine__f2",
+    [
+     -0.45,
+     0.82,
+     0.79
+    ],
+    [
+     -0.55,
+     0.62,
+     0.74
+    ],
+    "anchor__fuse_box_cabin__f16",
+    "anchor__fuse_box_cabin__relay_fog_rear",
+    [
+     -0.7,
+     0.4,
+     0.32
+    ],
+    [
+     -0.71,
+     -0.4,
+     0.3
+    ],
+    [
+     -0.71,
+     -1.2,
+     0.32
+    ],
+    [
+     -0.69,
+     -1.75,
+     0.7
+    ],
+    [
+     -0.7,
+     -2.0,
+     0.9
+    ],
+    "anchor__tail_lamp_left__fog"
+   ],
+   "branches": [
+    {
+     "from": [
+      -0.7,
+      -2.0,
+      0.9
+     ],
+     "path": [
+      [
+       -0.7,
+       -2.0,
+       0.9
+      ],
+      [
+       -0.5,
+       -2.03,
+       0.72
+      ],
+      [
+       0.0,
+       -2.04,
+       0.72
+      ],
+      [
+       0.5,
+       -2.03,
+       0.72
+      ],
+      [
+       0.7,
+       -2.0,
+       0.9
+      ],
+      "anchor__tail_lamp_right__fog"
+     ],
+     "label_tr": "Sağ arka sis (şemada her iki stopta 'e' ucu var; araçta tek taraf olabilir)"
+    },
+    {
+     "from": "anchor__ctl_fog_rear__out",
+     "path": [
+      "anchor__ctl_fog_rear__out",
+      [
+       -0.66,
+       0.45,
+       0.72
+      ],
+      "anchor__fuse_box_cabin__relay_fog_rear"
+     ],
+     "label_tr": "Düğme → zamanlayıcı → röle bobini"
+    }
+   ],
+   "ground": [
+    "anchor__tail_lamp_left__gnd",
+    "anchor__body__gnd_e9"
+   ],
+   "fuse": {
+    "id": "F16",
+    "box": "cabin",
+    "rating_a": 10,
+    "verified": true
+   },
+   "fuses": [
+    {
+     "id": "F16",
+     "box": "cabin",
+     "rating_a": 10,
+     "verified": true
+    }
+   ],
+   "relay": {
+    "id": "fog_rear_relay",
+    "verified": false
+   },
+   "wire_colors": [
+    "Ro: F16 → röle 30",
+    "Sw/Bl (siyah/mavi): röle 87 → römork prizi anahtarı → arka sis + gösterge pim 1",
+    "Br: E9"
+   ],
+   "loads": [
+    "lamp_fog_rear_left",
+    "lamp_fog_rear"
+   ],
+   "aciklama_tr": "Arka sis düğmesi (kısa far ya da ön sis açıkken) arka sis rölesini çektirir. F16'dan gelen akım siyah/mavi kabloyla sol arka stop lambasındaki sis ampulüne ve göstergedeki turuncu arka sis lambasına gider.",
+   "sources": [
+    "opelbook Astra G elektrik şeması 12 (Sis, park, geri vites, sinyal), https://www.opelbook.ru/img/astra/1856.jpg",
+    "opelbook Astra G elektrik şeması 20 (Gösterge paneli), https://www.opelbook.ru/img/astra/1864.jpg"
+   ],
+   "verified": true,
+   "notes_tr": [
+    "Astra G Caravan'da arka sisin yalnız sol (sürücü) tarafta mı olduğu doğrulanmadı; şema iki tarafı da gösteriyor."
+   ]
+  },
+  {
+   "id": "indicators_left",
+   "name_tr": "Sol sinyaller",
+   "group": "signalling",
+   "trigger": {
+    "control": "indicator_stalk",
+    "states": [
+     "left",
+     "left_lane"
+    ]
+   },
+   "requires": {
+    "ignition": "on",
+    "ignition_min": 2
+   },
+   "path": [
+    "anchor__battery__pos",
+    [
+     -0.45,
+     1.42,
+     0.82
+    ],
+    [
+     -0.56,
+     1.15,
+     0.83
+    ],
+    "anchor__fuse_box_engine__f1",
+    [
+     -0.45,
+     0.82,
+     0.79
+    ],
+    [
+     -0.55,
+     0.62,
+     0.74
+    ],
+    [
+     -0.55,
+     0.42,
+     0.66
+    ],
+    [
+     -0.38,
+     0.34,
+     0.66
+    ],
+    "anchor__ctl_ignition_key__in",
+    "anchor__ctl_ignition_key__out",
+    [
+     -0.38,
+     0.34,
+     0.66
+    ],
+    [
+     -0.55,
+     0.42,
+     0.66
+    ],
+    "anchor__fuse_box_cabin__f29",
+    [
+     -0.5,
+     0.36,
+     0.7
+    ],
+    "anchor__ctl_indicator_stalk__in",
+    "anchor__ctl_indicator_stalk__out",
+    [
+     -0.55,
+     0.45,
+     0.72
+    ],
+    "anchor__fuse_box_cabin__relay_indicator_left",
+    [
+     -0.55,
+     0.62,
+     0.74
+    ],
+    [
+     -0.45,
+     0.82,
+     0.79
+    ],
+    [
+     -0.5,
+     1.0,
+     0.8
+    ],
+    [
+     -0.45,
+     1.15,
+     0.8
+    ],
+    [
+     -0.52,
+     1.66,
+     0.74
+    ],
+    [
+     -0.67,
+     1.86,
+     0.73
+    ],
+    "anchor__headlamp_left__indicator"
+   ],
+   "branches": [
+    {
+     "from": [
+      -0.52,
+      1.66,
+      0.74
+     ],
+     "path": [
+      [
+       -0.52,
+       1.66,
+       0.74
+      ],
+      "anchor__side_repeater_left__bulb"
+     ],
+     "label_tr": "Çamurluk yan sinyali"
+    },
+    {
+     "from": "anchor__fuse_box_cabin__relay_indicator_left",
+     "path": [
+      "anchor__fuse_box_cabin__relay_indicator_left",
+      [
+       -0.7,
+       0.4,
+       0.32
+      ],
+      [
+       -0.71,
+       -0.4,
+       0.3
+      ],
+      [
+       -0.71,
+       -1.2,
+       0.32
+      ],
+      [
+       -0.69,
+       -1.75,
+       0.7
+      ],
+      [
+       -0.7,
+       -2.0,
+       0.9
+      ],
+      "anchor__tail_lamp_left__indicator"
+     ],
+     "label_tr": "Arka sinyal"
+    },
+    {
+     "from": "anchor__fuse_box_cabin__relay_indicator_left",
+     "path": [
+      "anchor__fuse_box_cabin__relay_indicator_left",
+      [
+       -0.5,
+       0.5,
+       0.8
+      ],
+      "anchor__instrument_cluster__conn"
+     ],
+     "label_tr": "Göstergedeki yeşil ok"
+    }
+   ],
+   "ground": [
+    "anchor__headlamp_left__gnd",
+    "anchor__body__gnd_e8"
+   ],
+   "fuse": {
+    "id": "F29",
+    "box": "cabin",
+    "rating_a": 10,
+    "verified": false,
+    "note_tr": "Sinyal kolu beslemesinin F29 (kl.15) olduğu varsayıldı; dörtlü flaşör F22 (kl.30)."
+   },
+   "fuses": [
+    {
+     "id": "F29",
+     "box": "cabin",
+     "rating_a": 10,
+     "verified": false
+    },
+    {
+     "id": "F22",
+     "box": "cabin",
+     "rating_a": 15,
+     "verified": false
+    }
+   ],
+   "relay": {
+    "id": "indicator_left_relay",
+    "driver": "çok fonksiyonlu zamanlayıcı (UEC, 123) yanıp sönme ritmini üretir",
+    "verified": true
+   },
+   "wire_colors": [
+    "Sw: kl.15 → sinyal kolu (124)",
+    "Sw/Ws / Sw/Gn: kol → zamanlayıcı",
+    "Sw/Ws: sinyal rölesi 87 → ön, yan ve arka sinyaller + gösterge",
+    "Br: E8/E9"
+   ],
+   "loads": [
+    "lamp_indicator_front_left",
+    "lamp_indicator_side_left",
+    "lamp_indicator_rear_left",
+    "lamp_turn_left"
+   ],
+   "aciklama_tr": "Sinyal kolu sol konuma gelince çok fonksiyonlu zamanlayıcı sol sinyal rölesini dakikada ~90 kez çektirip bırakır. Röle her kapanışta Sw/Ws kabloyla ön, çamurluk ve arka sinyal ampullerini ve göstergedeki oku yakar.",
+   "sources": [
+    "opelbook Astra G elektrik şeması 12 (Sis, park, geri vites, sinyal), https://www.opelbook.ru/img/astra/1856.jpg",
+    "opelbook Astra G elektrik şeması 14 (Çok fonksiyonlu zamanlayıcı (UEC)), https://www.opelbook.ru/img/astra/1858.jpg",
+    "opelbook Astra G elektrik şeması 20 (Gösterge paneli), https://www.opelbook.ru/img/astra/1864.jpg",
+    "opelbook kullanıcı kılavuzu 'Sigortalar' kabin kutusu tablosu, work/web/opelbook/img/astra_0646.jpg"
+   ],
+   "verified": true,
+   "notes_tr": [
+    "flasher: true — yükler tek flaşör rölesinin fazında ~1,5 Hz yanıp söner (sim/lamps.js). Şerit değiştirme (ilk kademe, yaylı) kol tutulduğu sürece yakar (kılavuz 'Switches and buttons')."
+   ],
+   "timing": {
+    "flash_hz": 1.5,
+    "flash_hz_verified": false
+   },
+   "flasher": true
+  },
+  {
+   "id": "indicators_right",
+   "name_tr": "Sağ sinyaller",
+   "group": "signalling",
+   "trigger": {
+    "control": "indicator_stalk",
+    "states": [
+     "right",
+     "right_lane"
+    ]
+   },
+   "requires": {
+    "ignition": "on",
+    "ignition_min": 2
+   },
+   "path": [
+    "anchor__battery__pos",
+    [
+     -0.45,
+     1.42,
+     0.82
+    ],
+    [
+     -0.56,
+     1.15,
+     0.83
+    ],
+    "anchor__fuse_box_engine__f1",
+    [
+     -0.45,
+     0.82,
+     0.79
+    ],
+    [
+     -0.55,
+     0.62,
+     0.74
+    ],
+    [
+     -0.55,
+     0.42,
+     0.66
+    ],
+    [
+     -0.38,
+     0.34,
+     0.66
+    ],
+    "anchor__ctl_ignition_key__in",
+    "anchor__ctl_ignition_key__out",
+    [
+     -0.38,
+     0.34,
+     0.66
+    ],
+    [
+     -0.55,
+     0.42,
+     0.66
+    ],
+    "anchor__fuse_box_cabin__f29",
+    [
+     -0.5,
+     0.36,
+     0.7
+    ],
+    "anchor__ctl_indicator_stalk__in",
+    "anchor__ctl_indicator_stalk__out",
+    [
+     -0.55,
+     0.45,
+     0.72
+    ],
+    "anchor__fuse_box_cabin__relay_indicator_right",
+    [
+     -0.55,
+     0.62,
+     0.74
+    ],
+    [
+     -0.45,
+     0.82,
+     0.79
+    ],
+    [
+     -0.5,
+     1.0,
+     0.8
+    ],
+    [
+     -0.45,
+     1.15,
+     0.8
+    ],
+    [
+     -0.52,
+     1.66,
+     0.74
+    ],
+    [
+     -0.67,
+     1.86,
+     0.73
+    ],
+    [
+     -0.45,
+     1.98,
+     0.8
+    ],
+    [
+     0.0,
+     1.99,
+     0.81
+    ],
+    [
+     0.45,
+     1.98,
+     0.8
+    ],
+    [
+     0.66,
+     1.9,
+     0.73
+    ],
+    "anchor__headlamp_right__indicator"
+   ],
+   "branches": [
+    {
+     "from": [
+      -0.52,
+      1.66,
+      0.74
+     ],
+     "path": [
+      [
+       -0.52,
+       1.66,
+       0.74
+      ],
+      "anchor__side_repeater_right__bulb"
+     ],
+     "label_tr": "Çamurluk yan sinyali"
+    },
+    {
+     "from": "anchor__fuse_box_cabin__relay_indicator_right",
+     "path": [
+      "anchor__fuse_box_cabin__relay_indicator_right",
+      [
+       -0.7,
+       0.4,
+       0.32
+      ],
+      [
+       -0.71,
+       -0.4,
+       0.3
+      ],
+      [
+       -0.71,
+       -1.2,
+       0.32
+      ],
+      [
+       -0.69,
+       -1.75,
+       0.7
+      ],
+      [
+       -0.7,
+       -2.0,
+       0.9
+      ],
+      [
+       -0.5,
+       -2.03,
+       0.72
+      ],
+      [
+       0.0,
+       -2.04,
+       0.72
+      ],
+      [
+       0.5,
+       -2.03,
+       0.72
+      ],
+      [
+       0.7,
+       -2.0,
+       0.9
+      ],
+      "anchor__tail_lamp_right__indicator"
+     ],
+     "label_tr": "Arka sinyal"
+    },
+    {
+     "from": "anchor__fuse_box_cabin__relay_indicator_right",
+     "path": [
+      "anchor__fuse_box_cabin__relay_indicator_right",
+      [
+       -0.5,
+       0.5,
+       0.8
+      ],
+      "anchor__instrument_cluster__conn"
+     ],
+     "label_tr": "Göstergedeki yeşil ok"
+    }
+   ],
+   "ground": [
+    "anchor__headlamp_right__gnd",
+    "anchor__body__gnd_e8"
+   ],
+   "fuse": {
+    "id": "F29",
+    "box": "cabin",
+    "rating_a": 10,
+    "verified": false,
+    "note_tr": "Sinyal kolu beslemesinin F29 (kl.15) olduğu varsayıldı; dörtlü flaşör F22 (kl.30)."
+   },
+   "fuses": [
+    {
+     "id": "F29",
+     "box": "cabin",
+     "rating_a": 10,
+     "verified": false
+    },
+    {
+     "id": "F22",
+     "box": "cabin",
+     "rating_a": 15,
+     "verified": false
+    }
+   ],
+   "relay": {
+    "id": "indicator_right_relay",
+    "driver": "çok fonksiyonlu zamanlayıcı (UEC, 123) yanıp sönme ritmini üretir",
+    "verified": true
+   },
+   "wire_colors": [
+    "Sw: kl.15 → sinyal kolu (124)",
+    "Sw/Ws / Sw/Gn: kol → zamanlayıcı",
+    "Sw/Gn: sinyal rölesi 87 → ön, yan ve arka sinyaller + gösterge",
+    "Br: E8/E9"
+   ],
+   "loads": [
+    "lamp_indicator_front_right",
+    "lamp_indicator_side_right",
+    "lamp_indicator_rear_right",
+    "lamp_turn_right"
+   ],
+   "aciklama_tr": "Sinyal kolu sağ konuma gelince çok fonksiyonlu zamanlayıcı sağ sinyal rölesini dakikada ~90 kez çektirip bırakır. Röle her kapanışta Sw/Gn kabloyla ön, çamurluk ve arka sinyal ampullerini ve göstergedeki oku yakar.",
+   "sources": [
+    "opelbook Astra G elektrik şeması 12 (Sis, park, geri vites, sinyal), https://www.opelbook.ru/img/astra/1856.jpg",
+    "opelbook Astra G elektrik şeması 14 (Çok fonksiyonlu zamanlayıcı (UEC)), https://www.opelbook.ru/img/astra/1858.jpg",
+    "opelbook Astra G elektrik şeması 20 (Gösterge paneli), https://www.opelbook.ru/img/astra/1864.jpg",
+    "opelbook kullanıcı kılavuzu 'Sigortalar' kabin kutusu tablosu, work/web/opelbook/img/astra_0646.jpg"
+   ],
+   "verified": true,
+   "notes_tr": [
+    "flasher: true — yükler tek flaşör rölesinin fazında ~1,5 Hz yanıp söner (sim/lamps.js). Şerit değiştirme (ilk kademe, yaylı) kol tutulduğu sürece yakar (kılavuz 'Switches and buttons')."
+   ],
+   "timing": {
+    "flash_hz": 1.5,
+    "flash_hz_verified": false
+   },
+   "flasher": true
+  },
+  {
+   "id": "hazard",
+   "name_tr": "Dörtlü flaşör",
+   "group": "signalling",
+   "trigger": {
+    "control": "hazard_switch",
+    "states": [
+     "on"
+    ]
+   },
+   "requires": {
+    "ignition": "any",
+    "ignition_min": 0
+   },
+   "path": [
+    "anchor__battery__pos",
+    [
+     -0.45,
+     1.42,
+     0.82
+    ],
+    [
+     -0.56,
+     1.15,
+     0.83
+    ],
+    "anchor__fuse_box_engine__f2",
+    [
+     -0.45,
+     0.82,
+     0.79
+    ],
+    [
+     -0.55,
+     0.62,
+     0.74
+    ],
+    "anchor__fuse_box_cabin__f22",
+    [
+     -0.45,
+     0.5,
+     0.62
+    ],
+    [
+     -0.1,
+     0.48,
+     0.62
+    ],
+    "anchor__ctl_hazard_switch__in",
+    "anchor__ctl_hazard_switch__out",
+    [
+     -0.3,
+     0.45,
+     0.75
+    ],
+    "anchor__fuse_box_cabin__relay_indicator_left"
+   ],
+   "branches": [
+    {
+     "from": "anchor__fuse_box_cabin__relay_indicator_left",
+     "path": [
+      "anchor__fuse_box_cabin__relay_indicator_left",
+      [
+       -0.55,
+       0.62,
+       0.74
+      ],
+      [
+       -0.45,
+       0.82,
+       0.79
+      ],
+      [
+       -0.5,
+       1.0,
+       0.8
+      ],
+      [
+       -0.45,
+       1.15,
+       0.8
+      ],
+      [
+       -0.52,
+       1.66,
+       0.74
+      ],
+      [
+       -0.67,
+       1.86,
+       0.73
+      ],
+      "anchor__headlamp_left__indicator"
+     ],
+     "label_tr": "Sol ön"
+    },
+    {
+     "from": "anchor__fuse_box_cabin__relay_indicator_right",
+     "path": [
+      "anchor__fuse_box_cabin__relay_indicator_right",
+      [
+       -0.55,
+       0.62,
+       0.74
+      ],
+      [
+       -0.45,
+       0.82,
+       0.79
+      ],
+      [
+       -0.5,
+       1.0,
+       0.8
+      ],
+      [
+       -0.45,
+       1.15,
+       0.8
+      ],
+      [
+       -0.52,
+       1.66,
+       0.74
+      ],
+      [
+       -0.67,
+       1.86,
+       0.73
+      ],
+      [
+       -0.45,
+       1.98,
+       0.8
+      ],
+      [
+       0.0,
+       1.99,
+       0.81
+      ],
+      [
+       0.45,
+       1.98,
+       0.8
+      ],
+      [
+       0.66,
+       1.9,
+       0.73
+      ],
+      "anchor__headlamp_right__indicator"
+     ],
+     "label_tr": "Sağ ön"
+    },
+    {
+     "from": "anchor__fuse_box_cabin__relay_indicator_left",
+     "path": [
+      "anchor__fuse_box_cabin__relay_indicator_left",
+      [
+       -0.7,
+       0.4,
+       0.32
+      ],
+      [
+       -0.71,
+       -0.4,
+       0.3
+      ],
+      [
+       -0.71,
+       -1.2,
+       0.32
+      ],
+      [
+       -0.69,
+       -1.75,
+       0.7
+      ],
+      [
+       -0.7,
+       -2.0,
+       0.9
+      ],
+      "anchor__tail_lamp_left__indicator"
+     ],
+     "label_tr": "Sol arka"
+    },
+    {
+     "from": "anchor__fuse_box_cabin__relay_indicator_right",
+     "path": [
+      "anchor__fuse_box_cabin__relay_indicator_right",
+      [
+       -0.7,
+       0.4,
+       0.32
+      ],
+      [
+       -0.71,
+       -0.4,
+       0.3
+      ],
+      [
+       -0.71,
+       -1.2,
+       0.32
+      ],
+      [
+       -0.69,
+       -1.75,
+       0.7
+      ],
+      [
+       -0.7,
+       -2.0,
+       0.9
+      ],
+      [
+       -0.5,
+       -2.03,
+       0.72
+      ],
+      [
+       0.0,
+       -2.04,
+       0.72
+      ],
+      [
+       0.5,
+       -2.03,
+       0.72
+      ],
+      [
+       0.7,
+       -2.0,
+       0.9
+      ],
+      "anchor__tail_lamp_right__indicator"
+     ],
+     "label_tr": "Sağ arka"
+    }
+   ],
+   "ground": [
+    "anchor__body__gnd_e8",
+    "anchor__body__gnd_e9"
+   ],
+   "fuse": {
+    "id": "F22",
+    "box": "cabin",
+    "rating_a": 15,
+    "verified": true,
+    "note_tr": "F22: 'dörtlü flaşör, ekran, yol bilgisayarı, ikaz lambaları' 15 A"
+   },
+   "fuses": [
+    {
+     "id": "F22",
+     "box": "cabin",
+     "rating_a": 15,
+     "verified": true,
+     "note_tr": "F22: 'dörtlü flaşör, ekran, yol bilgisayarı, ikaz lambaları' 15 A"
+    }
+   ],
+   "relay": {
+    "id": "indicator_left_relay+indicator_right_relay",
+    "verified": true
+   },
+   "wire_colors": [
+    "Sw/Ro → F22 → dörtlü düğmesi (125) pim 4",
+    "Sw/Ws ve Sw/Gn: iki taraf birlikte"
+   ],
+   "loads": [
+    "lamp_indicator_front_left",
+    "lamp_indicator_front_right",
+    "lamp_indicator_side_left",
+    "lamp_indicator_side_right",
+    "lamp_indicator_rear_left",
+    "lamp_indicator_rear_right",
+    "lamp_turn_left",
+    "lamp_turn_right",
+    "lamp_hazard"
+   ],
+   "aciklama_tr": "Dörtlü düğmesi kontaktan bağımsızdır: akünün sürekli artısı F22'den düğmeye gelir, zamanlayıcı iki sinyal rölesini aynı anda yakıp söndürür ve altı sinyal ampulü birlikte yanıp söner. Düğmenin içindeki kırmızı lamba da yanıp söner.",
+   "sources": [
+    "opelbook Astra G elektrik şeması 12 (Sis, park, geri vites, sinyal), https://www.opelbook.ru/img/astra/1856.jpg",
+    "opelbook Astra G elektrik şeması 14 (Çok fonksiyonlu zamanlayıcı (UEC)), https://www.opelbook.ru/img/astra/1858.jpg",
+    "opelbook kullanıcı kılavuzu 'Sigortalar' kabin kutusu tablosu, work/web/opelbook/img/astra_0646.jpg"
+   ],
+   "verified": true,
+   "notes_tr": [
+    "flasher: true — yükler tek flaşör rölesinin fazında ~1,5 Hz yanıp söner (sim/lamps.js). Şerit değiştirme (ilk kademe, yaylı) kol tutulduğu sürece yakar (kılavuz 'Switches and buttons')."
+   ],
+   "flasher": true
+  },
+  {
+   "id": "brake_lights",
+   "name_tr": "Fren (stop) lambaları",
+   "group": "signalling",
+   "trigger": {
+    "control": "brake_pedal",
+    "states": [
+     "pressed"
+    ]
+   },
+   "requires": {
+    "ignition": "on",
+    "ignition_min": 2
+   },
+   "path": [
+    "anchor__battery__pos",
+    [
+     -0.45,
+     1.42,
+     0.82
+    ],
+    [
+     -0.56,
+     1.15,
+     0.83
+    ],
+    "anchor__fuse_box_engine__f1",
+    [
+     -0.45,
+     0.82,
+     0.79
+    ],
+    [
+     -0.55,
+     0.62,
+     0.74
+    ],
+    [
+     -0.55,
+     0.42,
+     0.66
+    ],
+    [
+     -0.38,
+     0.34,
+     0.66
+    ],
+    "anchor__ctl_ignition_key__in",
+    "anchor__ctl_ignition_key__out",
+    [
+     -0.38,
+     0.34,
+     0.66
+    ],
+    [
+     -0.55,
+     0.42,
+     0.66
+    ],
+    "anchor__fuse_box_cabin__f38",
+    [
+     -0.4,
+     0.55,
+     0.5
+    ],
+    "anchor__ctl_brake_pedal__in",
+    "anchor__ctl_brake_pedal__out",
+    [
+     -0.6,
+     0.5,
+     0.4
+    ],
+    [
+     -0.7,
+     0.4,
+     0.32
+    ],
+    [
+     -0.71,
+     -0.4,
+     0.3
+    ],
+    [
+     -0.71,
+     -1.2,
+     0.32
+    ],
+    [
+     -0.69,
+     -1.75,
+     0.7
+    ],
+    [
+     -0.7,
+     -2.0,
+     0.9
+    ],
+    "anchor__tail_lamp_left__brake"
+   ],
+   "branches": [
+    {
+     "from": [
+      -0.7,
+      -2.0,
+      0.9
+     ],
+     "path": [
+      [
+       -0.7,
+       -2.0,
+       0.9
+      ],
+      [
+       -0.5,
+       -2.03,
+       0.72
+      ],
+      [
+       0.0,
+       -2.04,
+       0.72
+      ],
+      [
+       0.5,
+       -2.03,
+       0.72
+      ],
+      [
+       0.7,
+       -2.0,
+       0.9
+      ],
+      "anchor__tail_lamp_right__brake"
+     ],
+     "label_tr": "Sağ stop"
+    },
+    {
+     "from": [
+      -0.69,
+      -1.75,
+      0.7
+     ],
+     "path": [
+      [
+       -0.69,
+       -1.75,
+       0.7
+      ],
+      [
+       -0.45,
+       -1.95,
+       1.3
+      ],
+      [
+       -0.2,
+       -2.02,
+       1.2
+      ],
+      "anchor__brake_lamp_high__bulb"
+     ],
+     "label_tr": "Üst (3.) stop lambası"
+    },
+    {
+     "from": "anchor__ctl_brake_pedal__out",
+     "path": [
+      "anchor__ctl_brake_pedal__out",
+      [
+       0.2,
+       0.5,
+       0.38
+      ],
+      "anchor__tcm__conn"
+     ],
+     "label_tr": "Otomatik şanzıman beynine fren sinyali (vites kolu kilidi)"
+    }
+   ],
+   "ground": [
+    "anchor__tail_lamp_left__gnd",
+    "anchor__body__gnd_e9"
+   ],
+   "fuse": {
+    "id": "F38",
+    "box": "cabin",
+    "rating_a": 10,
+    "verified": true,
+    "note_tr": "F38: 'fren lambaları, otomatik şanzıman, ekran, hız sabitleyici' 10 A"
+   },
+   "fuses": [
+    {
+     "id": "F38",
+     "box": "cabin",
+     "rating_a": 10,
+     "verified": true,
+     "note_tr": "F38: 'fren lambaları, otomatik şanzıman, ekran, hız sabitleyici' 10 A"
+    }
+   ],
+   "relay": null,
+   "wire_colors": [
+    "Sw: kl.15 → F38 → fren lambası anahtarı (109) B",
+    "Sw/Ge (siyah/sarı): anahtar A → stop lambaları 'b' ve üst stop (110)",
+    "Br: E9"
+   ],
+   "loads": [
+    "lamp_brake_left",
+    "lamp_brake_right",
+    "lamp_brake_high"
+   ],
+   "aciklama_tr": "Fren pedalına basınca pedalın üstündeki anahtar kapanır. Kontak açıkken F38'den gelen akım siyah/sarı kabloyla iki arka stop lambasına ve bagaj kapağının üstündeki üçüncü stop lambasına gider. Aynı sinyal otomatik şanzıman beynine de gider: P konumundan çıkmak için frene basmak gerekir.",
+   "sources": [
+    "opelbook Astra G elektrik şeması 13 (Plaka, fren lambası, iç aydınlatma, arka cam ısıtma, çakmak), https://www.opelbook.ru/img/astra/1857.jpg",
+    "opelbook Astra G elektrik şeması 17 (Klima + otomatik şanzıman), https://www.opelbook.ru/img/astra/1861.jpg"
+   ],
+   "verified": true,
+   "notes_tr": [
+    "Bu araçta stoplar kontak kapalıyken yanmaz (kl.15 beslemesi, şema 13)."
+   ]
+  },
+  {
+   "id": "reversing_lights",
+   "name_tr": "Geri vites lambaları (AF13 seçici anahtarı üzerinden)",
+   "group": "signalling",
+   "trigger": {
+    "control": "gear_selector",
+    "states": [
+     "R"
+    ]
+   },
+   "requires": {
+    "ignition": "on",
+    "ignition_min": 2
+   },
+   "path": [
+    "anchor__battery__pos",
+    [
+     -0.45,
+     1.42,
+     0.82
+    ],
+    [
+     -0.56,
+     1.15,
+     0.83
+    ],
+    "anchor__fuse_box_engine__f1",
+    [
+     -0.45,
+     0.82,
+     0.79
+    ],
+    [
+     -0.55,
+     0.62,
+     0.74
+    ],
+    [
+     -0.55,
+     0.42,
+     0.66
+    ],
+    [
+     -0.38,
+     0.34,
+     0.66
+    ],
+    "anchor__ctl_ignition_key__in",
+    "anchor__ctl_ignition_key__out",
+    [
+     -0.38,
+     0.34,
+     0.66
+    ],
+    [
+     -0.55,
+     0.42,
+     0.66
+    ],
+    "anchor__fuse_box_cabin__f29",
+    [
+     -0.55,
+     0.62,
+     0.74
+    ],
+    [
+     -0.45,
+     0.82,
+     0.79
+    ],
+    [
+     -0.5,
+     1.0,
+     0.8
+    ],
+    [
+     -0.5,
+     1.15,
+     0.72
+    ],
+    "anchor__selector_switch__conn",
+    [
+     -0.5,
+     1.15,
+     0.72
+    ],
+    [
+     -0.45,
+     0.82,
+     0.79
+    ],
+    [
+     -0.55,
+     0.62,
+     0.74
+    ],
+    [
+     -0.7,
+     0.4,
+     0.32
+    ],
+    [
+     -0.71,
+     -0.4,
+     0.3
+    ],
+    [
+     -0.71,
+     -1.2,
+     0.32
+    ],
+    [
+     -0.69,
+     -1.75,
+     0.7
+    ],
+    [
+     -0.7,
+     -2.0,
+     0.9
+    ],
+    "anchor__tail_lamp_left__reverse"
+   ],
+   "branches": [
+    {
+     "from": [
+      -0.7,
+      -2.0,
+      0.9
+     ],
+     "path": [
+      [
+       -0.7,
+       -2.0,
+       0.9
+      ],
+      [
+       -0.5,
+       -2.03,
+       0.72
+      ],
+      [
+       0.0,
+       -2.04,
+       0.72
+      ],
+      [
+       0.5,
+       -2.03,
+       0.72
+      ],
+      [
+       0.7,
+       -2.0,
+       0.9
+      ],
+      "anchor__tail_lamp_right__reverse"
+     ],
+     "label_tr": "Sağ geri vites lambası"
+    }
+   ],
+   "ground": [
+    "anchor__tail_lamp_left__gnd",
+    "anchor__body__gnd_e9"
+   ],
+   "fuse": {
+    "id": "F29",
+    "box": "cabin",
+    "rating_a": 10,
+    "verified": true,
+    "note_tr": "F29: 'dörtlü flaşör, iç aydınlatma, otomatik şanzıman' 10 A; şema 12'de geri vites anahtarı F29'dan beslenir"
+   },
+   "fuses": [
+    {
+     "id": "F29",
+     "box": "cabin",
+     "rating_a": 10,
+     "verified": true,
+     "note_tr": "F29: 'dörtlü flaşör, iç aydınlatma, otomatik şanzıman' 10 A; şema 12'de geri vites anahtarı F29'dan beslenir"
+    }
+   ],
+   "relay": null,
+   "wire_colors": [
+    "Sw: kl.15 → F29 → seçici anahtar (151) pim 9 (Sw/Ro)",
+    "Ws/Sw (beyaz/siyah): pim 7 → geri vites lambaları 'd'",
+    "Br: E9"
+   ],
+   "loads": [
+    "lamp_reverse_left",
+    "lamp_reverse_right"
+   ],
+   "aciklama_tr": "Otomatik şanzımanda ayrı bir geri vites müşiri yoktur: şanzıman gövdesindeki aynı seçici konum anahtarı kol R'deyken F29'dan gelen akımı beyaz/siyah kabloyla iki arka geri vites lambasına verir. Bu anahtar P/N'de marşa izin veren anahtarla aynı parçadır.",
+   "sources": [
+    "opelbook Astra G elektrik şeması 12 (Sis, park, geri vites, sinyal), https://www.opelbook.ru/img/astra/1856.jpg",
+    "opelbook Astra G elektrik şeması 17 (Klima + otomatik şanzıman), https://www.opelbook.ru/img/astra/1861.jpg",
+    "opelbook transmission/automatic 'Şanzıman kumanda anahtarları': marş/geri vites kilit anahtarı şanzıman gövdesinde, marşa yalnız P/N'de izin verir, R'de geri vites lambasını yakar"
+   ],
+   "verified": true,
+   "notes_tr": []
+  },
+  {
+   "id": "horn",
+   "name_tr": "Korna",
+   "group": "signalling",
+   "trigger": {
+    "control": "horn",
+    "states": [
+     "pressed"
+    ]
+   },
+   "requires": {
+    "ignition": "any",
+    "ignition_min": 0
+   },
+   "path": [
+    "anchor__battery__pos",
+    [
+     -0.45,
+     1.42,
+     0.82
+    ],
+    [
+     -0.56,
+     1.15,
+     0.83
+    ],
+    "anchor__fuse_box_engine__f2",
+    [
+     -0.45,
+     0.82,
+     0.79
+    ],
+    [
+     -0.55,
+     0.62,
+     0.74
+    ],
+    "anchor__fuse_box_cabin__f10",
+    "anchor__fuse_box_cabin__relay_horn",
+    [
+     -0.55,
+     0.62,
+     0.74
+    ],
+    [
+     -0.45,
+     0.82,
+     0.79
+    ],
+    [
+     -0.5,
+     1.0,
+     0.8
+    ],
+    [
+     -0.45,
+     1.15,
+     0.8
+    ],
+    [
+     -0.52,
+     1.66,
+     0.74
+    ],
+    [
+     -0.55,
+     1.95,
+     0.5
+    ],
+    "anchor__horn__conn"
+   ],
+   "branches": [
+    {
+     "from": "anchor__horn__conn",
+     "path": [
+      "anchor__horn__conn",
+      "anchor__horn__conn_2"
+     ],
+     "label_tr": "İkinci korna"
+    },
+    {
+     "from": "anchor__fuse_box_cabin__relay_horn",
+     "path": [
+      "anchor__fuse_box_cabin__relay_horn",
+      [
+       -0.45,
+       0.35,
+       0.68
+      ],
+      "anchor__ctl_horn__in",
+      "anchor__ctl_horn__out",
+      "anchor__body__gnd_e4"
+     ],
+     "label_tr": "Röle bobini: 85 (Br/Ws) → direksiyon spiral kablosu → korna düğmesi → E4 şase"
+    }
+   ],
+   "ground": [
+    "anchor__horn__conn_2",
+    "anchor__body__gnd_e8"
+   ],
+   "fuse": {
+    "id": "F10",
+    "box": "cabin",
+    "rating_a": 15,
+    "verified": true
+   },
+   "fuses": [
+    {
+     "id": "F10",
+     "box": "cabin",
+     "rating_a": 15,
+     "verified": true
+    }
+   ],
+   "relay": {
+    "id": "horn_relay",
+    "location_tr": "Kabin sigorta kutusu (kapak simgesi)",
+    "verified": true
+   },
+   "wire_colors": [
+    "Sw/Ro → F10 → Ro: röle 30 ve 86",
+    "Br/Ws: röle 85 → spiral kablo → korna düğmesi → Br → E4",
+    "Ro/Br (kırmızı/kahve): röle 87 → kornalar",
+    "Br: kornalar → E8"
+   ],
+   "loads": [
+    "horn"
+   ],
+   "aciklama_tr": "Direksiyon göbeğine basınca korna rölesinin bobini spiral kablo ve düğme üzerinden şaseye çekilir. Röle kapanır ve F10 (15 A) sigortasından gelen sürekli artı kırmızı/kahve kabloyla tampon arkasındaki kornalara gider. Kontak kapalıyken de çalışır.",
+   "sources": [
+    "opelbook Astra G elektrik şeması 15 (Korna, torpido lambası, merkezi kilit), https://www.opelbook.ru/img/astra/1859.jpg",
+    "opelbook kullanıcı kılavuzu 'Sigortalar' kabin kutusu tablosu, work/web/opelbook/img/astra_0646.jpg"
+   ],
+   "verified": true,
+   "notes_tr": []
+  },
+  {
+   "id": "wiper_front",
+   "name_tr": "Ön cam silecekleri",
+   "group": "wipers",
+   "trigger": {
+    "control": "wiper_stalk",
+    "states": [
+     "single",
+     "int",
+     "slow",
+     "fast"
+    ]
+   },
+   "requires": {
+    "ignition": "on",
+    "ignition_min": 2
+   },
+   "path": [
+    "anchor__battery__pos",
+    [
+     -0.45,
+     1.42,
+     0.82
+    ],
+    [
+     -0.56,
+     1.15,
+     0.83
+    ],
+    "anchor__fuse_box_engine__f1",
+    [
+     -0.45,
+     0.82,
+     0.79
+    ],
+    [
+     -0.55,
+     0.62,
+     0.74
+    ],
+    [
+     -0.55,
+     0.42,
+     0.66
+    ],
+    [
+     -0.38,
+     0.34,
+     0.66
+    ],
+    "anchor__ctl_ignition_key__in",
+    "anchor__ctl_ignition_key__out",
+    [
+     -0.38,
+     0.34,
+     0.66
+    ],
+    [
+     -0.55,
+     0.42,
+     0.66
+    ],
+    "anchor__fuse_box_cabin__f14",
+    [
+     -0.4,
+     0.36,
+     0.7
+    ],
+    "anchor__ctl_wiper_stalk__in",
+    "anchor__ctl_wiper_stalk__out",
+    [
+     -0.45,
+     0.6,
+     0.8
+    ],
+    [
+     -0.3,
+     0.82,
+     0.9
+    ],
+    "anchor__wiper_motor_front__conn"
+   ],
+   "branches": [
+    {
+     "from": "anchor__ctl_wiper_stalk__out",
+     "path": [
+      "anchor__ctl_wiper_stalk__out",
+      [
+       -0.55,
+       0.45,
+       0.72
+      ],
+      "anchor__fuse_box_cabin__relay_wiper",
+      [
+       -0.45,
+       0.82,
+       0.88
+      ],
+      "anchor__wiper_motor_front__conn"
+     ],
+     "label_tr": "Aralıklı: zamanlayıcı → silecek rölesi → motor 53"
+    }
+   ],
+   "ground": [
+    "anchor__wiper_motor_front__conn",
+    "anchor__body__gnd_e8"
+   ],
+   "fuse": {
+    "id": "F14",
+    "box": "cabin",
+    "rating_a": 30,
+    "verified": true
+   },
+   "fuses": [
+    {
+     "id": "F14",
+     "box": "cabin",
+     "rating_a": 30,
+     "verified": true
+    }
+   ],
+   "relay": {
+    "id": "wiper_relay",
+    "verified": true
+   },
+   "wire_colors": [
+    "Sw → F14 → Sw/Vi (siyah/mor): kol pim 4",
+    "Ge (sarı): yavaş (53)",
+    "Ws (beyaz): hızlı (53b)",
+    "Gn/Sw/Vi: park (53a/53e)",
+    "Br: E8"
+   ],
+   "loads": [
+    "wiper_motor_front"
+   ],
+   "aciklama_tr": "Sağ kol aşağı doğru: aralıklı, 1. hız, 2. hız. Kontak açıkken F14 (30 A) sigortası kolu besler; kol yavaşta sarı, hızlıda beyaz kabloyla motoru sürer. Aralıklıda çok fonksiyonlu zamanlayıcı silecek rölesini birkaç saniyede bir çektirir. Kapatınca motor park kontağı kolları cam dibine getirene kadar dönmeye devam eder.",
+   "sources": [
+    "opelbook Astra G elektrik şeması 9 (X20XEV devamı + silecek/yıkayıcı), https://www.opelbook.ru/img/astra/1853.jpg",
+    "opelbook Astra G elektrik şeması 14 (Çok fonksiyonlu zamanlayıcı (UEC)), https://www.opelbook.ru/img/astra/1858.jpg"
+   ],
+   "verified": true,
+   "notes_tr": [],
+   "states_behaviour": {
+    "int": "zamanlayıcı röleyle aralıklı",
+    "slow": "53 yavaş sargı",
+    "fast": "53b hızlı fırça"
+   }
+  },
+  {
+   "id": "washer_front",
+   "name_tr": "Ön cam yıkayıcı pompası",
+   "group": "wipers",
+   "trigger": {
+    "control": "wiper_stalk",
+    "states": [
+     "wash"
+    ]
+   },
+   "requires": {
+    "ignition": "on",
+    "ignition_min": 2
+   },
+   "path": [
+    "anchor__battery__pos",
+    [
+     -0.45,
+     1.42,
+     0.82
+    ],
+    [
+     -0.56,
+     1.15,
+     0.83
+    ],
+    "anchor__fuse_box_engine__f1",
+    [
+     -0.45,
+     0.82,
+     0.79
+    ],
+    [
+     -0.55,
+     0.62,
+     0.74
+    ],
+    [
+     -0.55,
+     0.42,
+     0.66
+    ],
+    [
+     -0.38,
+     0.34,
+     0.66
+    ],
+    "anchor__ctl_ignition_key__in",
+    "anchor__ctl_ignition_key__out",
+    [
+     -0.38,
+     0.34,
+     0.66
+    ],
+    [
+     -0.55,
+     0.42,
+     0.66
+    ],
+    "anchor__fuse_box_cabin__f14",
+    [
+     -0.4,
+     0.36,
+     0.7
+    ],
+    "anchor__ctl_wiper_stalk__in",
+    "anchor__ctl_wiper_stalk__out",
+    [
+     -0.55,
+     0.62,
+     0.74
+    ],
+    [
+     -0.45,
+     0.82,
+     0.79
+    ],
+    [
+     -0.5,
+     1.0,
+     0.8
+    ],
+    [
+     -0.45,
+     1.15,
+     0.8
+    ],
+    [
+     -0.52,
+     1.66,
+     0.74
+    ],
+    [
+     -0.66,
+     1.8,
+     0.5
+    ],
+    "anchor__washer_pump__conn"
+   ],
+   "branches": [],
+   "ground": [
+    "anchor__washer_pump__conn",
+    "anchor__body__gnd_e8"
+   ],
+   "fuse": {
+    "id": "F14",
+    "box": "cabin",
+    "rating_a": 30,
+    "verified": true
+   },
+   "fuses": [
+    {
+     "id": "F14",
+     "box": "cabin",
+     "rating_a": 30,
+     "verified": true
+    }
+   ],
+   "relay": null,
+   "wire_colors": [
+    "Sw/Gr / Sw/Ro: kol → yıkayıcı pompası (74)",
+    "Br: E8"
+   ],
+   "loads": [
+    "washer_pump"
+   ],
+   "aciklama_tr": "Kolu direksiyona doğru çekince pompa çalışır ve sol ön köşedeki depodan suyu fıskiyelere basar; zamanlayıcı aynı anda silecekleri birkaç tur çalıştırır.",
+   "sources": [
+    "opelbook Astra G elektrik şeması 9 (X20XEV devamı + silecek/yıkayıcı), https://www.opelbook.ru/img/astra/1853.jpg",
+    "opelbook Astra G elektrik şeması 14 (Çok fonksiyonlu zamanlayıcı (UEC)), https://www.opelbook.ru/img/astra/1858.jpg"
+   ],
+   "verified": true,
+   "notes_tr": []
+  },
+  {
+   "id": "wiper_rear",
+   "name_tr": "Arka cam sileceği",
+   "group": "wipers",
+   "trigger": {
+    "control": "wiper_stalk",
+    "states": [
+     "rear",
+     "rear_wash"
+    ]
+   },
+   "requires": {
+    "ignition": "on",
+    "ignition_min": 2
+   },
+   "path": [
+    "anchor__battery__pos",
+    [
+     -0.45,
+     1.42,
+     0.82
+    ],
+    [
+     -0.56,
+     1.15,
+     0.83
+    ],
+    "anchor__fuse_box_engine__f1",
+    [
+     -0.45,
+     0.82,
+     0.79
+    ],
+    [
+     -0.55,
+     0.62,
+     0.74
+    ],
+    [
+     -0.55,
+     0.42,
+     0.66
+    ],
+    [
+     -0.38,
+     0.34,
+     0.66
+    ],
+    "anchor__ctl_ignition_key__in",
+    "anchor__ctl_ignition_key__out",
+    [
+     -0.38,
+     0.34,
+     0.66
+    ],
+    [
+     -0.55,
+     0.42,
+     0.66
+    ],
+    "anchor__fuse_box_cabin__f14",
+    [
+     -0.4,
+     0.36,
+     0.7
+    ],
+    "anchor__ctl_wiper_stalk__in",
+    "anchor__ctl_wiper_stalk__out",
+    [
+     -0.55,
+     0.45,
+     0.72
+    ],
+    "anchor__fuse_box_cabin__relay_rear_wiper",
+    [
+     -0.7,
+     0.4,
+     0.32
+    ],
+    [
+     -0.71,
+     -0.4,
+     0.3
+    ],
+    [
+     -0.71,
+     -1.2,
+     0.32
+    ],
+    [
+     -0.45,
+     -1.95,
+     1.3
+    ],
+    [
+     -0.2,
+     -2.02,
+     1.2
+    ],
+    "anchor__wiper_motor_rear__conn"
+   ],
+   "branches": [],
+   "ground": [
+    "anchor__wiper_motor_rear__conn",
+    "anchor__body__gnd_e10"
+   ],
+   "fuse": {
+    "id": "F14",
+    "box": "cabin",
+    "rating_a": 30,
+    "verified": true
+   },
+   "fuses": [
+    {
+     "id": "F14",
+     "box": "cabin",
+     "rating_a": 30,
+     "verified": true
+    }
+   ],
+   "relay": {
+    "id": "rear_wiper_relay",
+    "verified": true
+   },
+   "wire_colors": [
+    "Sw/Vi: röle 30",
+    "Bl (mavi): röle 87 → arka silecek motoru 53a",
+    "Br: E8/E10"
+   ],
+   "loads": [
+    "wiper_motor_rear"
+   ],
+   "aciklama_tr": "Kolu ileri itince zamanlayıcı arka silecek rölesini çektirir, akım mavi kabloyla bagaj kapağındaki arka silecek motoruna gider. Daha ileri itilirse arka yıkayıcı da çalışır.",
+   "sources": [
+    "opelbook Astra G elektrik şeması 9 (X20XEV devamı + silecek/yıkayıcı), https://www.opelbook.ru/img/astra/1853.jpg",
+    "opelbook Astra G elektrik şeması 14 (Çok fonksiyonlu zamanlayıcı (UEC)), https://www.opelbook.ru/img/astra/1858.jpg"
+   ],
+   "verified": true,
+   "notes_tr": []
+  },
+  {
+   "id": "washer_rear",
+   "name_tr": "Arka cam yıkayıcı",
+   "group": "wipers",
+   "trigger": {
+    "control": "wiper_stalk",
+    "states": [
+     "rear_wash"
+    ]
+   },
+   "requires": {
+    "ignition": "on",
+    "ignition_min": 2
+   },
+   "path": [
+    "anchor__battery__pos",
+    [
+     -0.45,
+     1.42,
+     0.82
+    ],
+    [
+     -0.56,
+     1.15,
+     0.83
+    ],
+    "anchor__fuse_box_engine__f1",
+    [
+     -0.45,
+     0.82,
+     0.79
+    ],
+    [
+     -0.55,
+     0.62,
+     0.74
+    ],
+    [
+     -0.55,
+     0.42,
+     0.66
+    ],
+    [
+     -0.38,
+     0.34,
+     0.66
+    ],
+    "anchor__ctl_ignition_key__in",
+    "anchor__ctl_ignition_key__out",
+    [
+     -0.38,
+     0.34,
+     0.66
+    ],
+    [
+     -0.55,
+     0.42,
+     0.66
+    ],
+    "anchor__fuse_box_cabin__f14",
+    [
+     -0.4,
+     0.36,
+     0.7
+    ],
+    "anchor__ctl_wiper_stalk__in",
+    "anchor__ctl_wiper_stalk__out",
+    [
+     -0.55,
+     0.62,
+     0.74
+    ],
+    [
+     -0.45,
+     0.82,
+     0.79
+    ],
+    [
+     -0.5,
+     1.0,
+     0.8
+    ],
+    [
+     -0.45,
+     1.15,
+     0.8
+    ],
+    [
+     -0.52,
+     1.66,
+     0.74
+    ],
+    [
+     -0.66,
+     1.8,
+     0.5
+    ],
+    "anchor__washer_pump__conn"
+   ],
+   "branches": [],
+   "ground": [
+    "anchor__washer_pump__conn",
+    "anchor__body__gnd_e8"
+   ],
+   "fuse": {
+    "id": "F14",
+    "box": "cabin",
+    "rating_a": 30,
+    "verified": true
+   },
+   "fuses": [
+    {
+     "id": "F14",
+     "box": "cabin",
+     "rating_a": 30,
+     "verified": true
+    }
+   ],
+   "relay": null,
+   "wire_colors": [
+    "?"
+   ],
+   "loads": [
+    "washer_pump"
+   ],
+   "aciklama_tr": "Astra G'de ön ve arka yıkayıcı aynı depoyu kullanır; pompa ters yönde ya da ikinci çıkışla arka hattı besler.",
+   "sources": [
+    "opelbook Astra G elektrik şeması 9 (X20XEV devamı + silecek/yıkayıcı), https://www.opelbook.ru/img/astra/1853.jpg"
+   ],
+   "verified": false,
+   "notes_tr": [
+    "Tek pompa çift yönlü mü, iki pompa mı doğrulanmadı."
+   ]
+  },
+  {
+   "id": "rear_window_heat",
+   "name_tr": "Arka cam ısıtıcı",
+   "group": "comfort",
+   "trigger": {
+    "control": "rear_window_heat",
+    "states": [
+     "on"
+    ]
+   },
+   "requires": {
+    "ignition": "on",
+    "ignition_min": 2,
+    "conditions_note_tr": "Zamanlayıcı ~15 dk sonra kapatır (doğrulanmadı)"
+   },
+   "path": [
+    "anchor__battery__pos",
+    [
+     -0.45,
+     1.42,
+     0.82
+    ],
+    [
+     -0.56,
+     1.15,
+     0.83
+    ],
+    "anchor__fuse_box_engine__f3",
+    [
+     -0.45,
+     0.82,
+     0.79
+    ],
+    [
+     -0.55,
+     0.62,
+     0.74
+    ],
+    "anchor__fuse_box_cabin__f3",
+    "anchor__fuse_box_cabin__relay_rear_window_heat",
+    [
+     -0.7,
+     0.4,
+     0.32
+    ],
+    [
+     -0.71,
+     -0.4,
+     0.3
+    ],
+    [
+     -0.71,
+     -1.2,
+     0.32
+    ],
+    [
+     -0.45,
+     -1.95,
+     1.3
+    ],
+    [
+     -0.2,
+     -2.02,
+     1.2
+    ],
+    "anchor__rear_window_heater__pos"
+   ],
+   "branches": [
+    {
+     "from": "anchor__ctl_rear_window_heat__out",
+     "path": [
+      "anchor__ctl_rear_window_heat__out",
+      [
+       -0.3,
+       0.45,
+       0.7
+      ],
+      "anchor__fuse_box_cabin__relay_rear_window_heat"
+     ],
+     "label_tr": "Düğme → zamanlayıcı → röle bobini"
+    }
+   ],
+   "ground": [
+    "anchor__rear_window_heater__gnd",
+    "anchor__body__gnd_e10"
+   ],
+   "fuse": {
+    "id": "F3",
+    "box": "cabin",
+    "rating_a": 40,
+    "verified": true
+   },
+   "fuses": [
+    {
+     "id": "F3",
+     "box": "engine",
+     "rating_a": 60,
+     "verified": true
+    },
+    {
+     "id": "F3",
+     "box": "cabin",
+     "rating_a": 40,
+     "verified": true
+    }
+   ],
+   "relay": {
+    "id": "rear_window_heat_relay",
+    "verified": true
+   },
+   "wire_colors": [
+    "Sw/Ge (siyah/sarı): motor F3 → kabin F3",
+    "Ro: F3 → röle 30",
+    "Sw: röle 87 → arka cam ızgarası (112) (+ ayna ısıtma ve klimaya bilgi)",
+    "Br: E10"
+   ],
+   "loads": [
+    "rear_window_heater",
+    "lamp_rear_window_heat"
+   ],
+   "aciklama_tr": "Düğmeye basınca zamanlayıcı ısıtıcı rölesini çektirir; motor bölmesindeki F3 (60 A) ve kabindeki F3 (40 A) sigortalarından gelen yüksek akım arka camdaki ince ısıtma tellerine gider. Düğme üstündeki lamba yanar; zamanlayıcı bir süre sonra kendiliğinden kapatır.",
+   "sources": [
+    "opelbook Astra G elektrik şeması 13 (Plaka, fren lambası, iç aydınlatma, arka cam ısıtma, çakmak), https://www.opelbook.ru/img/astra/1857.jpg",
+    "opelbook Astra G elektrik şeması 14 (Çok fonksiyonlu zamanlayıcı (UEC)), https://www.opelbook.ru/img/astra/1858.jpg",
+    "opelbook 'Elektrik şemaları genel açıklama' sigorta tabloları (electrics/astra/obschee-opisanie-i-oboznacheniya-elektroshem-astra)"
+   ],
+   "verified": true,
+   "notes_tr": [
+    "Kılavuz tablosu kabin F3 = 40 A; motor bölmesi F3 = 60 A."
+   ]
+  },
+  {
+   "id": "radio",
+   "name_tr": "Radyo (CAR 300)",
+   "group": "comfort",
+   "trigger": {
+    "control": "radio_power",
+    "states": [
+     "on"
+    ]
+   },
+   "requires": {
+    "ignition": "any",
+    "ignition_min": 0,
+    "note_tr": "Opel'de radyo kontak kapalıyken de açılabilir (sürekli + F34); kontak hattı F21 bilgi amaçlı"
+   },
+   "path": [
+    "anchor__battery__pos",
+    [
+     -0.45,
+     1.42,
+     0.82
+    ],
+    [
+     -0.56,
+     1.15,
+     0.83
+    ],
+    "anchor__fuse_box_engine__f3",
+    [
+     -0.45,
+     0.82,
+     0.79
+    ],
+    [
+     -0.55,
+     0.62,
+     0.74
+    ],
+    "anchor__fuse_box_cabin__f34",
+    [
+     -0.45,
+     0.5,
+     0.62
+    ],
+    [
+     -0.1,
+     0.48,
+     0.62
+    ],
+    "anchor__ctl_radio_power__in",
+    "anchor__ctl_radio_power__out",
+    "anchor__radio__conn"
+   ],
+   "branches": [
+    {
+     "from": "anchor__ctl_ignition_key__out",
+     "path": [
+      "anchor__ctl_ignition_key__out",
+      [
+       -0.38,
+       0.34,
+       0.66
+      ],
+      [
+       -0.55,
+       0.42,
+       0.66
+      ],
+      "anchor__fuse_box_cabin__f21",
+      [
+       -0.45,
+       0.5,
+       0.62
+      ],
+      [
+       -0.1,
+       0.48,
+       0.62
+      ],
+      "anchor__radio__conn"
+     ],
+     "label_tr": "Kontak/anahtar sinyali (Ro, F21)"
+    }
+   ],
+   "ground": [
+    "anchor__radio__conn",
+    "anchor__body__gnd_e5"
+   ],
+   "fuse": {
+    "id": "F34",
+    "box": "cabin",
+    "rating_a": 20,
+    "verified": true
+   },
+   "fuses": [
+    {
+     "id": "F34",
+     "box": "cabin",
+     "rating_a": 20,
+     "verified": true
+    },
+    {
+     "id": "F21",
+     "box": "cabin",
+     "rating_a": 7.5,
+     "verified": true
+    }
+   ],
+   "relay": null,
+   "wire_colors": [
+    "Sw/Ge → F34 → Ro: radyo sürekli +",
+    "Ro: F21 → radyo",
+    "Br: E1/E5"
+   ],
+   "loads": [
+    "radio"
+   ],
+   "aciklama_tr": "Radyo sürekli artıyı F34'ten alır (hafıza ve kontaksız çalışma). F21 hattı kontak/anahtar bilgisini verir. Açma düğmesine basınca radyo bu besleme ile çalışır; hoparlörlere giden sinyal ayrı kablolardır.",
+   "sources": [
+    "opelbook Astra G elektrik şeması 2 (Marş ve şarj), https://www.opelbook.ru/img/astra/1848.jpg",
+    "opelbook kullanıcı kılavuzu 'Sigortalar' kabin kutusu tablosu, work/web/opelbook/img/astra_0646.jpg",
+    "docs/02-foto-analiz-raporu.md (CAR 300 kasetli)"
+   ],
+   "verified": true,
+   "notes_tr": [
+    "Sözleşmede kontak I = aksesuar (radyo). Opel Astra G'de I konumu direksiyon kilidini açar; radyonun hangi konumda açıldığı kullanıcı kılavuzundan doğrulanmalı."
+   ]
+  },
+  {
+   "id": "interior_light",
+   "name_tr": "Tavan lambası",
+   "group": "comfort",
+   "trigger": [
+    {
+     "control": "interior_light_switch",
+     "states": [
+      "on",
+      "door"
+     ]
+    },
+    {
+     "control": "light_switch_pull",
+     "states": [
+      "out"
+     ]
+    }
+   ],
+   "requires": {
+    "ignition": "any",
+    "ignition_min": 0,
+    "note_tr": "'door' konumunda kapı açıkken (door_contact_* = open) yanar"
+   },
+   "path": [
+    "anchor__battery__pos",
+    [
+     -0.45,
+     1.42,
+     0.82
+    ],
+    [
+     -0.56,
+     1.15,
+     0.83
+    ],
+    "anchor__fuse_box_engine__f3",
+    [
+     -0.45,
+     0.82,
+     0.79
+    ],
+    [
+     -0.55,
+     0.62,
+     0.74
+    ],
+    "anchor__fuse_box_cabin__f28",
+    [
+     -0.65,
+     0.4,
+     1.0
+    ],
+    [
+     -0.4,
+     0.25,
+     1.25
+    ],
+    "anchor__interior_lamp__bulb"
+   ],
+   "branches": [
+    {
+     "from": "anchor__interior_lamp__bulb",
+     "path": [
+      "anchor__interior_lamp__bulb",
+      [
+       -0.3,
+       0.3,
+       1.2
+      ],
+      [
+       -0.7,
+       0.45,
+       0.9
+      ],
+      "anchor__ctl_door_contact_fl__out"
+     ],
+     "label_tr": "Gr (gri): lamba eksisi → kapı kontakları → şase"
+    },
+    {
+     "from": "anchor__interior_lamp__bulb",
+     "path": [
+      "anchor__interior_lamp__bulb",
+      "anchor__ctl_interior_light_switch__out",
+      [
+       -0.3,
+       0.2,
+       1.2
+      ],
+      [
+       -0.68,
+       0.5,
+       0.9
+      ],
+      "anchor__body__gnd_e4"
+     ],
+     "label_tr": "'on' konumu: lamba anahtarı eksiyi doğrudan şaseye bağlar"
+    }
+   ],
+   "ground": [
+    "anchor__ctl_door_contact_fl__out",
+    "anchor__body__gnd_e4"
+   ],
+   "fuse": {
+    "id": "F28",
+    "box": "cabin",
+    "rating_a": 7.5,
+    "verified": true
+   },
+   "fuses": [
+    {
+     "id": "F28",
+     "box": "cabin",
+     "rating_a": 7.5,
+     "verified": true
+    }
+   ],
+   "relay": null,
+   "wire_colors": [
+    "Sw/Ge → F28 → Ro: tavan lambası",
+    "Gr: kapı kontak anahtarları (113-116) ve zamanlayıcı (gecikmeli sönme)",
+    "Br: E4"
+   ],
+   "loads": [
+    "lamp_interior_front"
+   ],
+   "aciklama_tr": "Tavan lambasının artısı F28 üzerinden her zaman vardır. Kapı açılınca kapı kontağı lambanın eksi (gri) kablosunu şaseye çeker ve lamba yanar; zamanlayıcı kapı kapandıktan sonra lambayı yavaşça söndürür.",
+   "sources": [
+    "opelbook Astra G elektrik şeması 13 (Plaka, fren lambası, iç aydınlatma, arka cam ısıtma, çakmak), https://www.opelbook.ru/img/astra/1857.jpg",
+    "opelbook Astra G elektrik şeması 14 (Çok fonksiyonlu zamanlayıcı (UEC)), https://www.opelbook.ru/img/astra/1858.jpg"
+   ],
+   "verified": true,
+   "notes_tr": [
+    "Far anahtarı çekilince iç aydınlatma sürekli yanar (el kitabı foto 4585, Innenbeleuchtung Dauerbetrieb)."
+   ]
+  },
+  {
+   "id": "luggage_light",
+   "name_tr": "Bagaj lambası",
+   "group": "comfort",
+   "trigger": {
+    "condition": "tailgate_open"
+   },
+   "requires": {
+    "ignition": "any",
+    "ignition_min": 0
+   },
+   "path": [
+    "anchor__battery__pos",
+    [
+     -0.45,
+     1.42,
+     0.82
+    ],
+    [
+     -0.56,
+     1.15,
+     0.83
+    ],
+    "anchor__fuse_box_engine__f3",
+    [
+     -0.45,
+     0.82,
+     0.79
+    ],
+    [
+     -0.55,
+     0.62,
+     0.74
+    ],
+    "anchor__fuse_box_cabin__f28",
+    [
+     -0.7,
+     0.4,
+     0.32
+    ],
+    [
+     -0.71,
+     -0.4,
+     0.3
+    ],
+    [
+     -0.71,
+     -1.2,
+     0.32
+    ],
+    [
+     -0.69,
+     -1.75,
+     0.7
+    ],
+    "anchor__luggage_lamp__bulb"
+   ],
+   "branches": [
+    {
+     "from": "anchor__luggage_lamp__bulb",
+     "path": [
+      "anchor__luggage_lamp__bulb",
+      [
+       -0.3,
+       -2.0,
+       0.72
+      ],
+      "anchor__tailgate__contact_switch"
+     ],
+     "label_tr": "Br/Ws: bagaj kapağı kontağı → şase"
+    }
+   ],
+   "ground": [
+    "anchor__tailgate__contact_switch",
+    "anchor__body__gnd_e10"
+   ],
+   "fuse": {
+    "id": "F28",
+    "box": "cabin",
+    "rating_a": 7.5,
+    "verified": true
+   },
+   "fuses": [
+    {
+     "id": "F28",
+     "box": "cabin",
+     "rating_a": 7.5,
+     "verified": true
+    }
+   ],
+   "relay": null,
+   "wire_colors": [
+    "Ro: F28 → bagaj lambası (120)",
+    "Br/Ws (kahve/beyaz): lamba → bagaj kapağı anahtarı (121)"
+   ],
+   "loads": [
+    "lamp_luggage"
+   ],
+   "aciklama_tr": "Bagaj kapağı açılınca kapak kilidindeki kontak bagaj lambasının eksisini şaseye bağlar.",
+   "sources": [
+    "opelbook Astra G elektrik şeması 13 (Plaka, fren lambası, iç aydınlatma, arka cam ısıtma, çakmak), https://www.opelbook.ru/img/astra/1857.jpg"
+   ],
+   "verified": true,
+   "notes_tr": []
+  },
+  {
+   "id": "instrument_cluster",
+   "name_tr": "Gösterge paneli beslemesi ve ikaz lambaları",
+   "group": "instruments",
+   "trigger": {
+    "control": "ignition_key",
+    "states": [
+     "II",
+     "III"
+    ]
+   },
+   "requires": {
+    "ignition": "on",
+    "ignition_min": 2
+   },
+   "path": [
+    "anchor__battery__pos",
+    [
+     -0.45,
+     1.42,
+     0.82
+    ],
+    [
+     -0.56,
+     1.15,
+     0.83
+    ],
+    "anchor__fuse_box_engine__f1",
+    [
+     -0.45,
+     0.82,
+     0.79
+    ],
+    [
+     -0.55,
+     0.62,
+     0.74
+    ],
+    [
+     -0.55,
+     0.42,
+     0.66
+    ],
+    [
+     -0.38,
+     0.34,
+     0.66
+    ],
+    "anchor__ctl_ignition_key__in",
+    "anchor__ctl_ignition_key__out",
+    [
+     -0.38,
+     0.34,
+     0.66
+    ],
+    [
+     -0.55,
+     0.42,
+     0.66
+    ],
+    "anchor__fuse_box_cabin__f13",
+    [
+     -0.55,
+     0.5,
+     0.8
+    ],
+    "anchor__instrument_cluster__conn"
+   ],
+   "branches": [
+    {
+     "from": "anchor__battery__pos",
+     "path": [
+      "anchor__battery__pos",
+      [
+       -0.45,
+       1.42,
+       0.82
+      ],
+      [
+       -0.56,
+       1.15,
+       0.83
+      ],
+      "anchor__fuse_box_engine__f2",
+      [
+       -0.45,
+       0.82,
+       0.79
+      ],
+      [
+       -0.55,
+       0.62,
+       0.74
+      ],
+      "anchor__fuse_box_cabin__f22",
+      [
+       -0.55,
+       0.52,
+       0.8
+      ],
+      "anchor__instrument_cluster__conn"
+     ],
+     "label_tr": "Sürekli + (Ro, F22): saat/km hafızası"
+    },
+    {
+     "from": "anchor__instrument_cluster__conn",
+     "path": [
+      "anchor__instrument_cluster__conn",
+      [
+       -0.45,
+       0.82,
+       0.79
+      ],
+      [
+       -0.1,
+       1.3,
+       0.4
+      ],
+      "anchor__oil_pressure_switch__conn"
+     ],
+     "label_tr": "Yağ basınç lambası (Bl/Gn) → yağ basınç müşiri"
+    },
+    {
+     "from": "anchor__instrument_cluster__conn",
+     "path": [
+      "anchor__instrument_cluster__conn",
+      [
+       -0.45,
+       0.82,
+       0.79
+      ],
+      "anchor__brake_fluid_level_sensor__conn"
+     ],
+     "label_tr": "Fren hidroliği seviye sensörü (Br/Ws)"
+    },
+    {
+     "from": "anchor__instrument_cluster__conn",
+     "path": [
+      "anchor__instrument_cluster__conn",
+      [
+       -0.45,
+       0.82,
+       0.79
+      ],
+      "anchor__ecu__conn"
+     ],
+     "label_tr": "Motor arıza lambası (Br/Bl) ve devir sinyali (Bl) ← ECU"
+    },
+    {
+     "from": "anchor__instrument_cluster__conn",
+     "path": [
+      "anchor__instrument_cluster__conn",
+      [
+       -0.71,
+       0.4,
+       0.32
+      ],
+      [
+       -0.71,
+       -0.6,
+       0.3
+      ],
+      "anchor__fuel_tank__pump_conn"
+     ],
+     "label_tr": "Yakıt seviye şamandırası (Bl/Sw)"
+    }
+   ],
+   "ground": [
+    "anchor__instrument_cluster__conn",
+    "anchor__body__gnd_e5",
+    "anchor__body__gnd_e8"
+   ],
+   "fuse": {
+    "id": "F13",
+    "box": "cabin",
+    "rating_a": 7.5,
+    "verified": true,
+    "note_tr": "Gösterge kl.15 F13, kl.30 F22"
+   },
+   "fuses": [
+    {
+     "id": "F13",
+     "box": "cabin",
+     "rating_a": 7.5,
+     "verified": true
+    },
+    {
+     "id": "F22",
+     "box": "cabin",
+     "rating_a": 15,
+     "verified": true
+    }
+   ],
+   "relay": null,
+   "wire_colors": [
+    "Sw: F13 → pim 22 (kl.15)",
+    "Ro: F22 → pim 4 (kl.30)",
+    "Bl/Ws pim 16 şarj",
+    "Bl/Gn pim 33 yağ basıncı",
+    "Br/Bl pim 34 motor arıza",
+    "Br/Ge pim 18 hava yastığı, pim 10 ABS",
+    "Br/Ws pim 35 fren seviyesi/el freni",
+    "Bl pim 28 devir (ECU)",
+    "Bl/Sw pim 25 yakıt seviyesi",
+    "Ws pim 17 uzun far",
+    "Sw pim 11 ön sis",
+    "Sw/Bl pim 1 arka sis",
+    "Sw/Ws pim 9 sol sinyal",
+    "Sw/Gn pim 8 sağ sinyal",
+    "Br pim 2, 24 şase"
+   ],
+   "loads": [
+    "gauge_tacho_needle",
+    "gauge_speedo_needle",
+    "gauge_fuel_needle",
+    "gauge_coolant_needle"
+   ],
+   "aciklama_tr": "Kontak II'de gösterge F13'ten açılır ve kısa bir lamba testi yapar: şarj (kırmızı), yağ basıncı (kırmızı), motor arıza (sarı), ABS, hava yastığı ve fren lambaları yanar. Motor çalışınca şarj ve yağ lambaları söner; ABS ve hava yastığı lambaları kendi testlerini bitirince (birkaç saniye) söner. Devir göstergesi ECU'dan gelen darbe sinyalini, yakıt göstergesi depodaki şamandırayı okur.",
+   "sources": [
+    "opelbook Astra G elektrik şeması 20 (Gösterge paneli), https://www.opelbook.ru/img/astra/1864.jpg",
+    "opelbook 'Elektrik şemaları genel açıklama' sigorta tabloları (electrics/astra/obschee-opisanie-i-oboznacheniya-elektroshem-astra)"
+   ],
+   "verified": true,
+   "notes_tr": [
+    "ABS/hava yastığı lambasının sönme süresi doğrulanmadı (~3-4 s).",
+    "İkaz lambaları bu devrenin sürekli yükü değil: ampul testi ve 'motor çalışınca söner' mantığı sim/cabin.js'de (kılavuz 'Control lights'). Önceden hepsi kontak II'de sürekli yanıyordu (ABS/airbag hiç sönmüyordu)."
+   ]
+  },
+  {
+   "id": "window_fl",
+   "name_tr": "Sol ön elektrikli cam",
+   "group": "comfort",
+   "trigger": {
+    "control": "window_switch_fl",
+    "states": [
+     "up",
+     "down"
+    ]
+   },
+   "requires": {
+    "ignition": "on",
+    "ignition_min": 2
+   },
+   "path": [
+    "anchor__battery__pos",
+    [
+     -0.45,
+     1.42,
+     0.82
+    ],
+    [
+     -0.56,
+     1.15,
+     0.83
+    ],
+    "anchor__fuse_box_engine__f3",
+    [
+     -0.45,
+     0.82,
+     0.79
+    ],
+    [
+     -0.55,
+     0.62,
+     0.74
+    ],
+    "anchor__fuse_box_cabin__f17",
+    [
+     -0.7,
+     0.35,
+     0.55
+    ],
+    "anchor__ctl_window_switch_fl__in",
+    "anchor__ctl_window_switch_fl__out",
+    "anchor__door_fl__window_motor"
+   ],
+   "branches": [],
+   "ground": [
+    "anchor__door_fl__window_motor",
+    "anchor__body__gnd_e4"
+   ],
+   "fuse": {
+    "id": "F17",
+    "box": "cabin",
+    "rating_a": 30,
+    "verified": false,
+    "note_tr": "Şema 4: camlar F15 (10 A, kl.15 kumanda), F17 ve F20 (30 A, motor akımı). Hangi sigortanın hangi kapıya gittiği okunamadı."
+   },
+   "fuses": [
+    {
+     "id": "F15",
+     "box": "cabin",
+     "rating_a": 10,
+     "verified": true
+    },
+    {
+     "id": "F17",
+     "box": "cabin",
+     "rating_a": 30,
+     "verified": false
+    }
+   ],
+   "relay": null,
+   "wire_colors": [
+    "Sw/Ge: motor F3 → kabin F17/F20",
+    "Gr/Gn ve Bl/Ro: anahtar → cam motoru (yönü kutuplar değiştirir)",
+    "Br: E4"
+   ],
+   "loads": [
+    "window_motor_fl"
+   ],
+   "aciklama_tr": "Cam düğmesi motorun iki ucuna giden Gr/Gn ve Bl/Ro kabloların kutbunu değiştirir: yukarıda biri artı biri şase, aşağıda tersi. Böylece sol ön kapıdaki motor iki yöne döner. Kumanda için kontak açık olmalıdır (F15).",
+   "sources": [
+    "opelbook Astra G elektrik şeması 4 (Motor yönetimi devamı + elektrikli camlar), https://www.opelbook.ru/img/astra/1848_1.jpg"
+   ],
+   "verified": false,
+   "notes_tr": [
+    "Arka camların elektrikli olduğu doğrulanmadı (docs/02: 'elektrikli camlar var'). Düğmelerin kapıda mı konsolda mı olduğu Ajan C ile doğrulanmalı."
+   ]
+  },
+  {
+   "id": "window_fr",
+   "name_tr": "Sağ ön elektrikli cam",
+   "group": "comfort",
+   "trigger": {
+    "control": "window_switch_fr",
+    "states": [
+     "up",
+     "down"
+    ]
+   },
+   "requires": {
+    "ignition": "on",
+    "ignition_min": 2
+   },
+   "path": [
+    "anchor__battery__pos",
+    [
+     -0.45,
+     1.42,
+     0.82
+    ],
+    [
+     -0.56,
+     1.15,
+     0.83
+    ],
+    "anchor__fuse_box_engine__f3",
+    [
+     -0.45,
+     0.82,
+     0.79
+    ],
+    [
+     -0.55,
+     0.62,
+     0.74
+    ],
+    "anchor__fuse_box_cabin__f17",
+    [
+     -0.7,
+     0.35,
+     0.55
+    ],
+    "anchor__ctl_window_switch_fr__in",
+    "anchor__ctl_window_switch_fr__out",
+    "anchor__door_fr__window_motor"
+   ],
+   "branches": [],
+   "ground": [
+    "anchor__door_fr__window_motor",
+    "anchor__body__gnd_e4"
+   ],
+   "fuse": {
+    "id": "F17",
+    "box": "cabin",
+    "rating_a": 30,
+    "verified": false,
+    "note_tr": "Şema 4: camlar F15 (10 A, kl.15 kumanda), F17 ve F20 (30 A, motor akımı). Hangi sigortanın hangi kapıya gittiği okunamadı."
+   },
+   "fuses": [
+    {
+     "id": "F15",
+     "box": "cabin",
+     "rating_a": 10,
+     "verified": true
+    },
+    {
+     "id": "F17",
+     "box": "cabin",
+     "rating_a": 30,
+     "verified": false
+    }
+   ],
+   "relay": null,
+   "wire_colors": [
+    "Sw/Ge: motor F3 → kabin F17/F20",
+    "Gr/Gn ve Bl/Ro: anahtar → cam motoru (yönü kutuplar değiştirir)",
+    "Br: E4"
+   ],
+   "loads": [
+    "window_motor_fr"
+   ],
+   "aciklama_tr": "Cam düğmesi motorun iki ucuna giden Gr/Gn ve Bl/Ro kabloların kutbunu değiştirir: yukarıda biri artı biri şase, aşağıda tersi. Böylece sağ ön kapıdaki motor iki yöne döner. Kumanda için kontak açık olmalıdır (F15).",
+   "sources": [
+    "opelbook Astra G elektrik şeması 4 (Motor yönetimi devamı + elektrikli camlar), https://www.opelbook.ru/img/astra/1848_1.jpg"
+   ],
+   "verified": false,
+   "notes_tr": [
+    "Arka camların elektrikli olduğu doğrulanmadı (docs/02: 'elektrikli camlar var'). Düğmelerin kapıda mı konsolda mı olduğu Ajan C ile doğrulanmalı."
+   ]
+  },
+  {
+   "id": "power_steering_pump",
+   "name_tr": "Elektro-hidrolik direksiyon pompası",
+   "group": "steering",
+   "trigger": {
+    "condition": "engine_running"
+   },
+   "requires": {
+    "ignition": "on",
+    "ignition_min": 2
+   },
+   "path": [
+    "anchor__battery__pos",
+    [
+     -0.45,
+     1.42,
+     0.82
+    ],
+    "anchor__fuse_box_engine__f7",
+    [
+     -0.47,
+     1.25,
+     0.47
+    ],
+    [
+     -0.47,
+     1.05,
+     0.4
+    ],
+    "anchor__power_steering_pump__conn"
+   ],
+   "branches": [
+    {
+     "from": "anchor__alternator__d_plus",
+     "path": [
+      "anchor__alternator__d_plus",
+      [
+       0.0,
+       1.05,
+       0.26
+      ],
+      "anchor__power_steering_pump__conn"
+     ],
+     "label_tr": "Alternatör D+ 'motor çalışıyor' sinyali"
+    },
+    {
+     "from": "anchor__ctl_ignition_key__out",
+     "path": [
+      "anchor__ctl_ignition_key__out",
+      [
+       -0.38,
+       0.34,
+       0.66
+      ],
+      [
+       -0.55,
+       0.42,
+       0.66
+      ],
+      "anchor__fuse_box_cabin__f23",
+      [
+       -0.55,
+       0.62,
+       0.74
+      ],
+      [
+       -0.45,
+       0.82,
+       0.79
+      ],
+      [
+       -0.5,
+       1.0,
+       0.8
+      ],
+      [
+       -0.47,
+       0.98,
+       0.5
+      ],
+      "anchor__power_steering_pump__conn"
+     ],
+     "label_tr": "Kumanda beslemesi (F23 kl.15)"
+    }
+   ],
+   "ground": [
+    "anchor__power_steering_pump__conn",
+    "anchor__body__gnd_e8"
+   ],
+   "fuse": {
+    "id": "F7",
+    "box": "engine",
+    "rating_a": 80,
+    "verified": true
+   },
+   "fuses": [
+    {
+     "id": "F7",
+     "box": "engine",
+     "rating_a": 80,
+     "verified": true
+    },
+    {
+     "id": "F23",
+     "box": "cabin",
+     "rating_a": 10,
+     "verified": true
+    }
+   ],
+   "relay": null,
+   "wire_colors": [
+    "Sw: F7 → pompa",
+    "Sw: F23 → pompa kumanda",
+    "D+ sinyali alternatörden",
+    "Br: E8"
+   ],
+   "loads": [
+    "power_steering_pump"
+   ],
+   "aciklama_tr": "Astra G'de direksiyon pompası kayışla değil elektrik motoruyla döner. Motor çalışıyor sinyali (alternatör D+) gelince pompa F7 (80 A) sigortasından beslenip hidrolik basıncı üretir.",
+   "sources": [
+    "opelbook Astra G elektrik şeması 16 (Hidrolik direksiyon pompası, aynalar, kalorifer), https://www.opelbook.ru/img/astra/1860.jpg",
+    "opelbook Astra G elektrik şeması 2 (Marş ve şarj), https://www.opelbook.ru/img/astra/1848.jpg",
+    "opelbook 'Elektrik şemaları genel açıklama' sigorta tabloları (electrics/astra/obschee-opisanie-i-oboznacheniya-elektroshem-astra)"
+   ],
+   "verified": false,
+   "notes_tr": [
+    "Bu araçta elektro-hidrolik pompa olduğu ve yeri doğrulanmadı."
+   ]
+  },
+  {
+   "id": "tcm_power",
+   "name_tr": "Otomatik şanzıman beyni (AF13) beslemesi",
+   "group": "transmission",
+   "trigger": {
+    "control": "ignition_key",
+    "states": [
+     "II",
+     "III"
+    ]
+   },
+   "requires": {
+    "ignition": "on",
+    "ignition_min": 2
+   },
+   "path": [
+    "anchor__battery__pos",
+    [
+     -0.45,
+     1.42,
+     0.82
+    ],
+    [
+     -0.56,
+     1.15,
+     0.83
+    ],
+    "anchor__fuse_box_engine__f1",
+    [
+     -0.45,
+     0.82,
+     0.79
+    ],
+    [
+     -0.55,
+     0.62,
+     0.74
+    ],
+    [
+     -0.55,
+     0.42,
+     0.66
+    ],
+    [
+     -0.38,
+     0.34,
+     0.66
+    ],
+    "anchor__ctl_ignition_key__in",
+    "anchor__ctl_ignition_key__out",
+    [
+     -0.38,
+     0.34,
+     0.66
+    ],
+    [
+     -0.55,
+     0.42,
+     0.66
+    ],
+    "anchor__fuse_box_cabin__f35",
+    [
+     0.0,
+     0.5,
+     0.4
+    ],
+    "anchor__tcm__conn"
+   ],
+   "branches": [
+    {
+     "from": "anchor__battery__pos",
+     "path": [
+      "anchor__battery__pos",
+      [
+       -0.45,
+       1.42,
+       0.82
+      ],
+      [
+       -0.56,
+       1.15,
+       0.83
+      ],
+      "anchor__fuse_box_engine__f2",
+      [
+       -0.45,
+       0.82,
+       0.79
+      ],
+      [
+       -0.55,
+       0.62,
+       0.74
+      ],
+      "anchor__fuse_box_cabin__f39",
+      [
+       0.0,
+       0.52,
+       0.4
+      ],
+      "anchor__tcm__conn"
+     ],
+     "label_tr": "Sürekli + (Ro, F39)"
+    },
+    {
+     "from": "anchor__tcm__conn",
+     "path": [
+      "anchor__tcm__conn",
+      [
+       0.2,
+       0.7,
+       0.35
+      ],
+      [
+       -0.2,
+       0.82,
+       0.6
+      ],
+      [
+       -0.4,
+       1.25,
+       0.55
+      ],
+      "anchor__selector_switch__conn"
+     ],
+     "label_tr": "Seçici konum anahtarı, solenoid valfler, devir ve yağ sıcaklığı sensörleri (şema 18)"
+    }
+   ],
+   "ground": [
+    "anchor__tcm__conn",
+    "anchor__body__gnd_e4"
+   ],
+   "fuse": {
+    "id": "F35",
+    "box": "cabin",
+    "rating_a": 10,
+    "verified": true
+   },
+   "fuses": [
+    {
+     "id": "F35",
+     "box": "cabin",
+     "rating_a": 10,
+     "verified": true
+    },
+    {
+     "id": "F39",
+     "box": "cabin",
+     "rating_a": 7.5,
+     "verified": true
+    }
+   ],
+   "relay": null,
+   "wire_colors": [
+    "Sw: F35 → TCM pim 27 (Sw/Gr)",
+    "Ro: F39 → TCM pim 16",
+    "Br: pim 31/32 → E4"
+   ],
+   "loads": [
+    "tcm"
+   ],
+   "aciklama_tr": "AF13'ün elektronik beyni kontakla açılır, kolun konumunu, motor yükünü, giriş/çıkış devir sensörlerini ve yağ sıcaklığını okuyup dört solenoid valfle vitesleri değiştirir. Kış (winter) ve spor modları ile kick-down anahtarı da buraya bağlıdır.",
+   "sources": [
+    "opelbook Astra G elektrik şeması 17 (Klima + otomatik şanzıman), https://www.opelbook.ru/img/astra/1861.jpg",
+    "opelbook Astra G elektrik şeması 18 (Otomatik şanzıman devamı), https://www.opelbook.ru/img/astra/1862.jpg",
+    "opelbook transmission/automatic genel bilgi: tork konvertörü, 4 elektromanyetik valf, P-R-N-D-3-2-1, kick-down"
+   ],
+   "verified": false,
+   "notes_tr": [
+    "TCM'nin araçtaki yeri doğrulanmadı.",
+    "lamp_gearbox ampul testi sim/cabin.js'de: kontakta yanar, motor çalışınca söner (kılavuz)."
+   ]
+  },
+  {
+   "id": "cigarette_lighter",
+   "name_tr": "Çakmak",
+   "group": "comfort",
+   "trigger": {
+    "control": "cigarette_lighter",
+    "states": [
+     "pressed"
+    ]
+   },
+   "requires": {
+    "ignition": "on",
+    "ignition_min": 2
+   },
+   "path": [
+    "anchor__battery__pos",
+    [
+     -0.45,
+     1.42,
+     0.82
+    ],
+    [
+     -0.56,
+     1.15,
+     0.83
+    ],
+    "anchor__fuse_box_engine__f1",
+    [
+     -0.45,
+     0.82,
+     0.79
+    ],
+    [
+     -0.55,
+     0.62,
+     0.74
+    ],
+    [
+     -0.55,
+     0.42,
+     0.66
+    ],
+    [
+     -0.38,
+     0.34,
+     0.66
+    ],
+    "anchor__ctl_ignition_key__in",
+    "anchor__ctl_ignition_key__out",
+    [
+     -0.38,
+     0.34,
+     0.66
+    ],
+    [
+     -0.55,
+     0.42,
+     0.66
+    ],
+    "anchor__fuse_box_cabin__f36",
+    [
+     -0.45,
+     0.5,
+     0.62
+    ],
+    [
+     -0.1,
+     0.48,
+     0.62
+    ],
+    "anchor__cigarette_lighter__conn"
+   ],
+   "branches": [],
+   "ground": [
+    "anchor__cigarette_lighter__conn",
+    "anchor__body__gnd_e4"
+   ],
+   "fuse": {
+    "id": "F36",
+    "box": "cabin",
+    "rating_a": 20,
+    "verified": true,
+    "note_tr": "Şema tablosu F36 = çakmak 20 A; kılavuz kutu tablosu F36 = ön koltuk ısıtma 20 A"
+   },
+   "fuses": [
+    {
+     "id": "F36",
+     "box": "cabin",
+     "rating_a": 20,
+     "verified": true,
+     "note_tr": "Şema tablosu F36 = çakmak 20 A; kılavuz kutu tablosu F36 = ön koltuk ısıtma 20 A"
+    }
+   ],
+   "relay": null,
+   "wire_colors": [
+    "Sw: kl.15 → F36 → çakmak pim 2",
+    "Br: E4"
+   ],
+   "loads": [
+    "cigarette_lighter"
+   ],
+   "aciklama_tr": "Çakmak kontak açıkken F36'dan beslenir; ısıtma teli ısınınca kendiliğinden dışarı atar.",
+   "sources": [
+    "opelbook Astra G elektrik şeması 13 (Plaka, fren lambası, iç aydınlatma, arka cam ısıtma, çakmak), https://www.opelbook.ru/img/astra/1857.jpg"
+   ],
+   "verified": true,
+   "notes_tr": []
+  },
+  {
+   "id": "brake_warning",
+   "name_tr": "Fren ikaz lambası (el freni)",
+   "group": "comfort",
+   "trigger": {
+    "control": "handbrake",
+    "states": [
+     "applied"
+    ]
+   },
+   "requires": {
+    "ignition": "on",
+    "ignition_min": 2
+   },
+   "path": [
+    "anchor__battery__pos",
+    [
+     -0.45,
+     1.42,
+     0.82
+    ],
+    [
+     -0.56,
+     1.15,
+     0.83
+    ],
+    "anchor__fuse_box_engine__f1",
+    "anchor__fuse_box_cabin__f22",
+    "anchor__instrument_cluster__conn"
+   ],
+   "ground": [
+    "anchor__ctl_handbrake__out",
+    "anchor__body__gnd_e4"
+   ],
+   "fuse": {
+    "id": "F22",
+    "box": "cabin",
+    "rating_a": 15,
+    "verified": false
+   },
+   "fuses": [
+    {
+     "id": "F22",
+     "box": "cabin",
+     "rating_a": 15,
+     "verified": false
+    }
+   ],
+   "relay": null,
+   "wire_colors": [],
+   "loads": [
+    "lamp_brake"
+   ],
+   "aciklama_tr": "Kontak açıkken gösterge panelindeki fren lambasının eksisi el freni kolunun altındaki anahtarla şaseye çekilir; el freni çekiliyken lamba yanar.",
+   "sources": [
+    "opelbook kullanıcı kılavuzu (work/web/opelbook/main__manual__*) 'Control lights' (fren hidrolik / el freni)",
+    "opelbook şasi: el freni ikaz lambası anahtarı"
+   ],
+   "verified": false,
+   "notes_tr": []
+  },
+  {
+   "id": "recirculation",
+   "name_tr": "İç hava sirkülasyonu",
+   "group": "comfort",
+   "trigger": {
+    "control": "hvac_recirc",
+    "states": [
+     "on"
+    ]
+   },
+   "requires": {
+    "ignition": "on",
+    "ignition_min": 2
+   },
+   "path": [
+    "anchor__battery__pos",
+    [
+     -0.45,
+     1.42,
+     0.82
+    ],
+    [
+     -0.56,
+     1.15,
+     0.83
+    ],
+    "anchor__fuse_box_engine__f1",
+    "anchor__fuse_box_cabin__f35",
+    "anchor__ctl_hvac_recirc__in"
+   ],
+   "ground": [
+    "anchor__body__gnd_e4"
+   ],
+   "fuse": {
+    "id": "F35",
+    "box": "cabin",
+    "rating_a": 10,
+    "verified": false
+   },
+   "fuses": [
+    {
+     "id": "F35",
+     "box": "cabin",
+     "rating_a": 10,
+     "verified": false
+    }
+   ],
+   "relay": null,
+   "wire_colors": [],
+   "loads": [
+    "lamp_hvac_recirc",
+    "recirculation_flap_motor"
+   ],
+   "aciklama_tr": "Sirkülasyon düğmesi kalorifer kutusundaki dış hava klapesini kapatır; düğmedeki LED yanar.",
+   "sources": [
+    "opelbook kullanıcı kılavuzu (work/web/opelbook/main__manual__*) 'Controls and instruments' (15: sirkülasyon, klima, arka cam ısıtma düğmeleri)"
+   ],
+   "verified": false,
+   "notes_tr": [
+    "Sigorta numarası doğrulanmadı."
+   ]
+  },
+  {
+   "id": "glovebox_light",
+   "name_tr": "Torpido gözü lambası",
+   "group": "comfort",
+   "trigger": {
+    "condition": "glovebox_open"
+   },
+   "requires": {
+    "ignition": "any",
+    "ignition_min": 0,
+    "controls": {
+     "light_switch": [
+      "park",
+      "dipped"
+     ]
+    }
+   },
+   "path": [
+    "anchor__battery__pos",
+    [
+     -0.45,
+     1.42,
+     0.82
+    ],
+    [
+     -0.56,
+     1.15,
+     0.83
+    ],
+    "anchor__fuse_box_cabin__f25",
+    [
+     0.3,
+     0.45,
+     0.62
+    ]
+   ],
+   "ground": [
+    "anchor__body__gnd_e4"
+   ],
+   "fuse": {
+    "id": "F25",
+    "box": "cabin",
+    "rating_a": 10,
+    "verified": false
+   },
+   "fuses": [
+    {
+     "id": "F25",
+     "box": "cabin",
+     "rating_a": 10,
+     "verified": false
+    }
+   ],
+   "relay": null,
+   "wire_colors": [],
+   "loads": [
+    "lamp_glovebox"
+   ],
+   "aciklama_tr": "Torpido gözü açılınca kapak anahtarı lambayı yakar; besleme park lambası hattından (kl. 58) varsayıldı.",
+   "sources": [
+    "opelbook Astra G elektrik şeması 15 (Torpido aydınlatması, korna, sunroof, merkezi kilit)"
+   ],
+   "verified": false,
+   "notes_tr": [
+    "Park lambası şartı doğrulanmadı (şema 15 görseli okunamadı)."
+   ]
+  },
+  {
+   "id": "instrument_illumination",
+   "name_tr": "Gösterge ve düğme aydınlatması",
+   "group": "comfort",
+   "trigger": {
+    "control": "light_switch",
+    "states": [
+     "park",
+     "dipped"
+    ]
+   },
+   "requires": {
+    "ignition": "any",
+    "ignition_min": 0
+   },
+   "path": [
+    "anchor__battery__pos",
+    [
+     -0.45,
+     1.42,
+     0.82
+    ],
+    [
+     -0.56,
+     1.15,
+     0.83
+    ],
+    "anchor__fuse_box_cabin__f25",
+    "anchor__ctl_dimmer__in",
+    "anchor__instrument_cluster__conn"
+   ],
+   "ground": [
+    "anchor__body__gnd_e4"
+   ],
+   "fuse": {
+    "id": "F25",
+    "box": "cabin",
+    "rating_a": 10,
+    "verified": false
+   },
+   "fuses": [
+    {
+     "id": "F25",
+     "box": "cabin",
+     "rating_a": 10,
+     "verified": false
+    }
+   ],
+   "relay": null,
+   "wire_colors": [],
+   "loads": [
+    "instrument_cluster"
+   ],
+   "aciklama_tr": "Park ya da kısa far açıkken gösterge, ekran ve düğme sembolleri aydınlanır; parlaklığı far anahtarının altındaki tekerlek (dimmer) ayarlar.",
+   "sources": [
+    "opelbook kullanıcı kılavuzu (work/web/opelbook/main__manual__*) 'Control devices on the panel' (ışıklar açıkken parlaklık tekerlekle)"
+   ],
+   "verified": false,
+   "notes_tr": []
+  },
+  {
+   "id": "headlight_range",
+   "name_tr": "Far yükseklik ayarı",
+   "group": "comfort",
+   "trigger": {
+    "control": "headlight_range",
+    "states": [
+     "0",
+     "1",
+     "2",
+     "3"
+    ]
+   },
+   "requires": {
+    "ignition": "on",
+    "ignition_min": 2
+   },
+   "path": [
+    "anchor__battery__pos",
+    [
+     -0.45,
+     1.42,
+     0.82
+    ],
+    [
+     -0.56,
+     1.15,
+     0.83
+    ],
+    "anchor__fuse_box_engine__f1",
+    "anchor__fuse_box_cabin__f18",
+    "anchor__ctl_headlight_range__in",
+    "anchor__ctl_headlight_range__out",
+    "anchor__headlamp_left__range_motor"
+   ],
+   "ground": [
+    "anchor__body__gnd_e4"
+   ],
+   "fuse": {
+    "id": "F18",
+    "box": "cabin",
+    "rating_a": 10,
+    "verified": false
+   },
+   "fuses": [
+    {
+     "id": "F18",
+     "box": "cabin",
+     "rating_a": 10,
+     "verified": false
+    }
+   ],
+   "relay": null,
+   "wire_colors": [],
+   "loads": [
+    "headlamp_range_motor_left",
+    "headlamp_range_motor_right"
+   ],
+   "aciklama_tr": "Tekerlek konumu iki fardaki ayar motorlarına gider; motorlar far yansıtıcısını aşağı eğer (0: ön koltuklar dolu … 3: sürücü + tam yük).",
+   "sources": [
+    "opelbook kabin sigorta tablosu, data/systems/fuses.json (F6/F18/F24 far ayarı)",
+    "El kitabı foto 4584 (Caravan tablosu)"
+   ],
+   "verified": false,
+   "notes_tr": [
+    "2024 muayenesi: sağ far ayarı çalışmıyordu (docs/02). Simülasyon iki farı da sağlam varsayar."
+   ]
+  },
+  {
+   "id": "central_locking",
+   "name_tr": "Merkezi kilit",
+   "group": "comfort",
+   "trigger": {
+    "condition": "central_locking_pulse"
+   },
+   "requires": {
+    "ignition": "any",
+    "ignition_min": 0
+   },
+   "path": [
+    "anchor__battery__pos",
+    [
+     -0.45,
+     1.42,
+     0.82
+    ],
+    [
+     -0.56,
+     1.15,
+     0.83
+    ],
+    "anchor__fuse_box_engine__f2",
+    "anchor__fuse_box_cabin__f11",
+    [
+     -0.7,
+     0.4,
+     0.6
+    ]
+   ],
+   "ground": [
+    "anchor__body__gnd_e4"
+   ],
+   "fuse": {
+    "id": "F11",
+    "box": "cabin",
+    "rating_a": 20,
+    "verified": true
+   },
+   "fuses": [
+    {
+     "id": "F11",
+     "box": "cabin",
+     "rating_a": 20,
+     "verified": true
+    }
+   ],
+   "relay": null,
+   "wire_colors": [],
+   "loads": [
+    "door_lock_motor_fl",
+    "door_lock_motor_fr",
+    "door_lock_motor_rl",
+    "door_lock_motor_rr"
+   ],
+   "aciklama_tr": "Sürücü kapısının kilit pimi itilince/çekilince kilit motorlarına kısa (~0,5 s) akım darbesi gider; tüm pimler birlikte iner/kalkar.",
+   "sources": [
+    "opelbook Astra G elektrik şeması 15 (merkezi kilit)",
+    "opelbook kabin sigorta tablosu, data/systems/fuses.json (F11 20 A merkezi kilit)"
+   ],
+   "verified": false,
+   "notes_tr": [
+    "Sürücü pimiyle merkezi kilitleme controls.json notuna dayanır, doğrulanmadı."
+   ]
+  }
+ ],
+ "anchor_fallbacks": {
+  "anchor__ac_compressor__clutch": [
+   0.15,
+   1.65,
+   0.28
+  ],
+  "anchor__alternator__b_plus": [
+   0.34,
+   1.66,
+   0.46
+  ],
+  "anchor__alternator__d_plus": [
+   0.33,
+   1.66,
+   0.4
+  ],
+  "anchor__battery__neg": [
+   -0.4,
+   1.56,
+   0.765
+  ],
+  "anchor__battery__pos": [
+   -0.56,
+   1.56,
+   0.765
+  ],
+  "anchor__body__gnd_e1": [
+   -0.42,
+   1.74,
+   0.58
+  ],
+  "anchor__body__gnd_e10": [
+   0.0,
+   -2.06,
+   0.78
+  ],
+  "anchor__body__gnd_e11": [
+   0.12,
+   0.62,
+   0.48
+  ],
+  "anchor__body__gnd_e4": [
+   -0.68,
+   0.52,
+   0.55
+  ],
+  "anchor__body__gnd_e5": [
+   -0.36,
+   0.36,
+   0.6
+  ],
+  "anchor__body__gnd_e8": [
+   -0.63,
+   1.86,
+   0.6
+  ],
+  "anchor__body__gnd_e9": [
+   0.0,
+   -1.96,
+   0.55
+  ],
+  "anchor__brake_fluid_level_sensor__conn": [
+   -0.2,
+   0.98,
+   0.93
+  ],
+  "anchor__brake_lamp_high__bulb": [
+   0.0,
+   -2.03,
+   1.42
+  ],
+  "anchor__cigarette_lighter__conn": [
+   0.0,
+   0.3,
+   0.45
+  ],
+  "anchor__ctl_ac_button__in": [
+   0.03,
+   0.445,
+   0.55
+  ],
+  "anchor__ctl_ac_button__out": [
+   0.03,
+   0.44,
+   0.55
+  ],
+  "anchor__ctl_brake_pedal__in": [
+   -0.33,
+   0.565,
+   0.45
+  ],
+  "anchor__ctl_brake_pedal__out": [
+   -0.33,
+   0.56,
+   0.45
+  ],
+  "anchor__ctl_door_contact_fl__out": [
+   -0.8,
+   0.42,
+   0.55
+  ],
+  "anchor__ctl_fan_knob__out": [
+   -0.06,
+   0.44,
+   0.55
+  ],
+  "anchor__ctl_fog_front__out": [
+   -0.615,
+   0.42,
+   0.645
+  ],
+  "anchor__ctl_fog_rear__out": [
+   -0.625,
+   0.42,
+   0.645
+  ],
+  "anchor__ctl_gear_selector__out": [
+   0.0,
+   0.15,
+   0.4
+  ],
+  "anchor__ctl_hazard_switch__in": [
+   0.0,
+   0.425,
+   0.8
+  ],
+  "anchor__ctl_hazard_switch__out": [
+   0.0,
+   0.42,
+   0.8
+  ],
+  "anchor__ctl_horn__in": [
+   -0.37,
+   0.205,
+   0.66
+  ],
+  "anchor__ctl_horn__out": [
+   -0.37,
+   0.2,
+   0.66
+  ],
+  "anchor__ctl_ignition_key__in": [
+   -0.27,
+   0.3,
+   0.685
+  ],
+  "anchor__ctl_ignition_key__out": [
+   -0.27,
+   0.3,
+   0.675
+  ],
+  "anchor__ctl_ignition_key__out_15a": [
+   -0.27,
+   0.305,
+   0.67
+  ],
+  "anchor__ctl_ignition_key__out_50": [
+   -0.265,
+   0.3,
+   0.665
+  ],
+  "anchor__ctl_indicator_stalk__in": [
+   -0.43,
+   0.305,
+   0.7
+  ],
+  "anchor__ctl_indicator_stalk__out": [
+   -0.43,
+   0.3,
+   0.7
+  ],
+  "anchor__ctl_interior_light_switch__out": [
+   0.0,
+   0.12,
+   1.26
+  ],
+  "anchor__ctl_light_switch__in": [
+   -0.62,
+   0.425,
+   0.66
+  ],
+  "anchor__ctl_light_switch__out": [
+   -0.62,
+   0.42,
+   0.66
+  ],
+  "anchor__ctl_radio_power__in": [
+   0.0,
+   0.455,
+   0.64
+  ],
+  "anchor__ctl_radio_power__out": [
+   0.0,
+   0.45,
+   0.64
+  ],
+  "anchor__ctl_rear_window_heat__out": [
+   0.08,
+   0.44,
+   0.55
+  ],
+  "anchor__ctl_window_switch_fl__in": [
+   -0.78,
+   0.065,
+   0.62
+  ],
+  "anchor__ctl_window_switch_fl__out": [
+   -0.78,
+   0.06,
+   0.62
+  ],
+  "anchor__ctl_window_switch_fr__in": [
+   0.78,
+   0.065,
+   0.62
+  ],
+  "anchor__ctl_window_switch_fr__out": [
+   0.78,
+   0.06,
+   0.62
+  ],
+  "anchor__ctl_window_switch_rl__in": [
+   -0.78,
+   -0.795,
+   0.62
+  ],
+  "anchor__ctl_window_switch_rl__out": [
+   -0.78,
+   -0.8,
+   0.62
+  ],
+  "anchor__ctl_window_switch_rr__in": [
+   0.78,
+   -0.795,
+   0.62
+  ],
+  "anchor__ctl_window_switch_rr__out": [
+   0.78,
+   -0.8,
+   0.62
+  ],
+  "anchor__ctl_wiper_stalk__in": [
+   -0.3,
+   0.305,
+   0.7
+  ],
+  "anchor__ctl_wiper_stalk__out": [
+   -0.3,
+   0.3,
+   0.7
+  ],
+  "anchor__door_fl__window_motor": [
+   -0.8,
+   0.1,
+   0.75
+  ],
+  "anchor__door_fr__window_motor": [
+   0.8,
+   0.1,
+   0.75
+  ],
+  "anchor__door_rl__window_motor": [
+   -0.8,
+   -0.75,
+   0.75
+  ],
+  "anchor__door_rr__window_motor": [
+   0.8,
+   -0.75,
+   0.75
+  ],
+  "anchor__ecu__conn": [
+   -0.1,
+   1.05,
+   0.5
+  ],
+  "anchor__engine__gnd_e2": [
+   -0.12,
+   1.3,
+   0.62
+  ],
+  "anchor__engine__gnd_strap": [
+   -0.3,
+   1.42,
+   0.5
+  ],
+  "anchor__fan_control_unit__conn": [
+   -0.6,
+   2.04,
+   0.42
+  ],
+  "anchor__fog_lamp_front_left__bulb": [
+   -0.62,
+   2.12,
+   0.33
+  ],
+  "anchor__fog_lamp_front_right__bulb": [
+   0.62,
+   2.12,
+   0.33
+  ],
+  "anchor__fuel_tank__pump_conn": [
+   0.25,
+   -0.85,
+   0.4
+  ],
+  "anchor__fuse_box_cabin__f10": [
+   -0.7,
+   0.468,
+   0.735
+  ],
+  "anchor__fuse_box_cabin__f12": [
+   -0.7,
+   0.452,
+   0.735
+  ],
+  "anchor__fuse_box_cabin__f13": [
+   -0.7,
+   0.444,
+   0.735
+  ],
+  "anchor__fuse_box_cabin__f14": [
+   -0.7,
+   0.436,
+   0.735
+  ],
+  "anchor__fuse_box_cabin__f16": [
+   -0.7,
+   0.42,
+   0.735
+  ],
+  "anchor__fuse_box_cabin__f17": [
+   -0.7,
+   0.412,
+   0.735
+  ],
+  "anchor__fuse_box_cabin__f18": [
+   -0.7,
+   0.404,
+   0.735
+  ],
+  "anchor__fuse_box_cabin__f2": [
+   -0.7,
+   0.533,
+   0.7
+  ],
+  "anchor__fuse_box_cabin__f20": [
+   -0.7,
+   0.388,
+   0.735
+  ],
+  "anchor__fuse_box_cabin__f21": [
+   -0.7,
+   0.38,
+   0.735
+  ],
+  "anchor__fuse_box_cabin__f22": [
+   -0.7,
+   0.372,
+   0.735
+  ],
+  "anchor__fuse_box_cabin__f23": [
+   -0.7,
+   0.364,
+   0.735
+  ],
+  "anchor__fuse_box_cabin__f24": [
+   -0.7,
+   0.5,
+   0.715
+  ],
+  "anchor__fuse_box_cabin__f25": [
+   -0.7,
+   0.492,
+   0.715
+  ],
+  "anchor__fuse_box_cabin__f26": [
+   -0.7,
+   0.484,
+   0.715
+  ],
+  "anchor__fuse_box_cabin__f28": [
+   -0.7,
+   0.468,
+   0.715
+  ],
+  "anchor__fuse_box_cabin__f29": [
+   -0.7,
+   0.46,
+   0.715
+  ],
+  "anchor__fuse_box_cabin__f3": [
+   -0.7,
+   0.521,
+   0.7
+  ],
+  "anchor__fuse_box_cabin__f34": [
+   -0.7,
+   0.42,
+   0.715
+  ],
+  "anchor__fuse_box_cabin__f35": [
+   -0.7,
+   0.412,
+   0.715
+  ],
+  "anchor__fuse_box_cabin__f36": [
+   -0.7,
+   0.404,
+   0.715
+  ],
+  "anchor__fuse_box_cabin__f38": [
+   -0.7,
+   0.388,
+   0.715
+  ],
+  "anchor__fuse_box_cabin__f39": [
+   -0.7,
+   0.38,
+   0.715
+  ],
+  "anchor__fuse_box_cabin__f40": [
+   -0.7,
+   0.372,
+   0.715
+  ],
+  "anchor__fuse_box_cabin__f6": [
+   -0.7,
+   0.5,
+   0.735
+  ],
+  "anchor__fuse_box_cabin__f7": [
+   -0.7,
+   0.492,
+   0.735
+  ],
+  "anchor__fuse_box_cabin__f8": [
+   -0.7,
+   0.484,
+   0.735
+  ],
+  "anchor__fuse_box_cabin__relay_fog_front": [
+   -0.7,
+   0.436,
+   0.765
+  ],
+  "anchor__fuse_box_cabin__relay_fog_rear": [
+   -0.7,
+   0.42,
+   0.765
+  ],
+  "anchor__fuse_box_cabin__relay_high_beam": [
+   -0.7,
+   0.484,
+   0.765
+  ],
+  "anchor__fuse_box_cabin__relay_horn": [
+   -0.7,
+   0.5,
+   0.765
+  ],
+  "anchor__fuse_box_cabin__relay_indicator_left": [
+   -0.7,
+   0.404,
+   0.765
+  ],
+  "anchor__fuse_box_cabin__relay_indicator_right": [
+   -0.7,
+   0.388,
+   0.765
+  ],
+  "anchor__fuse_box_cabin__relay_rear_window_heat": [
+   -0.7,
+   0.452,
+   0.765
+  ],
+  "anchor__fuse_box_cabin__relay_rear_wiper": [
+   -0.7,
+   0.372,
+   0.765
+  ],
+  "anchor__fuse_box_cabin__relay_wiper": [
+   -0.7,
+   0.468,
+   0.765
+  ],
+  "anchor__fuse_box_engine__f1": [
+   -0.44,
+   1.0,
+   0.845
+  ],
+  "anchor__fuse_box_engine__f2": [
+   -0.425,
+   1.0,
+   0.845
+  ],
+  "anchor__fuse_box_engine__f3": [
+   -0.41,
+   1.0,
+   0.845
+  ],
+  "anchor__fuse_box_engine__f6": [
+   -0.365,
+   1.0,
+   0.845
+  ],
+  "anchor__fuse_box_engine__f7": [
+   -0.35,
+   1.0,
+   0.845
+  ],
+  "anchor__fuse_box_engine__f8": [
+   -0.335,
+   1.0,
+   0.845
+  ],
+  "anchor__headlamp_left__gnd": [
+   -0.68,
+   1.94,
+   0.72
+  ],
+  "anchor__headlamp_left__high_beam": [
+   -0.6,
+   2.01,
+   0.71
+  ],
+  "anchor__headlamp_left__indicator": [
+   -0.79,
+   1.97,
+   0.66
+  ],
+  "anchor__headlamp_left__low_beam": [
+   -0.74,
+   2.0,
+   0.71
+  ],
+  "anchor__headlamp_left__side_light": [
+   -0.72,
+   2.0,
+   0.69
+  ],
+  "anchor__headlamp_right__gnd": [
+   0.68,
+   1.94,
+   0.72
+  ],
+  "anchor__headlamp_right__high_beam": [
+   0.6,
+   2.01,
+   0.71
+  ],
+  "anchor__headlamp_right__indicator": [
+   0.79,
+   1.97,
+   0.66
+  ],
+  "anchor__headlamp_right__low_beam": [
+   0.74,
+   2.0,
+   0.71
+  ],
+  "anchor__headlamp_right__side_light": [
+   0.72,
+   2.0,
+   0.69
+  ],
+  "anchor__heater_blower__motor": [
+   0.22,
+   0.66,
+   0.55
+  ],
+  "anchor__heater_blower__resistor": [
+   0.15,
+   0.63,
+   0.5
+  ],
+  "anchor__horn__conn": [
+   -0.45,
+   2.06,
+   0.42
+  ],
+  "anchor__horn__conn_2": [
+   -0.3,
+   2.06,
+   0.42
+  ],
+  "anchor__hvac_panel__ac_module": [
+   0.0,
+   0.47,
+   0.53
+  ],
+  "anchor__ignition_module__conn": [
+   0.29,
+   1.38,
+   0.91
+  ],
+  "anchor__ignition_module__gnd_e3": [
+   -0.09,
+   1.38,
+   0.9
+  ],
+  "anchor__injector_1__conn": [
+   0.2,
+   1.16,
+   0.71
+  ],
+  "anchor__injector_1__tip": [
+   0.2,
+   1.235,
+   0.615
+  ],
+  "anchor__injector_2__conn": [
+   0.114,
+   1.16,
+   0.71
+  ],
+  "anchor__injector_2__tip": [
+   0.114,
+   1.235,
+   0.615
+  ],
+  "anchor__injector_3__conn": [
+   0.028,
+   1.16,
+   0.71
+  ],
+  "anchor__injector_3__tip": [
+   0.028,
+   1.235,
+   0.615
+  ],
+  "anchor__injector_4__conn": [
+   -0.058,
+   1.16,
+   0.71
+  ],
+  "anchor__injector_4__tip": [
+   -0.058,
+   1.235,
+   0.615
+  ],
+  "anchor__instrument_cluster__conn": [
+   -0.37,
+   0.5,
+   0.82
+  ],
+  "anchor__interior_lamp__bulb": [
+   0.0,
+   0.2,
+   1.27
+  ],
+  "anchor__luggage_lamp__bulb": [
+   -0.55,
+   -1.7,
+   0.85
+  ],
+  "anchor__oil_pressure_switch__conn": [
+   0.31,
+   1.48,
+   0.3
+  ],
+  "anchor__plate_lamp_left__bulb": [
+   -0.1,
+   -2.13,
+   0.62
+  ],
+  "anchor__plate_lamp_right__bulb": [
+   0.1,
+   -2.13,
+   0.62
+  ],
+  "anchor__power_steering_pump__conn": [
+   -0.475,
+   0.985,
+   0.31
+  ],
+  "anchor__radiator_fan__gnd": [
+   0.1,
+   1.84,
+   0.34
+  ],
+  "anchor__radiator_fan__motor": [
+   0.0,
+   1.84,
+   0.48
+  ],
+  "anchor__radio__conn": [
+   0.0,
+   0.47,
+   0.62
+  ],
+  "anchor__rear_window_heater__gnd": [
+   0.55,
+   -2.0,
+   1.1
+  ],
+  "anchor__rear_window_heater__pos": [
+   -0.55,
+   -2.0,
+   1.1
+  ],
+  "anchor__relay_box__fuel_pump_relay": [
+   -0.52,
+   0.98,
+   0.84
+  ],
+  "anchor__selector_cable__cabin_end": [
+   0.0,
+   0.75,
+   0.3
+  ],
+  "anchor__selector_switch__conn": [
+   -0.46,
+   1.32,
+   0.6
+  ],
+  "anchor__side_repeater_left__bulb": [
+   -0.84,
+   1.55,
+   0.62
+  ],
+  "anchor__side_repeater_right__bulb": [
+   0.84,
+   1.55,
+   0.62
+  ],
+  "anchor__spark_plug_1__tip": [
+   0.2,
+   1.38,
+   0.68
+  ],
+  "anchor__spark_plug_2__tip": [
+   0.114,
+   1.38,
+   0.68
+  ],
+  "anchor__spark_plug_3__tip": [
+   0.028,
+   1.38,
+   0.68
+  ],
+  "anchor__spark_plug_4__tip": [
+   -0.058,
+   1.38,
+   0.68
+  ],
+  "anchor__starter__b_plus": [
+   -0.16,
+   1.18,
+   0.34
+  ],
+  "anchor__starter__gnd": [
+   -0.18,
+   1.18,
+   0.3
+  ],
+  "anchor__starter__solenoid": [
+   -0.14,
+   1.2,
+   0.38
+  ],
+  "anchor__tail_lamp_left__brake": [
+   -0.72,
+   -2.06,
+   0.98
+  ],
+  "anchor__tail_lamp_left__fog": [
+   -0.72,
+   -2.06,
+   0.82
+  ],
+  "anchor__tail_lamp_left__gnd": [
+   -0.7,
+   -2.04,
+   0.9
+  ],
+  "anchor__tail_lamp_left__indicator": [
+   -0.72,
+   -2.06,
+   1.06
+  ],
+  "anchor__tail_lamp_left__reverse": [
+   -0.72,
+   -2.06,
+   0.86
+  ],
+  "anchor__tail_lamp_left__tail": [
+   -0.72,
+   -2.06,
+   0.95
+  ],
+  "anchor__tail_lamp_right__brake": [
+   0.72,
+   -2.06,
+   0.98
+  ],
+  "anchor__tail_lamp_right__fog": [
+   0.72,
+   -2.06,
+   0.82
+  ],
+  "anchor__tail_lamp_right__indicator": [
+   0.72,
+   -2.06,
+   1.06
+  ],
+  "anchor__tail_lamp_right__reverse": [
+   0.72,
+   -2.06,
+   0.86
+  ],
+  "anchor__tail_lamp_right__tail": [
+   0.72,
+   -2.06,
+   0.95
+  ],
+  "anchor__tailgate__contact_switch": [
+   0.0,
+   -2.08,
+   0.7
+  ],
+  "anchor__tcm__conn": [
+   0.35,
+   0.55,
+   0.35
+  ],
+  "anchor__throttle_body__conn": [
+   0.2,
+   1.1,
+   0.8
+  ],
+  "anchor__washer_pump__conn": [
+   -0.62,
+   1.92,
+   0.36
+  ],
+  "anchor__wiper_motor_front__conn": [
+   -0.2,
+   0.9,
+   0.92
+  ],
+  "anchor__wiper_motor_rear__conn": [
+   0.0,
+   -2.02,
+   1.15
+  ]
+ }
+}

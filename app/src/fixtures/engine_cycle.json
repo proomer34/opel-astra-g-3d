@@ -1,0 +1,3 @@
+{"idle_rpm":828,"cranking_rpm":250,"crank_to_start_s":1.1,"fuel_pump_prime_s":2,"firing_order":[1,3,4,2],
+ "states":{"0":{"lamps_on":[]},"I":{"lamps_on":[]},"II":{"lamps_on":["lamp_tt_battery","lamp_tt_oil","lamp_tt_mil","lamp_tt_abs"]},"III":{}},
+ "running":{"lamps_off":["lamp_tt_battery","lamp_tt_oil","lamp_tt_mil"]},"bulb_check_s":{"lamp_tt_abs":3},"_note":"TEST verisi"}

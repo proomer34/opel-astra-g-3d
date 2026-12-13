@@ -1,0 +1,13 @@
+{"flows":[
+ {"id":"fuel_feed","name_tr":"Yakıt besleme (TEST)","medium":"fuel","condition":"fuel_pump_running",
+  "path":["anchor__fuel_tank__pump_out",[0.35,-0.6,0.18],"anchor__fuel_filter__in","anchor__fuel_filter__out",[0.4,0.6,0.2],[0.3,1.0,0.5],"anchor__fuel_rail__in"],
+  "branches":[{"from":"anchor__fuel_rail__in","to":["anchor__injector_1__tip","anchor__injector_2__tip","anchor__injector_3__tip","anchor__injector_4__tip"]}]},
+ {"id":"coolant_engine","name_tr":"Soğutma — motor içi (TEST)","medium":"coolant","condition":"engine_running",
+  "path":["anchor__engine__coolant_out",[0.3,1.3,0.75],[0.3,1.5,0.45],"anchor__engine__coolant_in"]},
+ {"id":"coolant_radiator","name_tr":"Soğutma — radyatör (TEST)","medium":"coolant","condition":"thermostat_open",
+  "path":["anchor__engine__coolant_out",[0.3,1.7,0.7],"anchor__radiator__in","anchor__radiator__out",[0.25,1.75,0.3],"anchor__engine__coolant_in"]},
+ {"id":"air_intake","name_tr":"Emme havası (TEST)","medium":"air","condition":"engine_running",
+  "path":[[0.5,1.95,0.7],[0.48,1.58,0.7],[0.15,1.05,0.86],[-0.15,1.15,0.75],[0.07,1.18,0.62]]},
+ {"id":"exhaust","name_tr":"Egzoz (TEST)","medium":"exhaust","condition":"engine_running",
+  "path":[[0.07,1.55,0.5],[0.0,1.65,0.25],[0.05,0.8,0.18],[0.3,-1.2,0.2],[0.4,-2.15,0.25]]}
+]}

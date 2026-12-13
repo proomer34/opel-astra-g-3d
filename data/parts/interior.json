@@ -1,0 +1,1355 @@
+[
+ {
+  "id": "instrument_cluster",
+  "mesh": "part_instrument_cluster",
+  "name_tr": "Gösterge paneli",
+  "system": "instruments",
+  "location_tr": "Direksiyonun arkası, torpido siperinin altında",
+  "function_tr": "Devir, hız, hararet, yakıt göstergeleri; ikaz lambaları; km/saat LCD.",
+  "description_tr": "Analog VDO tipi panel: solda hararet, ortada devir (0-7000) ve hız (0-220 km/s), sağda yakıt. Gövde, yüz, cam (lens), çerçeve, ibreler ve PCB ayrı nesnelerdir; panel sürücüye doğru (yerel +Z) çekilerek çıkar.",
+  "specs": [
+   {
+    "label": "Devir ölçeği",
+    "value": "0-7000 d/d, ibre 270°",
+    "verified": false,
+    "source": "foto 4598/4600, el kitabı 13161 T"
+   },
+   {
+    "label": "Hız ölçeği",
+    "value": "0-220 km/s, ibre 270°",
+    "verified": false,
+    "source": "foto 4598"
+   }
+  ],
+  "part_numbers": [],
+  "symptoms_tr": [
+   "Soğuk lehim (kullanıcı): ibreler takılır/sıfıra düşer, ikaz lambaları titrer, LCD kaybolur — darbe/sıcaklıkla değişir.",
+   "Kilometre LCD'sinde segment kaybı"
+  ],
+  "history_tr": [
+   "Soğuk lehim sorunu bildirildi (kullanıcı); PCB faz 7'de modellenecek."
+  ],
+  "related": [
+   "cluster_pcb",
+   "fuse_box_cabin",
+   "tid"
+  ],
+  "sources": [
+   "foto 4598, 4600",
+   "El kitabı 4560-4563",
+   "opelbook kontrolnye-pribory-na-paneli"
+  ]
+ },
+ {
+  "id": "cluster_pcb",
+  "mesh": "part_cluster_pcb",
+  "name_tr": "Gösterge paneli devre kartı (yer tutucu)",
+  "system": "instruments",
+  "location_tr": "Gösterge gövdesinin içinde, yüzün arkası",
+  "function_tr": "İbre motorları, lambalar ve LCD'yi taşıyan baskı devre.",
+  "description_tr": "Yer tutucu; soğuk lehim noktaları faz 7'de eklenecek.",
+  "specs": [],
+  "part_numbers": [],
+  "symptoms_tr": [
+   "Konnektör pinlerinde ve ibre motoru lehimlerinde halka çatlak (soğuk lehim)"
+  ],
+  "history_tr": [],
+  "related": [
+   "instrument_cluster"
+  ],
+  "sources": [
+   "kullanıcı bildirimi"
+  ]
+ },
+ {
+  "id": "tid",
+  "mesh": "part_tid",
+  "name_tr": "Triple-Info-Display (TID)",
+  "system": "instruments",
+  "location_tr": "Orta konsolun en üstü, siper altında",
+  "function_tr": "Saat, tarih, dış sıcaklık ve radyo (CAR 300) bilgisini gösterir.",
+  "description_tr": "Sağında iki ayar düğmesi (foto 4598).",
+  "specs": [],
+  "part_numbers": [],
+  "symptoms_tr": [
+   "Piksel/segment kaybı (yaygın Astra G arızası: LCD flex kablosu)"
+  ],
+  "history_tr": [],
+  "related": [
+   "radio",
+   "fuse_box_cabin"
+  ],
+  "sources": [
+   "foto 4598, 4599",
+   "opelbook kontrolnye-pribory-na-paneli",
+   "El kitabı 4551 no.10"
+  ]
+ },
+ {
+  "id": "radio",
+  "mesh": "part_radio",
+  "name_tr": "Radyo Opel CAR 300 (Blaupunkt, kasetli)",
+  "system": "electrical",
+  "location_tr": "Orta konsol, havalandırmaların altı (1 DIN)",
+  "function_tr": "FM/MW/LW RDS radyo + kaset; istasyon bilgisi TID'de görünür.",
+  "description_tr": "Tuşlar foto 4599'dan: sol üstte balans ve ton (çekip çevirmeli), OI ses/güç düğmesi, UML, AS, ◄ ►, TP, RDS, 1-6 hafıza, kaset kapağı, << >> sarma, CODE LED.",
+  "specs": [
+   {
+    "label": "Radyo kodu",
+    "value": "Radyo pasaportunda (foto 4509) — burada yazılmadı",
+    "verified": true,
+    "source": "foto 4509"
+   }
+  ],
+  "part_numbers": [
+   {
+    "number": "90533422 (CAR 300 bir varyantı)",
+    "brand": "Opel/GM",
+    "verified": false,
+    "source": "ebay ilanı (web arama)"
+   }
+  ],
+  "symptoms_tr": [
+   "Akü ayrılınca 'CODE' ister",
+   "Kaset mekanizması kayışı"
+  ],
+  "history_tr": [],
+  "related": [
+   "tid",
+   "fuse_box_cabin"
+  ],
+  "sources": [
+   "foto 4599, 4509, 4510"
+  ]
+ },
+ {
+  "id": "hvac_panel",
+  "mesh": "part_hvac_panel",
+  "name_tr": "Kalorifer / klima kumanda paneli",
+  "system": "hvac",
+  "location_tr": "Orta konsol, radyonun altı",
+  "function_tr": "Sıcaklık, fan (0-4) ve hava dağıtım düğmeleri; MAX devirdaim, A/C ve arka cam ısıtma tuşları.",
+  "description_tr": "Manuel klima (RPO C60). Düğme simgeleri ve açılar foto 4599'dan.",
+  "specs": [],
+  "part_numbers": [],
+  "symptoms_tr": [],
+  "history_tr": [],
+  "related": [
+   "blower_motor",
+   "blower_resistor"
+  ],
+  "sources": [
+   "foto 4599, 4605 (C60)",
+   "El kitabı 4555"
+  ]
+ },
+ {
+  "id": "blower_motor",
+  "mesh": "part_blower_motor",
+  "name_tr": "Kalorifer fanı motoru",
+  "system": "hvac",
+  "location_tr": "Yolcu tarafı torpido altı (yaklaşık)",
+  "function_tr": "İç hava fanı.",
+  "description_tr": "",
+  "specs": [],
+  "part_numbers": [],
+  "symptoms_tr": [
+   "Sadece 4. kademe çalışıyorsa: fan rezistansı arızalı"
+  ],
+  "history_tr": [],
+  "related": [
+   "blower_resistor",
+   "hvac_panel"
+  ],
+  "sources": [
+   "genel bilgi, konum doğrulanmadı"
+  ]
+ },
+ {
+  "id": "blower_resistor",
+  "mesh": "part_blower_resistor",
+  "name_tr": "Fan rezistansı",
+  "system": "hvac",
+  "location_tr": "Fan motorunun yanında (yaklaşık)",
+  "function_tr": "Fan kademeleri 1-3 için ön direnç.",
+  "description_tr": "",
+  "specs": [],
+  "part_numbers": [],
+  "symptoms_tr": [
+   "1-3 kademe çalışmaz, 4 çalışır"
+  ],
+  "history_tr": [],
+  "related": [
+   "blower_motor"
+  ],
+  "sources": [
+   "genel bilgi, konum doğrulanmadı"
+  ]
+ },
+ {
+  "id": "light_switch",
+  "mesh": "part_light_switch",
+  "name_tr": "Far anahtarı modülü",
+  "system": "lighting",
+  "location_tr": "Torpido sol, havalandırmanın altı",
+  "function_tr": "Döner far anahtarı (0/park/kısa far), çekince iç lamba sürekli; far yükseklik tekeri, ön/arka sis tuşları, gösterge aydınlatma tekeri.",
+  "description_tr": "Sol tuş sembolsüz (ön sis farı muhtemelen yok), sağ tuş arka sis (foto 4600).",
+  "specs": [],
+  "part_numbers": [],
+  "symptoms_tr": [],
+  "history_tr": [
+   "2024 muayene: sağ far yükseklik ayarı çalışmıyordu (docs/02)"
+  ],
+  "related": [
+   "fuse_box_cabin"
+  ],
+  "sources": [
+   "foto 4600",
+   "El kitabı 4584-4585"
+  ]
+ },
+ {
+  "id": "ignition_switch",
+  "mesh": "part_ignition_switch",
+  "name_tr": "Kontak kilidi ve direksiyon kilidi",
+  "system": "ignition",
+  "location_tr": "Direksiyon kolonunun sağı",
+  "function_tr": "0 / I / II / III konumları.",
+  "description_tr": "",
+  "specs": [],
+  "part_numbers": [],
+  "symptoms_tr": [],
+  "history_tr": [],
+  "related": [
+   "steering_column",
+   "fuse_box_cabin"
+  ],
+  "sources": [
+   "opelbook zamok-zazhiganiya"
+  ]
+ },
+ {
+  "id": "steering_column",
+  "mesh": "part_steering_column",
+  "name_tr": "Direksiyon kolonu ve kaplaması",
+  "system": "steering",
+  "location_tr": "Torpido altı, sürücü önü",
+  "function_tr": "Simidi taşır; sinyal/far ve silecek kolları ile kontak kilidi üzerindedir.",
+  "description_tr": "",
+  "specs": [],
+  "part_numbers": [],
+  "symptoms_tr": [],
+  "history_tr": [],
+  "related": [
+   "ignition_switch",
+   "airbag_driver"
+  ],
+  "sources": [
+   "foto 4598"
+  ]
+ },
+ {
+  "id": "airbag_driver",
+  "mesh": "part_airbag_driver",
+  "name_tr": "Sürücü hava yastığı (direksiyon göbeği)",
+  "system": "body",
+  "location_tr": "Direksiyon simidi ortası",
+  "function_tr": "Önden çarpmada açılır; kornalar göbeğin iki üst köşesinde.",
+  "description_tr": "Üzerinde Opel logosu ve AIRBAG yazısı (foto 4598).",
+  "specs": [],
+  "part_numbers": [],
+  "symptoms_tr": [],
+  "history_tr": [],
+  "related": [
+   "steering_column"
+  ],
+  "sources": [
+   "foto 4598",
+   "El kitabı 4554"
+  ]
+ },
+ {
+  "id": "fuse_box_cabin",
+  "mesh": "part_fuse_box_cabin",
+  "name_tr": "Kabin sigorta kutusu",
+  "system": "electrical",
+  "location_tr": "Torpido sol altında, saklama gözünün arkasında (direksiyonun solu)",
+  "function_tr": "41 sigorta yuvası (1-5 büyük, 6-41 mini) ve röleler.",
+  "description_tr": "Erişim: sol saklama gözünü (ctl_storage_left) aç, yan dilleri bastırıp geri katla. Sigorta numaraları kapağın arkasında.",
+  "specs": [
+   {
+    "label": "F1",
+    "value": "Boş — Boş",
+    "verified": false,
+    "source": "opelbook predohraniteli-i-zaschischaemye-cepi (astra_0645/0646), genel Astra G tablosu"
+   },
+   {
+    "label": "F2",
+    "value": "30 A — Fanlar, koltuk ısıtma",
+    "verified": false,
+    "source": "opelbook predohraniteli-i-zaschischaemye-cepi (astra_0645/0646), genel Astra G tablosu"
+   },
+   {
+    "label": "F3",
+    "value": "40 A — Arka cam ısıtma",
+    "verified": false,
+    "source": "opelbook predohraniteli-i-zaschischaemye-cepi (astra_0645/0646), genel Astra G tablosu"
+   },
+   {
+    "label": "F4",
+    "value": "Boş — Boş",
+    "verified": false,
+    "source": "opelbook predohraniteli-i-zaschischaemye-cepi (astra_0645/0646), genel Astra G tablosu"
+   },
+   {
+    "label": "F5",
+    "value": "Boş — Boş",
+    "verified": false,
+    "source": "opelbook predohraniteli-i-zaschischaemye-cepi (astra_0645/0646), genel Astra G tablosu"
+   },
+   {
+    "label": "F6",
+    "value": "10 A — Kısa far sağ, far ayarı",
+    "verified": false,
+    "source": "opelbook predohraniteli-i-zaschischaemye-cepi (astra_0645/0646), genel Astra G tablosu"
+   },
+   {
+    "label": "F7",
+    "value": "10 A — Park lambası sağ, plaka lambası",
+    "verified": false,
+    "source": "opelbook predohraniteli-i-zaschischaemye-cepi (astra_0645/0646), genel Astra G tablosu"
+   },
+   {
+    "label": "F8",
+    "value": "10 A — Uzun far sağ",
+    "verified": false,
+    "source": "opelbook predohraniteli-i-zaschischaemye-cepi (astra_0645/0646), genel Astra G tablosu"
+   },
+   {
+    "label": "F9",
+    "value": "30 A — Far yıkama",
+    "verified": false,
+    "source": "opelbook predohraniteli-i-zaschischaemye-cepi (astra_0645/0646), genel Astra G tablosu"
+   },
+   {
+    "label": "F10",
+    "value": "15 A — Korna",
+    "verified": false,
+    "source": "opelbook predohraniteli-i-zaschischaemye-cepi (astra_0645/0646), genel Astra G tablosu"
+   },
+   {
+    "label": "F11",
+    "value": "20 A — Merkezi kilit",
+    "verified": false,
+    "source": "opelbook predohraniteli-i-zaschischaemye-cepi (astra_0645/0646), genel Astra G tablosu"
+   },
+   {
+    "label": "F12",
+    "value": "15 A — Ön sis farları",
+    "verified": false,
+    "source": "opelbook predohraniteli-i-zaschischaemye-cepi (astra_0645/0646), genel Astra G tablosu"
+   },
+   {
+    "label": "F13",
+    "value": "7.5 A — Ekran (TID)",
+    "verified": false,
+    "source": "opelbook predohraniteli-i-zaschischaemye-cepi (astra_0645/0646), genel Astra G tablosu"
+   },
+   {
+    "label": "F14",
+    "value": "30 A — Silecekler",
+    "verified": false,
+    "source": "opelbook predohraniteli-i-zaschischaemye-cepi (astra_0645/0646), genel Astra G tablosu"
+   },
+   {
+    "label": "F15",
+    "value": "10 A — Elektrikli camlar, sunroof, alarm, aynalar",
+    "verified": false,
+    "source": "opelbook predohraniteli-i-zaschischaemye-cepi (astra_0645/0646), genel Astra G tablosu"
+   },
+   {
+    "label": "F16",
+    "value": "10 A — Arka sis lambası",
+    "verified": false,
+    "source": "opelbook predohraniteli-i-zaschischaemye-cepi (astra_0645/0646), genel Astra G tablosu"
+   },
+   {
+    "label": "F17",
+    "value": "30 A — Elektrikli camlar",
+    "verified": false,
+    "source": "opelbook predohraniteli-i-zaschischaemye-cepi (astra_0645/0646), genel Astra G tablosu"
+   },
+   {
+    "label": "F18",
+    "value": "10 A — Plaka lambası, far ayarı",
+    "verified": false,
+    "source": "opelbook predohraniteli-i-zaschischaemye-cepi (astra_0645/0646), genel Astra G tablosu"
+   },
+   {
+    "label": "F19",
+    "value": "Boş — Boş",
+    "verified": false,
+    "source": "opelbook predohraniteli-i-zaschischaemye-cepi (astra_0645/0646), genel Astra G tablosu"
+   },
+   {
+    "label": "F20",
+    "value": "30 A — Elektrikli camlar",
+    "verified": false,
+    "source": "opelbook predohraniteli-i-zaschischaemye-cepi (astra_0645/0646), genel Astra G tablosu"
+   },
+   {
+    "label": "F21",
+    "value": "7.5 A — Kontak kilidi, alarm, radyo, navigasyon",
+    "verified": false,
+    "source": "opelbook predohraniteli-i-zaschischaemye-cepi (astra_0645/0646), genel Astra G tablosu"
+   },
+   {
+    "label": "F22",
+    "value": "15 A — Dörtlü flaşör, ekran, yol bilgisayarı, ikaz lambaları",
+    "verified": false,
+    "source": "opelbook predohraniteli-i-zaschischaemye-cepi (astra_0645/0646), genel Astra G tablosu"
+   },
+   {
+    "label": "F23",
+    "value": "10 A — ABS, direksiyon",
+    "verified": false,
+    "source": "opelbook predohraniteli-i-zaschischaemye-cepi (astra_0645/0646), genel Astra G tablosu"
+   },
+   {
+    "label": "F24",
+    "value": "10 A — Kısa far sol, far ayarı",
+    "verified": false,
+    "source": "opelbook predohraniteli-i-zaschischaemye-cepi (astra_0645/0646), genel Astra G tablosu"
+   },
+   {
+    "label": "F25",
+    "value": "10 A — Park lambası sol, plaka lambası",
+    "verified": false,
+    "source": "opelbook predohraniteli-i-zaschischaemye-cepi (astra_0645/0646), genel Astra G tablosu"
+   },
+   {
+    "label": "F26",
+    "value": "10 A — Uzun far sol",
+    "verified": false,
+    "source": "opelbook predohraniteli-i-zaschischaemye-cepi (astra_0645/0646), genel Astra G tablosu"
+   },
+   {
+    "label": "F27",
+    "value": "Boş — Boş",
+    "verified": false,
+    "source": "opelbook predohraniteli-i-zaschischaemye-cepi (astra_0645/0646), genel Astra G tablosu"
+   },
+   {
+    "label": "F28",
+    "value": "7.5 A — Kapı lambası (iç aydınlatma)",
+    "verified": false,
+    "source": "opelbook predohraniteli-i-zaschischaemye-cepi (astra_0645/0646), genel Astra G tablosu"
+   },
+   {
+    "label": "F29",
+    "value": "10 A — Dörtlü flaşör, kapı lambası, otomatik şanzıman",
+    "verified": false,
+    "source": "opelbook predohraniteli-i-zaschischaemye-cepi (astra_0645/0646), genel Astra G tablosu"
+   },
+   {
+    "label": "F30",
+    "value": "30 A — Sunroof",
+    "verified": false,
+    "source": "opelbook predohraniteli-i-zaschischaemye-cepi (astra_0645/0646), genel Astra G tablosu"
+   },
+   {
+    "label": "F31",
+    "value": "Boş — Boş",
+    "verified": false,
+    "source": "opelbook predohraniteli-i-zaschischaemye-cepi (astra_0645/0646), genel Astra G tablosu"
+   },
+   {
+    "label": "F32",
+    "value": "20 A — Far ikaz, alarm",
+    "verified": false,
+    "source": "opelbook predohraniteli-i-zaschischaemye-cepi (astra_0645/0646), genel Astra G tablosu"
+   },
+   {
+    "label": "F33",
+    "value": "20 A — Terminal 30: römork beslemesi",
+    "verified": false,
+    "source": "opelbook predohraniteli-i-zaschischaemye-cepi (astra_0645/0646), genel Astra G tablosu"
+   },
+   {
+    "label": "F34",
+    "value": "20 A — CD değiştirici, radyo, navigasyon",
+    "verified": false,
+    "source": "opelbook predohraniteli-i-zaschischaemye-cepi (astra_0645/0646), genel Astra G tablosu"
+   },
+   {
+    "label": "F35",
+    "value": "10 A — Otomatik şanzıman, motor soğutma, klima",
+    "verified": false,
+    "source": "opelbook predohraniteli-i-zaschischaemye-cepi (astra_0645/0646), genel Astra G tablosu"
+   },
+   {
+    "label": "F36",
+    "value": "20 A — Ön koltuk ısıtma",
+    "verified": false,
+    "source": "opelbook predohraniteli-i-zaschischaemye-cepi (astra_0645/0646), genel Astra G tablosu"
+   },
+   {
+    "label": "F37",
+    "value": "Boş — Boş",
+    "verified": false,
+    "source": "opelbook predohraniteli-i-zaschischaemye-cepi (astra_0645/0646), genel Astra G tablosu"
+   },
+   {
+    "label": "F38",
+    "value": "10 A — Fren lambaları, otomatik şanzıman, ekran, hız sabitleyici",
+    "verified": false,
+    "source": "opelbook predohraniteli-i-zaschischaemye-cepi (astra_0645/0646), genel Astra G tablosu"
+   },
+   {
+    "label": "F39",
+    "value": "7.5 A — Otomatik şanzıman, motor soğutma, klima",
+    "verified": false,
+    "source": "opelbook predohraniteli-i-zaschischaemye-cepi (astra_0645/0646), genel Astra G tablosu"
+   },
+   {
+    "label": "F40",
+    "value": "7.5 A — Motor soğutma, klima",
+    "verified": false,
+    "source": "opelbook predohraniteli-i-zaschischaemye-cepi (astra_0645/0646), genel Astra G tablosu"
+   },
+   {
+    "label": "F41",
+    "value": "10 A — Ayna ısıtma",
+    "verified": false,
+    "source": "opelbook predohraniteli-i-zaschischaemye-cepi (astra_0645/0646), genel Astra G tablosu"
+   }
+  ],
+  "part_numbers": [],
+  "symptoms_tr": [],
+  "history_tr": [],
+  "related": [
+   "instrument_cluster",
+   "radio",
+   "light_switch"
+  ],
+  "sources": [
+   "opelbook predohraniteli-i-zaschischaemye-cepi",
+   "El kitabı 4551 no.27"
+  ]
+ },
+ {
+  "id": "center_stack",
+  "mesh": "part_center_stack",
+  "name_tr": "Orta konsol ön paneli",
+  "system": "interior",
+  "location_tr": "Torpido ortası",
+  "function_tr": "TID, orta menfezler, dörtlü, radyo, klima, tepsi, küllük, çakmak.",
+  "description_tr": "",
+  "specs": [],
+  "part_numbers": [],
+  "symptoms_tr": [],
+  "history_tr": [],
+  "related": [],
+  "sources": [
+   "foto 4599"
+  ]
+ },
+ {
+  "id": "center_console",
+  "mesh": "part_center_console",
+  "name_tr": "Orta konsol (tünel üstü)",
+  "system": "interior",
+  "location_tr": "Ön koltuklar arası",
+  "function_tr": "Vites seçici ve el freni.",
+  "description_tr": "",
+  "specs": [],
+  "part_numbers": [],
+  "symptoms_tr": [],
+  "history_tr": [],
+  "related": [],
+  "sources": [
+   "foto 4598, 4599"
+  ]
+ },
+ {
+  "id": "selector_cable_cabin",
+  "mesh": "part_selector_cable_cabin",
+  "name_tr": "Vites seçici kablosu (kabin tarafı)",
+  "system": "transmission",
+  "location_tr": "Vites kolu tabanından torpido duvarı geçişine",
+  "function_tr": "Seçici kolu hareketini şanzımana iletir.",
+  "description_tr": "Motor bölmesi tarafı Ajan B2'de; buluşma noktası anchor__selector_cable__cabin_end.",
+  "specs": [],
+  "part_numbers": [],
+  "symptoms_tr": [],
+  "history_tr": [
+   "Vites seçici kablo burcu değiştirildi (kullanıcı, belgede yok)"
+  ],
+  "related": [
+   "gear_selector"
+  ],
+  "sources": [
+   "docs/02 §B"
+  ]
+ },
+ {
+  "id": "pedal_box",
+  "mesh": "part_pedal_box",
+  "name_tr": "Pedal grubu (fren + gaz)",
+  "system": "brakes",
+  "location_tr": "Sürücü ayak boşluğu",
+  "function_tr": "Otomatik: debriyaj yok, geniş fren pedalı.",
+  "description_tr": "",
+  "specs": [],
+  "part_numbers": [],
+  "symptoms_tr": [],
+  "history_tr": [],
+  "related": [
+   "brake_light_switch"
+  ],
+  "sources": [
+   "foto 4600, el kitabı 4551"
+  ]
+ },
+ {
+  "id": "floor_carpet",
+  "mesh": "part_floor_carpet",
+  "name_tr": "Taban halısı",
+  "system": "interior",
+  "location_tr": "Kabin tabanı",
+  "function_tr": "",
+  "description_tr": "",
+  "specs": [],
+  "part_numbers": [],
+  "symptoms_tr": [],
+  "history_tr": [],
+  "related": [],
+  "sources": [
+   "foto 4598"
+  ]
+ },
+ {
+  "id": "headliner",
+  "mesh": "part_headliner",
+  "name_tr": "Tavan döşemesi",
+  "system": "interior",
+  "location_tr": "Tavan",
+  "function_tr": "Gövdeden ışın izleme ile çıkarılmış tavan yüzeyi.",
+  "description_tr": "",
+  "specs": [],
+  "part_numbers": [],
+  "symptoms_tr": [],
+  "history_tr": [],
+  "related": [],
+  "sources": [
+   "astra.glb"
+  ]
+ },
+ {
+  "id": "rear_view_mirror",
+  "mesh": "part_rear_view_mirror",
+  "name_tr": "İç dikiz aynası",
+  "system": "interior",
+  "location_tr": "Ön cam üst ortası",
+  "function_tr": "Gece/gündüz tırnaklı.",
+  "description_tr": "",
+  "specs": [],
+  "part_numbers": [],
+  "symptoms_tr": [],
+  "history_tr": [],
+  "related": [],
+  "sources": [
+   "opelbook zerkalo-zadnego-vida"
+  ]
+ },
+ {
+  "id": "rear_seat",
+  "mesh": "part_rear_seat",
+  "name_tr": "Arka koltuk (2/3-1/3 katlanır)",
+  "system": "interior",
+  "location_tr": "Arka",
+  "function_tr": "Minder öne kalkar, sırtlıklar katlanır.",
+  "description_tr": "",
+  "specs": [],
+  "part_numbers": [],
+  "symptoms_tr": [],
+  "history_tr": [],
+  "related": [],
+  "sources": [
+   "opelbook zadnie-sidenya"
+  ]
+ },
+ {
+  "id": "load_area",
+  "mesh": "part_load_area",
+  "name_tr": "Yük alanı (Caravan bagajı)",
+  "system": "interior",
+  "location_tr": "Arka koltuğun arkası",
+  "function_tr": "Taban kapağı (stepne yuvası), yan döşemeler, sarmal örtü, bagaj lambası.",
+  "description_tr": "",
+  "specs": [],
+  "part_numbers": [],
+  "symptoms_tr": [],
+  "history_tr": [],
+  "related": [],
+  "sources": [
+   "foto 4606, 4609"
+  ]
+ },
+ {
+  "id": "seatbelt_fl",
+  "mesh": "part_seatbelt_fl",
+  "name_tr": "Sürücü emniyet kemeri",
+  "system": "body",
+  "location_tr": "Sol B direği",
+  "function_tr": "",
+  "description_tr": "",
+  "specs": [],
+  "part_numbers": [],
+  "symptoms_tr": [],
+  "history_tr": [],
+  "related": [
+   "seatbelt_fr"
+  ],
+  "sources": [
+   "opelbook remni-bezopasnosti"
+  ]
+ },
+ {
+  "id": "seatbelt_fr",
+  "mesh": "part_seatbelt_fr",
+  "name_tr": "Yolcu emniyet kemeri",
+  "system": "body",
+  "location_tr": "Sağ B direği",
+  "function_tr": "",
+  "description_tr": "",
+  "specs": [],
+  "part_numbers": [],
+  "symptoms_tr": [],
+  "history_tr": [],
+  "related": [],
+  "sources": [
+   "opelbook remni-bezopasnosti"
+  ]
+ },
+ {
+  "id": "dashboard",
+  "mesh": "part_dashboard",
+  "name_tr": "Torpido (ön konsol gövdesi)",
+  "system": "interior",
+  "location_tr": "Ön",
+  "function_tr": "",
+  "description_tr": "",
+  "specs": [],
+  "part_numbers": [],
+  "symptoms_tr": [],
+  "history_tr": [],
+  "related": [],
+  "sources": [
+   "foto 4598"
+  ]
+ },
+ {
+  "id": "vent_left",
+  "mesh": "part_vent_left",
+  "name_tr": "Havalandırma menfezi (left)",
+  "system": "hvac",
+  "location_tr": "Torpido",
+  "function_tr": "Tekerlek: aç/kapa, ızgara: yön.",
+  "description_tr": "",
+  "specs": [],
+  "part_numbers": [],
+  "symptoms_tr": [],
+  "history_tr": [],
+  "related": [],
+  "sources": [
+   "foto 4598-4600"
+  ]
+ },
+ {
+  "id": "vent_right",
+  "mesh": "part_vent_right",
+  "name_tr": "Havalandırma menfezi (right)",
+  "system": "hvac",
+  "location_tr": "Torpido",
+  "function_tr": "Tekerlek: aç/kapa, ızgara: yön.",
+  "description_tr": "",
+  "specs": [],
+  "part_numbers": [],
+  "symptoms_tr": [],
+  "history_tr": [],
+  "related": [],
+  "sources": [
+   "foto 4598-4600"
+  ]
+ },
+ {
+  "id": "vent_center_left",
+  "mesh": "part_vent_center_left",
+  "name_tr": "Havalandırma menfezi (center_left)",
+  "system": "hvac",
+  "location_tr": "Torpido",
+  "function_tr": "Tekerlek: aç/kapa, ızgara: yön.",
+  "description_tr": "",
+  "specs": [],
+  "part_numbers": [],
+  "symptoms_tr": [],
+  "history_tr": [],
+  "related": [],
+  "sources": [
+   "foto 4598-4600"
+  ]
+ },
+ {
+  "id": "vent_center_right",
+  "mesh": "part_vent_center_right",
+  "name_tr": "Havalandırma menfezi (center_right)",
+  "system": "hvac",
+  "location_tr": "Torpido",
+  "function_tr": "Tekerlek: aç/kapa, ızgara: yön.",
+  "description_tr": "",
+  "specs": [],
+  "part_numbers": [],
+  "symptoms_tr": [],
+  "history_tr": [],
+  "related": [],
+  "sources": [
+   "foto 4598-4600"
+  ]
+ },
+ {
+  "id": "lamp_fog_front",
+  "mesh": "lamp_fog_front",
+  "name_tr": "İkaz/lamba: Ön sis farı açık (bu araçta ön sis farı tuşu boş — takılı olmayabilir)",
+  "system": "instruments",
+  "location_tr": "Gösterge paneli",
+  "function_tr": "Ön sis farı açık (bu araçta ön sis farı tuşu boş — takılı olmayabilir)",
+  "description_tr": "Simge: ico_fog_front, renk: green",
+  "specs": [],
+  "part_numbers": [],
+  "symptoms_tr": [],
+  "history_tr": [],
+  "related": [
+   "instrument_cluster"
+  ],
+  "sources": [
+   "El kitabı foto 4560-4562 (13161 T)"
+  ]
+ },
+ {
+  "id": "lamp_high_beam",
+  "mesh": "lamp_high_beam",
+  "name_tr": "İkaz/lamba: Uzun far / selektör",
+  "system": "instruments",
+  "location_tr": "Gösterge paneli",
+  "function_tr": "Uzun far / selektör",
+  "description_tr": "Simge: ico_highbeam, renk: blue",
+  "specs": [],
+  "part_numbers": [],
+  "symptoms_tr": [],
+  "history_tr": [],
+  "related": [
+   "instrument_cluster"
+  ],
+  "sources": [
+   "El kitabı foto 4560-4562 (13161 T)"
+  ]
+ },
+ {
+  "id": "lamp_fog_rear",
+  "mesh": "lamp_fog_rear",
+  "name_tr": "İkaz/lamba: Arka sis lambası açık",
+  "system": "instruments",
+  "location_tr": "Gösterge paneli",
+  "function_tr": "Arka sis lambası açık",
+  "description_tr": "Simge: ico_fog_rear, renk: amber",
+  "specs": [],
+  "part_numbers": [],
+  "symptoms_tr": [],
+  "history_tr": [],
+  "related": [
+   "instrument_cluster"
+  ],
+  "sources": [
+   "El kitabı foto 4560-4562 (13161 T)"
+  ]
+ },
+ {
+  "id": "lamp_turn_left",
+  "mesh": "lamp_turn_left",
+  "name_tr": "İkaz/lamba: Sol sinyal (hızlı yanıp sönme: ampul arızası)",
+  "system": "instruments",
+  "location_tr": "Gösterge paneli",
+  "function_tr": "Sol sinyal (hızlı yanıp sönme: ampul arızası)",
+  "description_tr": "Simge: ico_turn_left, renk: green",
+  "specs": [],
+  "part_numbers": [],
+  "symptoms_tr": [],
+  "history_tr": [],
+  "related": [
+   "instrument_cluster"
+  ],
+  "sources": [
+   "El kitabı foto 4560-4562 (13161 T)"
+  ]
+ },
+ {
+  "id": "lamp_turn_right",
+  "mesh": "lamp_turn_right",
+  "name_tr": "İkaz/lamba: Sağ sinyal",
+  "system": "instruments",
+  "location_tr": "Gösterge paneli",
+  "function_tr": "Sağ sinyal",
+  "description_tr": "Simge: ico_turn_right, renk: green",
+  "specs": [],
+  "part_numbers": [],
+  "symptoms_tr": [],
+  "history_tr": [],
+  "related": [
+   "instrument_cluster"
+  ],
+  "sources": [
+   "El kitabı foto 4560-4562 (13161 T)"
+  ]
+ },
+ {
+  "id": "lamp_headlamp_range_fault",
+  "mesh": "lamp_headlamp_range_fault",
+  "name_tr": "İkaz/lamba: Otomatik far yükseklik ayarı arızası (yalnız xenon; bu araçta kullanılmıyor)",
+  "system": "instruments",
+  "location_tr": "Gösterge paneli",
+  "function_tr": "Otomatik far yükseklik ayarı arızası (yalnız xenon; bu araçta kullanılmıyor)",
+  "description_tr": "Simge: tt_range_fault, renk: amber",
+  "specs": [],
+  "part_numbers": [],
+  "symptoms_tr": [],
+  "history_tr": [],
+  "related": [
+   "instrument_cluster"
+  ],
+  "sources": [
+   "El kitabı foto 4560-4562 (13161 T)"
+  ]
+ },
+ {
+  "id": "lamp_trans_winter",
+  "mesh": "lamp_trans_winter",
+  "name_tr": "İkaz/lamba: Otomatik şanzıman kış programı (❄) etkin [konum doğrulanmadı]",
+  "system": "instruments",
+  "location_tr": "Gösterge paneli",
+  "function_tr": "Otomatik şanzıman kış programı (❄) etkin [konum doğrulanmadı]",
+  "description_tr": "Simge: tt_winter, renk: amber",
+  "specs": [],
+  "part_numbers": [],
+  "symptoms_tr": [],
+  "history_tr": [],
+  "related": [
+   "instrument_cluster"
+  ],
+  "sources": [
+   "El kitabı foto 4560-4562 (13161 T)"
+  ]
+ },
+ {
+  "id": "lamp_trans_sport",
+  "mesh": "lamp_trans_sport",
+  "name_tr": "İkaz/lamba: Otomatik şanzıman sport programı (S) etkin",
+  "system": "instruments",
+  "location_tr": "Gösterge paneli",
+  "function_tr": "Otomatik şanzıman sport programı (S) etkin",
+  "description_tr": "Simge: tt_sport, renk: amber",
+  "specs": [],
+  "part_numbers": [],
+  "symptoms_tr": [],
+  "history_tr": [],
+  "related": [
+   "instrument_cluster"
+  ],
+  "sources": [
+   "El kitabı foto 4560-4562 (13161 T)"
+  ]
+ },
+ {
+  "id": "lamp_engine_cooling",
+  "mesh": "lamp_engine_cooling",
+  "name_tr": "İkaz/lamba: Elektronik kontrollü motor soğutma / klima soğutma devresi arızası",
+  "system": "instruments",
+  "location_tr": "Gösterge paneli",
+  "function_tr": "Elektronik kontrollü motor soğutma / klima soğutma devresi arızası",
+  "description_tr": "Simge: tt_cooling_ctrl, renk: amber",
+  "specs": [],
+  "part_numbers": [],
+  "symptoms_tr": [],
+  "history_tr": [],
+  "related": [
+   "instrument_cluster"
+  ],
+  "sources": [
+   "El kitabı foto 4560-4562 (13161 T)"
+  ]
+ },
+ {
+  "id": "lamp_glow_plug",
+  "mesh": "lamp_glow_plug",
+  "name_tr": "İkaz/lamba: Kızdırma bujisi (dizel; Z16XE'de kullanılmaz)",
+  "system": "instruments",
+  "location_tr": "Gösterge paneli",
+  "function_tr": "Kızdırma bujisi (dizel; Z16XE'de kullanılmaz)",
+  "description_tr": "Simge: tt_glow, renk: amber",
+  "specs": [],
+  "part_numbers": [],
+  "symptoms_tr": [],
+  "history_tr": [],
+  "related": [
+   "instrument_cluster"
+  ],
+  "sources": [
+   "El kitabı foto 4560-4562 (13161 T)"
+  ]
+ },
+ {
+  "id": "lamp_gearbox",
+  "mesh": "lamp_gearbox",
+  "name_tr": "İkaz/lamba: Motor elektroniği / şanzıman elektroniği / immobilizer arızası; yanıp sönerse immobilizer",
+  "system": "instruments",
+  "location_tr": "Gösterge paneli",
+  "function_tr": "Motor elektroniği / şanzıman elektroniği / immobilizer arızası; yanıp sönerse immobilizer",
+  "description_tr": "Simge: tt_immo, renk: amber",
+  "specs": [],
+  "part_numbers": [],
+  "symptoms_tr": [],
+  "history_tr": [],
+  "related": [
+   "instrument_cluster"
+  ],
+  "sources": [
+   "El kitabı foto 4560-4562 (13161 T)"
+  ]
+ },
+ {
+  "id": "lamp_charge",
+  "mesh": "lamp_charge",
+  "name_tr": "İkaz/lamba: Şarj (alternatör) — motor çalışınca söner",
+  "system": "instruments",
+  "location_tr": "Gösterge paneli",
+  "function_tr": "Şarj (alternatör) — motor çalışınca söner",
+  "description_tr": "Simge: tt_battery, renk: red",
+  "specs": [],
+  "part_numbers": [],
+  "symptoms_tr": [],
+  "history_tr": [],
+  "related": [
+   "instrument_cluster"
+  ],
+  "sources": [
+   "El kitabı foto 4560-4562 (13161 T)"
+  ]
+ },
+ {
+  "id": "lamp_engine",
+  "mesh": "lamp_engine",
+  "name_tr": "İkaz/lamba: Egzoz emisyon / motor arıza lambası (MIL)",
+  "system": "instruments",
+  "location_tr": "Gösterge paneli",
+  "function_tr": "Egzoz emisyon / motor arıza lambası (MIL)",
+  "description_tr": "Simge: tt_engine, renk: amber",
+  "specs": [],
+  "part_numbers": [],
+  "symptoms_tr": [],
+  "history_tr": [],
+  "related": [
+   "instrument_cluster"
+  ],
+  "sources": [
+   "El kitabı foto 4560-4562 (13161 T)"
+  ]
+ },
+ {
+  "id": "lamp_oil_pressure",
+  "mesh": "lamp_oil_pressure",
+  "name_tr": "İkaz/lamba: Yağ basıncı — motor çalışınca söner",
+  "system": "instruments",
+  "location_tr": "Gösterge paneli",
+  "function_tr": "Yağ basıncı — motor çalışınca söner",
+  "description_tr": "Simge: tt_oil, renk: red",
+  "specs": [],
+  "part_numbers": [],
+  "symptoms_tr": [],
+  "history_tr": [],
+  "related": [
+   "instrument_cluster"
+  ],
+  "sources": [
+   "El kitabı foto 4560-4562 (13161 T)"
+  ]
+ },
+ {
+  "id": "lamp_airbag",
+  "mesh": "lamp_airbag",
+  "name_tr": "İkaz/lamba: Hava yastığı / kemer gergisi sistemi",
+  "system": "instruments",
+  "location_tr": "Gösterge paneli",
+  "function_tr": "Hava yastığı / kemer gergisi sistemi",
+  "description_tr": "Simge: tt_airbag, renk: red",
+  "specs": [],
+  "part_numbers": [],
+  "symptoms_tr": [],
+  "history_tr": [],
+  "related": [
+   "instrument_cluster"
+  ],
+  "sources": [
+   "El kitabı foto 4560-4562 (13161 T)"
+  ]
+ },
+ {
+  "id": "lamp_seatbelt",
+  "mesh": "lamp_seatbelt",
+  "name_tr": "İkaz/lamba: Emniyet kemeri takılmadı",
+  "system": "instruments",
+  "location_tr": "Gösterge paneli",
+  "function_tr": "Emniyet kemeri takılmadı",
+  "description_tr": "Simge: tt_seatbelt, renk: red",
+  "specs": [],
+  "part_numbers": [],
+  "symptoms_tr": [],
+  "history_tr": [],
+  "related": [
+   "instrument_cluster"
+  ],
+  "sources": [
+   "El kitabı foto 4560-4562 (13161 T)"
+  ]
+ },
+ {
+  "id": "lamp_brake",
+  "mesh": "lamp_brake",
+  "name_tr": "İkaz/lamba: Fren sistemi: el freni çekili veya hidrolik seviyesi düşük",
+  "system": "instruments",
+  "location_tr": "Gösterge paneli",
+  "function_tr": "Fren sistemi: el freni çekili veya hidrolik seviyesi düşük",
+  "description_tr": "Simge: tt_brake, renk: red",
+  "specs": [],
+  "part_numbers": [],
+  "symptoms_tr": [],
+  "history_tr": [],
+  "related": [
+   "instrument_cluster"
+  ],
+  "sources": [
+   "El kitabı foto 4560-4562 (13161 T)"
+  ]
+ },
+ {
+  "id": "lamp_tc",
+  "mesh": "lamp_tc",
+  "name_tr": "İkaz/lamba: Çekiş kontrolü (TC) — donanıma bağlı",
+  "system": "instruments",
+  "location_tr": "Gösterge paneli",
+  "function_tr": "Çekiş kontrolü (TC) — donanıma bağlı",
+  "description_tr": "Simge: tt_tc, renk: amber",
+  "specs": [],
+  "part_numbers": [],
+  "symptoms_tr": [],
+  "history_tr": [],
+  "related": [
+   "instrument_cluster"
+  ],
+  "sources": [
+   "El kitabı foto 4560-4562 (13161 T)"
+  ]
+ },
+ {
+  "id": "lamp_abs",
+  "mesh": "lamp_abs",
+  "name_tr": "İkaz/lamba: ABS arızası",
+  "system": "instruments",
+  "location_tr": "Gösterge paneli",
+  "function_tr": "ABS arızası",
+  "description_tr": "Simge: tt_abs, renk: amber",
+  "specs": [],
+  "part_numbers": [],
+  "symptoms_tr": [],
+  "history_tr": [],
+  "related": [
+   "instrument_cluster"
+  ],
+  "sources": [
+   "El kitabı foto 4560-4562 (13161 T)"
+  ]
+ },
+ {
+  "id": "lamp_fuel_reserve",
+  "mesh": "lamp_fuel_reserve",
+  "name_tr": "İkaz/lamba: Yakıt rezervi (yanıp sönerse yakıt bitti)",
+  "system": "instruments",
+  "location_tr": "Gösterge paneli",
+  "function_tr": "Yakıt rezervi (yanıp sönerse yakıt bitti)",
+  "description_tr": "Simge: tt_fuel, renk: amber",
+  "specs": [],
+  "part_numbers": [],
+  "symptoms_tr": [],
+  "history_tr": [],
+  "related": [
+   "instrument_cluster"
+  ],
+  "sources": [
+   "El kitabı foto 4560-4562 (13161 T)"
+  ]
+ },
+ {
+  "id": "lamp_trailer_turn",
+  "mesh": "lamp_trailer_turn",
+  "name_tr": "İkaz/lamba: Römork sinyali",
+  "system": "instruments",
+  "location_tr": "Gösterge paneli",
+  "function_tr": "Römork sinyali",
+  "description_tr": "Simge: tt_trailer, renk: green",
+  "specs": [],
+  "part_numbers": [],
+  "symptoms_tr": [],
+  "history_tr": [],
+  "related": [
+   "instrument_cluster"
+  ],
+  "sources": [
+   "El kitabı foto 4560-4562 (13161 T)"
+  ]
+ },
+ {
+  "id": "lamp_hazard",
+  "mesh": "lamp_hazard",
+  "name_tr": "İkaz/lamba: Kontak açık göstergesi / flaşör ritmi",
+  "system": "lighting",
+  "location_tr": "Dörtlü düğmesi",
+  "function_tr": "Kontak açık göstergesi / flaşör ritmi",
+  "description_tr": "Simge: dot, renk: red",
+  "specs": [],
+  "part_numbers": [],
+  "symptoms_tr": [],
+  "history_tr": [],
+  "related": [],
+  "sources": [
+   "opelbook vyklyuchateli-i-knopki"
+  ]
+ },
+ {
+  "id": "lamp_radio_code",
+  "mesh": "lamp_radio_code",
+  "name_tr": "İkaz/lamba: Hırsızlık koruması: kontak kapalıyken yanıp söner (radyo kodlu)",
+  "system": "lighting",
+  "location_tr": "Radyo ön paneli",
+  "function_tr": "Hırsızlık koruması: kontak kapalıyken yanıp söner (radyo kodlu)",
+  "description_tr": "Simge: dot, renk: red",
+  "specs": [],
+  "part_numbers": [],
+  "symptoms_tr": [],
+  "history_tr": [],
+  "related": [],
+  "sources": [
+   "Foto 4599 'CODE'"
+  ]
+ },
+ {
+  "id": "lamp_hvac_recirc",
+  "mesh": "lamp_hvac_recirc",
+  "name_tr": "İkaz/lamba: Devirdaim (MAX) açık",
+  "system": "lighting",
+  "location_tr": "Klima düğmesi",
+  "function_tr": "Devirdaim (MAX) açık",
+  "description_tr": "Simge: led, renk: amber",
+  "specs": [],
+  "part_numbers": [],
+  "symptoms_tr": [],
+  "history_tr": [],
+  "related": [],
+  "sources": [
+   "Foto 4599"
+  ]
+ },
+ {
+  "id": "lamp_ac",
+  "mesh": "lamp_ac",
+  "name_tr": "İkaz/lamba: Klima (A/C) düğmesi açık",
+  "system": "lighting",
+  "location_tr": "Klima düğmesi",
+  "function_tr": "Klima (A/C) düğmesi açık",
+  "description_tr": "Simge: led, renk: amber",
+  "specs": [],
+  "part_numbers": [],
+  "symptoms_tr": [],
+  "history_tr": [],
+  "related": [],
+  "sources": [
+   "Foto 4599"
+  ]
+ },
+ {
+  "id": "lamp_rear_window_heat",
+  "mesh": "lamp_rear_window_heat",
+  "name_tr": "İkaz/lamba: Arka cam ısıtma düğmesi açık",
+  "system": "lighting",
+  "location_tr": "Klima düğmesi",
+  "function_tr": "Arka cam ısıtma düğmesi açık",
+  "description_tr": "Simge: led, renk: amber",
+  "specs": [],
+  "part_numbers": [],
+  "symptoms_tr": [],
+  "history_tr": [],
+  "related": [],
+  "sources": [
+   "Foto 4599"
+  ]
+ },
+ {
+  "id": "lamp_glovebox",
+  "mesh": "lamp_glovebox",
+  "name_tr": "İkaz/lamba: Torpido gözü lambası (kapak açık + kontak)",
+  "system": "lighting",
+  "location_tr": "Torpido gözü içi",
+  "function_tr": "Torpido gözü lambası (kapak açık + kontak)",
+  "description_tr": "Simge: lamp, renk: white",
+  "specs": [],
+  "part_numbers": [],
+  "symptoms_tr": [],
+  "history_tr": [],
+  "related": [],
+  "sources": [
+   "El kitabı 4585"
+  ]
+ },
+ {
+  "id": "lamp_interior_front",
+  "mesh": "lamp_interior_front",
+  "name_tr": "İkaz/lamba: İç aydınlatma (kapı açılınca / sürekli)",
+  "system": "lighting",
+  "location_tr": "Tavan ön",
+  "function_tr": "İç aydınlatma (kapı açılınca / sürekli)",
+  "description_tr": "Simge: lamp, renk: white",
+  "specs": [],
+  "part_numbers": [],
+  "symptoms_tr": [],
+  "history_tr": [],
+  "related": [],
+  "sources": [
+   "El kitabı 4585"
+  ]
+ },
+ {
+  "id": "lamp_luggage",
+  "mesh": "lamp_luggage",
+  "name_tr": "İkaz/lamba: Bagaj lambası (bagaj kapağı açıkken)",
+  "system": "lighting",
+  "location_tr": "Bagaj sol yan",
+  "function_tr": "Bagaj lambası (bagaj kapağı açıkken)",
+  "description_tr": "Simge: lamp, renk: white",
+  "specs": [],
+  "part_numbers": [],
+  "symptoms_tr": [],
+  "history_tr": [],
+  "related": [],
+  "sources": [
+   "El kitabı 4585 (Gepäckraumbeleuchtung)"
+  ]
+ }
+]

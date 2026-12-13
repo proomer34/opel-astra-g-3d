@@ -1,0 +1,1177 @@
+{
+ "_meta": {
+  "owner": "Ajan E (sistem verisi)",
+  "car": "Opel Astra G Caravan NJOY 2003, Z16XE 1.6 16V, AF13 otomatik, LHD, manuel klima (C60)",
+  "note_tr": "Tablolar opelbook Astra G (1998-2004) genel kaynağındandır; araca özgü kutu kapağı fotoğrafı yok. Donanıma göre boş/dolu yuvalar değişebilir.",
+  "color_code": {
+   "7.5": "kahverengi",
+   "10": "kırmızı",
+   "15": "mavi",
+   "20": "sarı",
+   "30": "yeşil",
+   "40": "turuncu"
+  },
+  "coords": "Blender metre: +X sağ, +Y ileri, +Z yukarı; orijin dingil ortası zeminde (docs/05 §1)",
+  "generated": "2026-10-09"
+ },
+ "engine_compartment_fuse_box": {
+  "name_tr": "Motor bölmesi ana sigorta kutusu (büyük akım)",
+  "location_tr": "Motor bölmesi sol arka, sol dodik ile fren hidroliği kabı arasında (docs/02 §C; sözleşme §5)",
+  "anchor_center": [
+   -0.38,
+   1.0,
+   0.82
+  ],
+  "fuses": [
+   {
+    "id": "F1",
+    "position": 1,
+    "rating_a": 60,
+    "protects_tr": "Kontak anahtarı 30 beslemesi (tüm kl.15/15A/50 hatları); marş kumanda; çakmak; F29/F13 vb.",
+    "anchor": "anchor__fuse_box_engine__f1",
+    "sources": [
+     "opelbook 'Elektrik şemaları genel açıklama' sigorta tabloları (electrics/astra/obschee-opisanie-i-oboznacheniya-elektroshem-astra)",
+     "opelbook şema 2, 11, 13, 14"
+    ],
+    "verified": true,
+    "notes_tr": []
+   },
+   {
+    "id": "F2",
+    "position": 2,
+    "rating_a": 60,
+    "protects_tr": "Sürekli + Sw/Ro hattı: kabin F10 korna, F12 ön sis, F16 arka sis, F22 dörtlü/gösterge, F39 şanzıman, far anahtarı ve uzun far rölesi; ECU sürekli beslemesi",
+    "anchor": "anchor__fuse_box_engine__f2",
+    "sources": [
+     "opelbook 'Elektrik şemaları genel açıklama' sigorta tabloları (electrics/astra/obschee-opisanie-i-oboznacheniya-elektroshem-astra)",
+     "opelbook şema 3, 11, 12, 14, 15, 17, 20"
+    ],
+    "verified": true,
+    "notes_tr": []
+   },
+   {
+    "id": "F3",
+    "position": 3,
+    "rating_a": 60,
+    "protects_tr": "Sürekli + Sw/Ge hattı: kabin F3 arka cam ısıtma, F28 iç aydınlatma, F15/F17/F20 camlar, F34 radyo",
+    "anchor": "anchor__fuse_box_engine__f3",
+    "sources": [
+     "opelbook 'Elektrik şemaları genel açıklama' sigorta tabloları (electrics/astra/obschee-opisanie-i-oboznacheniya-elektroshem-astra)",
+     "opelbook şema 4, 13"
+    ],
+    "verified": true,
+    "notes_tr": []
+   },
+   {
+    "id": "F4",
+    "position": 4,
+    "rating_a": 40,
+    "protects_tr": "Radyatör fanı (klimasız araç); klimalı araçta fan kontrol ünitesi beslemelerinden biri",
+    "anchor": "anchor__fuse_box_engine__f4",
+    "sources": [
+     "opelbook 'Elektrik şemaları genel açıklama' sigorta tabloları (electrics/astra/obschee-opisanie-i-oboznacheniya-elektroshem-astra)",
+     "opelbook şema 10"
+    ],
+    "verified": true,
+    "notes_tr": []
+   },
+   {
+    "id": "F5",
+    "position": 5,
+    "rating_a": 60,
+    "protects_tr": "Doğrulanmadı (kaynakta devre adı yok)",
+    "anchor": "anchor__fuse_box_engine__f5",
+    "sources": [
+     "opelbook 'Elektrik şemaları genel açıklama' sigorta tabloları (electrics/astra/obschee-opisanie-i-oboznacheniya-elektroshem-astra)"
+    ],
+    "verified": false,
+    "notes_tr": [
+     "Değer kaynakta var, korunan devre yok."
+    ]
+   },
+   {
+    "id": "F6",
+    "position": 6,
+    "rating_a": 20,
+    "protects_tr": "Yakıt pompası rölesi 30 ucu (pompa, enjektörler, kanister valfi, lambda ısıtıcı)",
+    "anchor": "anchor__fuse_box_engine__f6",
+    "sources": [
+     "opelbook 'Elektrik şemaları genel açıklama' sigorta tabloları (electrics/astra/obschee-opisanie-i-oboznacheniya-elektroshem-astra)",
+     "opelbook şema 3 (X14XE/X16XEL)"
+    ],
+    "verified": true,
+    "notes_tr": []
+   },
+   {
+    "id": "F7",
+    "position": 7,
+    "rating_a": 80,
+    "protects_tr": "Elektro-hidrolik direksiyon pompası",
+    "anchor": "anchor__fuse_box_engine__f7",
+    "sources": [
+     "opelbook 'Elektrik şemaları genel açıklama' sigorta tabloları (electrics/astra/obschee-opisanie-i-oboznacheniya-elektroshem-astra)",
+     "opelbook şema 16"
+    ],
+    "verified": true,
+    "notes_tr": []
+   },
+   {
+    "id": "F8",
+    "position": 8,
+    "rating_a": 40,
+    "protects_tr": "Radyatör fanı / fan kontrol ünitesi (klimalı araç: 40 A, aksi hâlde 20 A)",
+    "anchor": "anchor__fuse_box_engine__f8",
+    "sources": [
+     "opelbook 'Elektrik şemaları genel açıklama' sigorta tabloları (electrics/astra/obschee-opisanie-i-oboznacheniya-elektroshem-astra)",
+     "opelbook şema 10, tablo notu"
+    ],
+    "verified": true,
+    "notes_tr": []
+   },
+   {
+    "id": "F9",
+    "position": 9,
+    "rating_a": 25,
+    "protects_tr": "Doğrulanmadı (kaynakta devre adı yok)",
+    "anchor": "anchor__fuse_box_engine__f9",
+    "sources": [
+     "opelbook 'Elektrik şemaları genel açıklama' sigorta tabloları (electrics/astra/obschee-opisanie-i-oboznacheniya-elektroshem-astra)"
+    ],
+    "verified": false,
+    "notes_tr": [
+     "Değer kaynakta var, korunan devre yok."
+    ]
+   }
+  ],
+  "sources": [
+   "opelbook 'Elektrik şemaları genel açıklama' sigorta tabloları (electrics/astra/obschee-opisanie-i-oboznacheniya-elektroshem-astra)",
+   "docs/02-foto-analiz-raporu.md",
+   "opelbook main/manual sigortalar img/astra_0647-0648.jpg"
+  ]
+ },
+ "engine_compartment_relay_box": {
+  "name_tr": "Motor bölmesi röle kutusu",
+  "location_tr": "Sol arka, dodiğin yanında (6 röle izli kapak, docs/02)",
+  "anchor_center": [
+   -0.5,
+   0.98,
+   0.82
+  ],
+  "relays": [
+   {
+    "id": "fuel_pump_relay",
+    "color_tr": "macenta",
+    "anchor": "anchor__relay_box__fuel_pump_relay",
+    "source": "opelbook power/fuel 'Yakıt sistemi basıncını boşaltma': kontak kapandıktan sonra basınç bir süre kalır; pompa rölesi (macenta) sol dodik yanındaki blokta",
+    "verified": false,
+    "note_tr": "opelbook bunu tek eksantrikli motorlar için söylüyor; Z16XE için doğrulanmadı."
+   }
+  ],
+  "verified": false
+ },
+ "fan_control_unit": {
+  "name_tr": "Fan kontrol ünitesi (klimalı)",
+  "location_tr": "Sol ön, tampon arkası",
+  "anchor": "anchor__fan_control_unit__conn",
+  "source": "opelbook power/cooling 'Fan kontrol': fanı ayrı bir kontrol ünitesi yönetir, sol ön tampon arkasında, sıcaklık sensöründen sinyal alır",
+  "verified": true
+ },
+ "battery_front_box": {
+  "name_tr": "Akünün önündeki küçük siyah kutu",
+  "note_tr": "Fotoğrafta görünüyor (docs/02); ana sigorta/bağlantı kutusu olabilir. Doğrulanmadı.",
+  "verified": false
+ },
+ "cabin_fuse_box": {
+  "name_tr": "Kabin sigorta kutusu",
+  "location_tr": "Gösterge panelinin sol ucu, sürücü kapısı tarafındaki kapaklı gözün arkası (opelbook: gözü açıp mandalları bastırarak indir)",
+  "anchor_center": [
+   -0.7,
+   0.43,
+   0.72
+  ],
+  "fuses": [
+   {
+    "id": "F1",
+    "position": 1,
+    "rating_a": null,
+    "protects_tr": "Boş",
+    "anchor": "anchor__fuse_box_cabin__f1",
+    "row": "big",
+    "sources": [
+     "opelbook kullanıcı kılavuzu 'Sigortalar' kabin kutusu tablosu, work/web/opelbook/img/astra_0646.jpg",
+     "opelbook kabin sigorta kutusu yerleşimi, work/web/opelbook/img/astra_0645.jpg"
+    ],
+    "verified": true,
+    "notes_tr": []
+   },
+   {
+    "id": "F2",
+    "position": 2,
+    "rating_a": 30,
+    "protects_tr": "Fanlar (kalorifer/klima), koltuk ısıtma",
+    "anchor": "anchor__fuse_box_cabin__f2",
+    "row": "big",
+    "sources": [
+     "opelbook kullanıcı kılavuzu 'Sigortalar' kabin kutusu tablosu, work/web/opelbook/img/astra_0646.jpg",
+     "opelbook kabin sigorta kutusu yerleşimi, work/web/opelbook/img/astra_0645.jpg",
+     "opelbook 'Elektrik şemaları genel açıklama' sigorta tabloları (electrics/astra/obschee-opisanie-i-oboznacheniya-elektroshem-astra)"
+    ],
+    "verified": true,
+    "notes_tr": []
+   },
+   {
+    "id": "F3",
+    "position": 3,
+    "rating_a": 40,
+    "protects_tr": "Arka cam ısıtma",
+    "anchor": "anchor__fuse_box_cabin__f3",
+    "row": "big",
+    "sources": [
+     "opelbook kullanıcı kılavuzu 'Sigortalar' kabin kutusu tablosu, work/web/opelbook/img/astra_0646.jpg",
+     "opelbook kabin sigorta kutusu yerleşimi, work/web/opelbook/img/astra_0645.jpg",
+     "opelbook 'Elektrik şemaları genel açıklama' sigorta tabloları (electrics/astra/obschee-opisanie-i-oboznacheniya-elektroshem-astra)"
+    ],
+    "verified": true,
+    "notes_tr": []
+   },
+   {
+    "id": "F4",
+    "position": 4,
+    "rating_a": null,
+    "protects_tr": "Boş",
+    "anchor": "anchor__fuse_box_cabin__f4",
+    "row": "big",
+    "sources": [
+     "opelbook kullanıcı kılavuzu 'Sigortalar' kabin kutusu tablosu, work/web/opelbook/img/astra_0646.jpg",
+     "opelbook kabin sigorta kutusu yerleşimi, work/web/opelbook/img/astra_0645.jpg"
+    ],
+    "verified": true,
+    "notes_tr": []
+   },
+   {
+    "id": "F5",
+    "position": 5,
+    "rating_a": null,
+    "protects_tr": "Boş",
+    "anchor": "anchor__fuse_box_cabin__f5",
+    "row": "big",
+    "sources": [
+     "opelbook kullanıcı kılavuzu 'Sigortalar' kabin kutusu tablosu, work/web/opelbook/img/astra_0646.jpg",
+     "opelbook kabin sigorta kutusu yerleşimi, work/web/opelbook/img/astra_0645.jpg"
+    ],
+    "verified": true,
+    "notes_tr": []
+   },
+   {
+    "id": "F6",
+    "position": 6,
+    "rating_a": 10,
+    "protects_tr": "Sağ kısa far, far yükseklik ayarı",
+    "anchor": "anchor__fuse_box_cabin__f6",
+    "row": "upper",
+    "sources": [
+     "opelbook kullanıcı kılavuzu 'Sigortalar' kabin kutusu tablosu, work/web/opelbook/img/astra_0646.jpg",
+     "opelbook kabin sigorta kutusu yerleşimi, work/web/opelbook/img/astra_0645.jpg",
+     "opelbook 'Elektrik şemaları genel açıklama' sigorta tabloları (electrics/astra/obschee-opisanie-i-oboznacheniya-elektroshem-astra)"
+    ],
+    "verified": true,
+    "notes_tr": []
+   },
+   {
+    "id": "F7",
+    "position": 7,
+    "rating_a": 10,
+    "protects_tr": "Sağ park lambaları, plaka lambası",
+    "anchor": "anchor__fuse_box_cabin__f7",
+    "row": "upper",
+    "sources": [
+     "opelbook kullanıcı kılavuzu 'Sigortalar' kabin kutusu tablosu, work/web/opelbook/img/astra_0646.jpg",
+     "opelbook kabin sigorta kutusu yerleşimi, work/web/opelbook/img/astra_0645.jpg",
+     "opelbook 'Elektrik şemaları genel açıklama' sigorta tabloları (electrics/astra/obschee-opisanie-i-oboznacheniya-elektroshem-astra)"
+    ],
+    "verified": true,
+    "notes_tr": []
+   },
+   {
+    "id": "F8",
+    "position": 8,
+    "rating_a": 10,
+    "protects_tr": "Sağ uzun far",
+    "anchor": "anchor__fuse_box_cabin__f8",
+    "row": "upper",
+    "sources": [
+     "opelbook kullanıcı kılavuzu 'Sigortalar' kabin kutusu tablosu, work/web/opelbook/img/astra_0646.jpg",
+     "opelbook kabin sigorta kutusu yerleşimi, work/web/opelbook/img/astra_0645.jpg",
+     "opelbook 'Elektrik şemaları genel açıklama' sigorta tabloları (electrics/astra/obschee-opisanie-i-oboznacheniya-elektroshem-astra)"
+    ],
+    "verified": true,
+    "notes_tr": []
+   },
+   {
+    "id": "F9",
+    "position": 9,
+    "rating_a": 30,
+    "protects_tr": "Far yıkayıcı",
+    "anchor": "anchor__fuse_box_cabin__f9",
+    "row": "upper",
+    "sources": [
+     "opelbook kullanıcı kılavuzu 'Sigortalar' kabin kutusu tablosu, work/web/opelbook/img/astra_0646.jpg",
+     "opelbook kabin sigorta kutusu yerleşimi, work/web/opelbook/img/astra_0645.jpg",
+     "opelbook 'Elektrik şemaları genel açıklama' sigorta tabloları (electrics/astra/obschee-opisanie-i-oboznacheniya-elektroshem-astra)"
+    ],
+    "verified": true,
+    "notes_tr": []
+   },
+   {
+    "id": "F10",
+    "position": 10,
+    "rating_a": 15,
+    "protects_tr": "Korna",
+    "anchor": "anchor__fuse_box_cabin__f10",
+    "row": "upper",
+    "sources": [
+     "opelbook kullanıcı kılavuzu 'Sigortalar' kabin kutusu tablosu, work/web/opelbook/img/astra_0646.jpg",
+     "opelbook kabin sigorta kutusu yerleşimi, work/web/opelbook/img/astra_0645.jpg",
+     "opelbook 'Elektrik şemaları genel açıklama' sigorta tabloları (electrics/astra/obschee-opisanie-i-oboznacheniya-elektroshem-astra)"
+    ],
+    "verified": true,
+    "notes_tr": []
+   },
+   {
+    "id": "F11",
+    "position": 11,
+    "rating_a": 20,
+    "protects_tr": "Merkezi kilit",
+    "anchor": "anchor__fuse_box_cabin__f11",
+    "row": "upper",
+    "sources": [
+     "opelbook kullanıcı kılavuzu 'Sigortalar' kabin kutusu tablosu, work/web/opelbook/img/astra_0646.jpg",
+     "opelbook kabin sigorta kutusu yerleşimi, work/web/opelbook/img/astra_0645.jpg",
+     "opelbook 'Elektrik şemaları genel açıklama' sigorta tabloları (electrics/astra/obschee-opisanie-i-oboznacheniya-elektroshem-astra)"
+    ],
+    "verified": true,
+    "notes_tr": []
+   },
+   {
+    "id": "F12",
+    "position": 12,
+    "rating_a": 15,
+    "protects_tr": "Ön sis farları",
+    "anchor": "anchor__fuse_box_cabin__f12",
+    "row": "upper",
+    "sources": [
+     "opelbook kullanıcı kılavuzu 'Sigortalar' kabin kutusu tablosu, work/web/opelbook/img/astra_0646.jpg",
+     "opelbook kabin sigorta kutusu yerleşimi, work/web/opelbook/img/astra_0645.jpg",
+     "opelbook 'Elektrik şemaları genel açıklama' sigorta tabloları (electrics/astra/obschee-opisanie-i-oboznacheniya-elektroshem-astra)"
+    ],
+    "verified": true,
+    "notes_tr": []
+   },
+   {
+    "id": "F13",
+    "position": 13,
+    "rating_a": 7.5,
+    "protects_tr": "Ekran (ve gösterge kl.15 beslemesi, şema 20)",
+    "anchor": "anchor__fuse_box_cabin__f13",
+    "row": "upper",
+    "sources": [
+     "opelbook kullanıcı kılavuzu 'Sigortalar' kabin kutusu tablosu, work/web/opelbook/img/astra_0646.jpg",
+     "opelbook kabin sigorta kutusu yerleşimi, work/web/opelbook/img/astra_0645.jpg",
+     "opelbook 'Elektrik şemaları genel açıklama' sigorta tabloları (electrics/astra/obschee-opisanie-i-oboznacheniya-elektroshem-astra)"
+    ],
+    "verified": true,
+    "notes_tr": []
+   },
+   {
+    "id": "F14",
+    "position": 14,
+    "rating_a": 30,
+    "protects_tr": "Silecekler",
+    "anchor": "anchor__fuse_box_cabin__f14",
+    "row": "upper",
+    "sources": [
+     "opelbook kullanıcı kılavuzu 'Sigortalar' kabin kutusu tablosu, work/web/opelbook/img/astra_0646.jpg",
+     "opelbook kabin sigorta kutusu yerleşimi, work/web/opelbook/img/astra_0645.jpg",
+     "opelbook 'Elektrik şemaları genel açıklama' sigorta tabloları (electrics/astra/obschee-opisanie-i-oboznacheniya-elektroshem-astra)"
+    ],
+    "verified": true,
+    "notes_tr": []
+   },
+   {
+    "id": "F15",
+    "position": 15,
+    "rating_a": 10,
+    "protects_tr": "Elektrikli cam, sunroof, alarm, ayna motorları (kumanda)",
+    "anchor": "anchor__fuse_box_cabin__f15",
+    "row": "upper",
+    "sources": [
+     "opelbook kullanıcı kılavuzu 'Sigortalar' kabin kutusu tablosu, work/web/opelbook/img/astra_0646.jpg",
+     "opelbook kabin sigorta kutusu yerleşimi, work/web/opelbook/img/astra_0645.jpg",
+     "opelbook 'Elektrik şemaları genel açıklama' sigorta tabloları (electrics/astra/obschee-opisanie-i-oboznacheniya-elektroshem-astra)"
+    ],
+    "verified": false,
+    "notes_tr": [
+     "Kaynak çelişkisi: şema tablosu 15 A, 'Camlar, sunroof, aynalar'."
+    ]
+   },
+   {
+    "id": "F16",
+    "position": 16,
+    "rating_a": 10,
+    "protects_tr": "Arka sis lambası",
+    "anchor": "anchor__fuse_box_cabin__f16",
+    "row": "upper",
+    "sources": [
+     "opelbook kullanıcı kılavuzu 'Sigortalar' kabin kutusu tablosu, work/web/opelbook/img/astra_0646.jpg",
+     "opelbook kabin sigorta kutusu yerleşimi, work/web/opelbook/img/astra_0645.jpg",
+     "opelbook 'Elektrik şemaları genel açıklama' sigorta tabloları (electrics/astra/obschee-opisanie-i-oboznacheniya-elektroshem-astra)"
+    ],
+    "verified": true,
+    "notes_tr": []
+   },
+   {
+    "id": "F17",
+    "position": 17,
+    "rating_a": 30,
+    "protects_tr": "Elektrikli camlar",
+    "anchor": "anchor__fuse_box_cabin__f17",
+    "row": "upper",
+    "sources": [
+     "opelbook kullanıcı kılavuzu 'Sigortalar' kabin kutusu tablosu, work/web/opelbook/img/astra_0646.jpg",
+     "opelbook kabin sigorta kutusu yerleşimi, work/web/opelbook/img/astra_0645.jpg",
+     "opelbook 'Elektrik şemaları genel açıklama' sigorta tabloları (electrics/astra/obschee-opisanie-i-oboznacheniya-elektroshem-astra)"
+    ],
+    "verified": true,
+    "notes_tr": []
+   },
+   {
+    "id": "F18",
+    "position": 18,
+    "rating_a": 10,
+    "protects_tr": "Plaka lambaları, far ayarı",
+    "anchor": "anchor__fuse_box_cabin__f18",
+    "row": "upper",
+    "sources": [
+     "opelbook kullanıcı kılavuzu 'Sigortalar' kabin kutusu tablosu, work/web/opelbook/img/astra_0646.jpg",
+     "opelbook kabin sigorta kutusu yerleşimi, work/web/opelbook/img/astra_0645.jpg",
+     "opelbook 'Elektrik şemaları genel açıklama' sigorta tabloları (electrics/astra/obschee-opisanie-i-oboznacheniya-elektroshem-astra)"
+    ],
+    "verified": false,
+    "notes_tr": [
+     "Kaynak çelişkisi: şema tablosu 7.5 A, 'Plaka aydınlatma, far ayarı'."
+    ]
+   },
+   {
+    "id": "F19",
+    "position": 19,
+    "rating_a": null,
+    "protects_tr": "Boş",
+    "anchor": "anchor__fuse_box_cabin__f19",
+    "row": "upper",
+    "sources": [
+     "opelbook kullanıcı kılavuzu 'Sigortalar' kabin kutusu tablosu, work/web/opelbook/img/astra_0646.jpg",
+     "opelbook kabin sigorta kutusu yerleşimi, work/web/opelbook/img/astra_0645.jpg"
+    ],
+    "verified": true,
+    "notes_tr": []
+   },
+   {
+    "id": "F20",
+    "position": 20,
+    "rating_a": 30,
+    "protects_tr": "Elektrikli camlar",
+    "anchor": "anchor__fuse_box_cabin__f20",
+    "row": "upper",
+    "sources": [
+     "opelbook kullanıcı kılavuzu 'Sigortalar' kabin kutusu tablosu, work/web/opelbook/img/astra_0646.jpg",
+     "opelbook kabin sigorta kutusu yerleşimi, work/web/opelbook/img/astra_0645.jpg",
+     "opelbook 'Elektrik şemaları genel açıklama' sigorta tabloları (electrics/astra/obschee-opisanie-i-oboznacheniya-elektroshem-astra)"
+    ],
+    "verified": true,
+    "notes_tr": []
+   },
+   {
+    "id": "F21",
+    "position": 21,
+    "rating_a": 7.5,
+    "protects_tr": "Kontak kilidi, alarm, radyo, navigasyon",
+    "anchor": "anchor__fuse_box_cabin__f21",
+    "row": "upper",
+    "sources": [
+     "opelbook kullanıcı kılavuzu 'Sigortalar' kabin kutusu tablosu, work/web/opelbook/img/astra_0646.jpg",
+     "opelbook kabin sigorta kutusu yerleşimi, work/web/opelbook/img/astra_0645.jpg",
+     "opelbook 'Elektrik şemaları genel açıklama' sigorta tabloları (electrics/astra/obschee-opisanie-i-oboznacheniya-elektroshem-astra)"
+    ],
+    "verified": true,
+    "notes_tr": []
+   },
+   {
+    "id": "F22",
+    "position": 22,
+    "rating_a": 15,
+    "protects_tr": "Dörtlü flaşör, ekran, yol bilgisayarı, ikaz lambaları",
+    "anchor": "anchor__fuse_box_cabin__f22",
+    "row": "upper",
+    "sources": [
+     "opelbook kullanıcı kılavuzu 'Sigortalar' kabin kutusu tablosu, work/web/opelbook/img/astra_0646.jpg",
+     "opelbook kabin sigorta kutusu yerleşimi, work/web/opelbook/img/astra_0645.jpg",
+     "opelbook 'Elektrik şemaları genel açıklama' sigorta tabloları (electrics/astra/obschee-opisanie-i-oboznacheniya-elektroshem-astra)"
+    ],
+    "verified": true,
+    "notes_tr": []
+   },
+   {
+    "id": "F23",
+    "position": 23,
+    "rating_a": 10,
+    "protects_tr": "ABS, direksiyon pompası",
+    "anchor": "anchor__fuse_box_cabin__f23",
+    "row": "upper",
+    "sources": [
+     "opelbook kullanıcı kılavuzu 'Sigortalar' kabin kutusu tablosu, work/web/opelbook/img/astra_0646.jpg",
+     "opelbook kabin sigorta kutusu yerleşimi, work/web/opelbook/img/astra_0645.jpg",
+     "opelbook 'Elektrik şemaları genel açıklama' sigorta tabloları (electrics/astra/obschee-opisanie-i-oboznacheniya-elektroshem-astra)"
+    ],
+    "verified": true,
+    "notes_tr": []
+   },
+   {
+    "id": "F24",
+    "position": 24,
+    "rating_a": 10,
+    "protects_tr": "Sol kısa far, far ayarı",
+    "anchor": "anchor__fuse_box_cabin__f24",
+    "row": "lower",
+    "sources": [
+     "opelbook kullanıcı kılavuzu 'Sigortalar' kabin kutusu tablosu, work/web/opelbook/img/astra_0646.jpg",
+     "opelbook kabin sigorta kutusu yerleşimi, work/web/opelbook/img/astra_0645.jpg",
+     "opelbook 'Elektrik şemaları genel açıklama' sigorta tabloları (electrics/astra/obschee-opisanie-i-oboznacheniya-elektroshem-astra)"
+    ],
+    "verified": true,
+    "notes_tr": []
+   },
+   {
+    "id": "F25",
+    "position": 25,
+    "rating_a": 10,
+    "protects_tr": "Sol park lambaları, plaka lambası",
+    "anchor": "anchor__fuse_box_cabin__f25",
+    "row": "lower",
+    "sources": [
+     "opelbook kullanıcı kılavuzu 'Sigortalar' kabin kutusu tablosu, work/web/opelbook/img/astra_0646.jpg",
+     "opelbook kabin sigorta kutusu yerleşimi, work/web/opelbook/img/astra_0645.jpg",
+     "opelbook 'Elektrik şemaları genel açıklama' sigorta tabloları (electrics/astra/obschee-opisanie-i-oboznacheniya-elektroshem-astra)"
+    ],
+    "verified": true,
+    "notes_tr": []
+   },
+   {
+    "id": "F26",
+    "position": 26,
+    "rating_a": 10,
+    "protects_tr": "Sol uzun far",
+    "anchor": "anchor__fuse_box_cabin__f26",
+    "row": "lower",
+    "sources": [
+     "opelbook kullanıcı kılavuzu 'Sigortalar' kabin kutusu tablosu, work/web/opelbook/img/astra_0646.jpg",
+     "opelbook kabin sigorta kutusu yerleşimi, work/web/opelbook/img/astra_0645.jpg",
+     "opelbook 'Elektrik şemaları genel açıklama' sigorta tabloları (electrics/astra/obschee-opisanie-i-oboznacheniya-elektroshem-astra)"
+    ],
+    "verified": true,
+    "notes_tr": []
+   },
+   {
+    "id": "F27",
+    "position": 27,
+    "rating_a": null,
+    "protects_tr": "Boş",
+    "anchor": "anchor__fuse_box_cabin__f27",
+    "row": "lower",
+    "sources": [
+     "opelbook kullanıcı kılavuzu 'Sigortalar' kabin kutusu tablosu, work/web/opelbook/img/astra_0646.jpg",
+     "opelbook kabin sigorta kutusu yerleşimi, work/web/opelbook/img/astra_0645.jpg"
+    ],
+    "verified": true,
+    "notes_tr": []
+   },
+   {
+    "id": "F28",
+    "position": 28,
+    "rating_a": 7.5,
+    "protects_tr": "Kapı/iç lamba",
+    "anchor": "anchor__fuse_box_cabin__f28",
+    "row": "lower",
+    "sources": [
+     "opelbook kullanıcı kılavuzu 'Sigortalar' kabin kutusu tablosu, work/web/opelbook/img/astra_0646.jpg",
+     "opelbook kabin sigorta kutusu yerleşimi, work/web/opelbook/img/astra_0645.jpg",
+     "opelbook 'Elektrik şemaları genel açıklama' sigorta tabloları (electrics/astra/obschee-opisanie-i-oboznacheniya-elektroshem-astra)"
+    ],
+    "verified": true,
+    "notes_tr": []
+   },
+   {
+    "id": "F29",
+    "position": 29,
+    "rating_a": 10,
+    "protects_tr": "Dörtlü flaşör, iç lamba, otomatik şanzıman (geri vites anahtarı)",
+    "anchor": "anchor__fuse_box_cabin__f29",
+    "row": "lower",
+    "sources": [
+     "opelbook kullanıcı kılavuzu 'Sigortalar' kabin kutusu tablosu, work/web/opelbook/img/astra_0646.jpg",
+     "opelbook kabin sigorta kutusu yerleşimi, work/web/opelbook/img/astra_0645.jpg",
+     "opelbook 'Elektrik şemaları genel açıklama' sigorta tabloları (electrics/astra/obschee-opisanie-i-oboznacheniya-elektroshem-astra)"
+    ],
+    "verified": true,
+    "notes_tr": []
+   },
+   {
+    "id": "F30",
+    "position": 30,
+    "rating_a": 30,
+    "protects_tr": "Sunroof",
+    "anchor": "anchor__fuse_box_cabin__f30",
+    "row": "lower",
+    "sources": [
+     "opelbook kullanıcı kılavuzu 'Sigortalar' kabin kutusu tablosu, work/web/opelbook/img/astra_0646.jpg",
+     "opelbook kabin sigorta kutusu yerleşimi, work/web/opelbook/img/astra_0645.jpg",
+     "opelbook 'Elektrik şemaları genel açıklama' sigorta tabloları (electrics/astra/obschee-opisanie-i-oboznacheniya-elektroshem-astra)"
+    ],
+    "verified": true,
+    "notes_tr": []
+   },
+   {
+    "id": "F31",
+    "position": 31,
+    "rating_a": null,
+    "protects_tr": "Boş",
+    "anchor": "anchor__fuse_box_cabin__f31",
+    "row": "lower",
+    "sources": [
+     "opelbook kullanıcı kılavuzu 'Sigortalar' kabin kutusu tablosu, work/web/opelbook/img/astra_0646.jpg",
+     "opelbook kabin sigorta kutusu yerleşimi, work/web/opelbook/img/astra_0645.jpg"
+    ],
+    "verified": true,
+    "notes_tr": []
+   },
+   {
+    "id": "F32",
+    "position": 32,
+    "rating_a": 20,
+    "protects_tr": "Far uyarı cihazı, alarm",
+    "anchor": "anchor__fuse_box_cabin__f32",
+    "row": "lower",
+    "sources": [
+     "opelbook kullanıcı kılavuzu 'Sigortalar' kabin kutusu tablosu, work/web/opelbook/img/astra_0646.jpg",
+     "opelbook kabin sigorta kutusu yerleşimi, work/web/opelbook/img/astra_0645.jpg"
+    ],
+    "verified": true,
+    "notes_tr": []
+   },
+   {
+    "id": "F33",
+    "position": 33,
+    "rating_a": 20,
+    "protects_tr": "Kl.30 römork prizi",
+    "anchor": "anchor__fuse_box_cabin__f33",
+    "row": "lower",
+    "sources": [
+     "opelbook kullanıcı kılavuzu 'Sigortalar' kabin kutusu tablosu, work/web/opelbook/img/astra_0646.jpg",
+     "opelbook kabin sigorta kutusu yerleşimi, work/web/opelbook/img/astra_0645.jpg",
+     "opelbook 'Elektrik şemaları genel açıklama' sigorta tabloları (electrics/astra/obschee-opisanie-i-oboznacheniya-elektroshem-astra)"
+    ],
+    "verified": true,
+    "notes_tr": []
+   },
+   {
+    "id": "F34",
+    "position": 34,
+    "rating_a": 20,
+    "protects_tr": "CD değiştirici, radyo, navigasyon",
+    "anchor": "anchor__fuse_box_cabin__f34",
+    "row": "lower",
+    "sources": [
+     "opelbook kullanıcı kılavuzu 'Sigortalar' kabin kutusu tablosu, work/web/opelbook/img/astra_0646.jpg",
+     "opelbook kabin sigorta kutusu yerleşimi, work/web/opelbook/img/astra_0645.jpg",
+     "opelbook 'Elektrik şemaları genel açıklama' sigorta tabloları (electrics/astra/obschee-opisanie-i-oboznacheniya-elektroshem-astra)"
+    ],
+    "verified": true,
+    "notes_tr": []
+   },
+   {
+    "id": "F35",
+    "position": 35,
+    "rating_a": 10,
+    "protects_tr": "Otomatik şanzıman, motor soğutma ve klima cihazları",
+    "anchor": "anchor__fuse_box_cabin__f35",
+    "row": "lower",
+    "sources": [
+     "opelbook kullanıcı kılavuzu 'Sigortalar' kabin kutusu tablosu, work/web/opelbook/img/astra_0646.jpg",
+     "opelbook kabin sigorta kutusu yerleşimi, work/web/opelbook/img/astra_0645.jpg",
+     "opelbook 'Elektrik şemaları genel açıklama' sigorta tabloları (electrics/astra/obschee-opisanie-i-oboznacheniya-elektroshem-astra)"
+    ],
+    "verified": true,
+    "notes_tr": []
+   },
+   {
+    "id": "F36",
+    "position": 36,
+    "rating_a": 20,
+    "protects_tr": "Ön koltuk ısıtma",
+    "anchor": "anchor__fuse_box_cabin__f36",
+    "row": "lower",
+    "sources": [
+     "opelbook kullanıcı kılavuzu 'Sigortalar' kabin kutusu tablosu, work/web/opelbook/img/astra_0646.jpg",
+     "opelbook kabin sigorta kutusu yerleşimi, work/web/opelbook/img/astra_0645.jpg",
+     "opelbook 'Elektrik şemaları genel açıklama' sigorta tabloları (electrics/astra/obschee-opisanie-i-oboznacheniya-elektroshem-astra)"
+    ],
+    "verified": false,
+    "notes_tr": [
+     "Kaynak çelişkisi: şema tablosu 20 A, 'Çakmak'."
+    ]
+   },
+   {
+    "id": "F37",
+    "position": 37,
+    "rating_a": null,
+    "protects_tr": "Boş",
+    "anchor": "anchor__fuse_box_cabin__f37",
+    "row": "lower",
+    "sources": [
+     "opelbook kullanıcı kılavuzu 'Sigortalar' kabin kutusu tablosu, work/web/opelbook/img/astra_0646.jpg",
+     "opelbook kabin sigorta kutusu yerleşimi, work/web/opelbook/img/astra_0645.jpg"
+    ],
+    "verified": true,
+    "notes_tr": []
+   },
+   {
+    "id": "F38",
+    "position": 38,
+    "rating_a": 10,
+    "protects_tr": "Fren lambaları, otomatik şanzıman, ekran, hız sabitleyici",
+    "anchor": "anchor__fuse_box_cabin__f38",
+    "row": "lower",
+    "sources": [
+     "opelbook kullanıcı kılavuzu 'Sigortalar' kabin kutusu tablosu, work/web/opelbook/img/astra_0646.jpg",
+     "opelbook kabin sigorta kutusu yerleşimi, work/web/opelbook/img/astra_0645.jpg",
+     "opelbook 'Elektrik şemaları genel açıklama' sigorta tabloları (electrics/astra/obschee-opisanie-i-oboznacheniya-elektroshem-astra)"
+    ],
+    "verified": true,
+    "notes_tr": []
+   },
+   {
+    "id": "F39",
+    "position": 39,
+    "rating_a": 7.5,
+    "protects_tr": "Otomatik şanzıman, motor soğutma ve klima",
+    "anchor": "anchor__fuse_box_cabin__f39",
+    "row": "lower",
+    "sources": [
+     "opelbook kullanıcı kılavuzu 'Sigortalar' kabin kutusu tablosu, work/web/opelbook/img/astra_0646.jpg",
+     "opelbook kabin sigorta kutusu yerleşimi, work/web/opelbook/img/astra_0645.jpg",
+     "opelbook 'Elektrik şemaları genel açıklama' sigorta tabloları (electrics/astra/obschee-opisanie-i-oboznacheniya-elektroshem-astra)"
+    ],
+    "verified": true,
+    "notes_tr": []
+   },
+   {
+    "id": "F40",
+    "position": 40,
+    "rating_a": 7.5,
+    "protects_tr": "Motor soğutma ve klima",
+    "anchor": "anchor__fuse_box_cabin__f40",
+    "row": "lower",
+    "sources": [
+     "opelbook kullanıcı kılavuzu 'Sigortalar' kabin kutusu tablosu, work/web/opelbook/img/astra_0646.jpg",
+     "opelbook kabin sigorta kutusu yerleşimi, work/web/opelbook/img/astra_0645.jpg",
+     "opelbook 'Elektrik şemaları genel açıklama' sigorta tabloları (electrics/astra/obschee-opisanie-i-oboznacheniya-elektroshem-astra)"
+    ],
+    "verified": true,
+    "notes_tr": []
+   },
+   {
+    "id": "F41",
+    "position": 41,
+    "rating_a": 10,
+    "protects_tr": "Dış ayna ısıtma",
+    "anchor": "anchor__fuse_box_cabin__f41",
+    "row": "lower",
+    "sources": [
+     "opelbook kullanıcı kılavuzu 'Sigortalar' kabin kutusu tablosu, work/web/opelbook/img/astra_0646.jpg",
+     "opelbook kabin sigorta kutusu yerleşimi, work/web/opelbook/img/astra_0645.jpg",
+     "opelbook 'Elektrik şemaları genel açıklama' sigorta tabloları (electrics/astra/obschee-opisanie-i-oboznacheniya-elektroshem-astra)"
+    ],
+    "verified": true,
+    "notes_tr": []
+   }
+  ],
+  "relays": [
+   {
+    "id": "horn",
+    "anchor": "anchor__fuse_box_cabin__relay_horn",
+    "source": "opelbook kullanıcı kılavuzu 'Sigortalar' kabin kutusu tablosu, work/web/opelbook/img/astra_0646.jpg (kapak simgeleri)",
+    "verified": true
+   },
+   {
+    "id": "high_beam",
+    "anchor": "anchor__fuse_box_cabin__relay_high_beam",
+    "source": "opelbook kullanıcı kılavuzu 'Sigortalar' kabin kutusu tablosu, work/web/opelbook/img/astra_0646.jpg (kapak simgeleri)",
+    "verified": true
+   },
+   {
+    "id": "wiper",
+    "anchor": "anchor__fuse_box_cabin__relay_wiper",
+    "source": "opelbook kullanıcı kılavuzu 'Sigortalar' kabin kutusu tablosu, work/web/opelbook/img/astra_0646.jpg (kapak simgeleri)",
+    "verified": true
+   },
+   {
+    "id": "rear_window_heat",
+    "anchor": "anchor__fuse_box_cabin__relay_rear_window_heat",
+    "source": "opelbook kullanıcı kılavuzu 'Sigortalar' kabin kutusu tablosu, work/web/opelbook/img/astra_0646.jpg (kapak simgeleri)",
+    "verified": true
+   },
+   {
+    "id": "fog_front",
+    "anchor": "anchor__fuse_box_cabin__relay_fog_front",
+    "source": "opelbook kullanıcı kılavuzu 'Sigortalar' kabin kutusu tablosu, work/web/opelbook/img/astra_0646.jpg (kapak simgeleri)",
+    "verified": true
+   },
+   {
+    "id": "fog_rear",
+    "anchor": "anchor__fuse_box_cabin__relay_fog_rear",
+    "source": "opelbook kullanıcı kılavuzu 'Sigortalar' kabin kutusu tablosu, work/web/opelbook/img/astra_0646.jpg (kapak simgeleri)",
+    "verified": true
+   },
+   {
+    "id": "indicator_left",
+    "anchor": "anchor__fuse_box_cabin__relay_indicator_left",
+    "source": "opelbook kullanıcı kılavuzu 'Sigortalar' kabin kutusu tablosu, work/web/opelbook/img/astra_0646.jpg (kapak simgeleri)",
+    "verified": true
+   },
+   {
+    "id": "indicator_right",
+    "anchor": "anchor__fuse_box_cabin__relay_indicator_right",
+    "source": "opelbook kullanıcı kılavuzu 'Sigortalar' kabin kutusu tablosu, work/web/opelbook/img/astra_0646.jpg (kapak simgeleri)",
+    "verified": true
+   },
+   {
+    "id": "rear_wiper",
+    "anchor": "anchor__fuse_box_cabin__relay_rear_wiper",
+    "source": "opelbook kullanıcı kılavuzu 'Sigortalar' kabin kutusu tablosu, work/web/opelbook/img/astra_0646.jpg (kapak simgeleri)",
+    "verified": true
+   }
+  ],
+  "spares_tr": "Yedek sigortalar kutuda sarı işaretli yerde; sağda sigorta cımbızı var (opelbook)",
+  "sources": [
+   "opelbook kullanıcı kılavuzu 'Sigortalar' kabin kutusu tablosu, work/web/opelbook/img/astra_0646.jpg",
+   "opelbook kabin sigorta kutusu yerleşimi, work/web/opelbook/img/astra_0645.jpg",
+   "opelbook 'Elektrik şemaları genel açıklama' sigorta tabloları (electrics/astra/obschee-opisanie-i-oboznacheniya-elektroshem-astra)"
+  ]
+ },
+ "anchor_fallbacks": {
+  "anchor__fan_control_unit__conn": [
+   -0.6,
+   2.04,
+   0.42
+  ],
+  "anchor__fuse_box_cabin__f1": [
+   -0.7,
+   0.545,
+   0.7
+  ],
+  "anchor__fuse_box_cabin__f10": [
+   -0.7,
+   0.468,
+   0.735
+  ],
+  "anchor__fuse_box_cabin__f11": [
+   -0.7,
+   0.46,
+   0.735
+  ],
+  "anchor__fuse_box_cabin__f12": [
+   -0.7,
+   0.452,
+   0.735
+  ],
+  "anchor__fuse_box_cabin__f13": [
+   -0.7,
+   0.444,
+   0.735
+  ],
+  "anchor__fuse_box_cabin__f14": [
+   -0.7,
+   0.436,
+   0.735
+  ],
+  "anchor__fuse_box_cabin__f15": [
+   -0.7,
+   0.428,
+   0.735
+  ],
+  "anchor__fuse_box_cabin__f16": [
+   -0.7,
+   0.42,
+   0.735
+  ],
+  "anchor__fuse_box_cabin__f17": [
+   -0.7,
+   0.412,
+   0.735
+  ],
+  "anchor__fuse_box_cabin__f18": [
+   -0.7,
+   0.404,
+   0.735
+  ],
+  "anchor__fuse_box_cabin__f19": [
+   -0.7,
+   0.396,
+   0.735
+  ],
+  "anchor__fuse_box_cabin__f2": [
+   -0.7,
+   0.533,
+   0.7
+  ],
+  "anchor__fuse_box_cabin__f20": [
+   -0.7,
+   0.388,
+   0.735
+  ],
+  "anchor__fuse_box_cabin__f21": [
+   -0.7,
+   0.38,
+   0.735
+  ],
+  "anchor__fuse_box_cabin__f22": [
+   -0.7,
+   0.372,
+   0.735
+  ],
+  "anchor__fuse_box_cabin__f23": [
+   -0.7,
+   0.364,
+   0.735
+  ],
+  "anchor__fuse_box_cabin__f24": [
+   -0.7,
+   0.5,
+   0.715
+  ],
+  "anchor__fuse_box_cabin__f25": [
+   -0.7,
+   0.492,
+   0.715
+  ],
+  "anchor__fuse_box_cabin__f26": [
+   -0.7,
+   0.484,
+   0.715
+  ],
+  "anchor__fuse_box_cabin__f27": [
+   -0.7,
+   0.476,
+   0.715
+  ],
+  "anchor__fuse_box_cabin__f28": [
+   -0.7,
+   0.468,
+   0.715
+  ],
+  "anchor__fuse_box_cabin__f29": [
+   -0.7,
+   0.46,
+   0.715
+  ],
+  "anchor__fuse_box_cabin__f3": [
+   -0.7,
+   0.521,
+   0.7
+  ],
+  "anchor__fuse_box_cabin__f30": [
+   -0.7,
+   0.452,
+   0.715
+  ],
+  "anchor__fuse_box_cabin__f31": [
+   -0.7,
+   0.444,
+   0.715
+  ],
+  "anchor__fuse_box_cabin__f32": [
+   -0.7,
+   0.436,
+   0.715
+  ],
+  "anchor__fuse_box_cabin__f33": [
+   -0.7,
+   0.428,
+   0.715
+  ],
+  "anchor__fuse_box_cabin__f34": [
+   -0.7,
+   0.42,
+   0.715
+  ],
+  "anchor__fuse_box_cabin__f35": [
+   -0.7,
+   0.412,
+   0.715
+  ],
+  "anchor__fuse_box_cabin__f36": [
+   -0.7,
+   0.404,
+   0.715
+  ],
+  "anchor__fuse_box_cabin__f37": [
+   -0.7,
+   0.396,
+   0.715
+  ],
+  "anchor__fuse_box_cabin__f38": [
+   -0.7,
+   0.388,
+   0.715
+  ],
+  "anchor__fuse_box_cabin__f39": [
+   -0.7,
+   0.38,
+   0.715
+  ],
+  "anchor__fuse_box_cabin__f4": [
+   -0.7,
+   0.509,
+   0.7
+  ],
+  "anchor__fuse_box_cabin__f40": [
+   -0.7,
+   0.372,
+   0.715
+  ],
+  "anchor__fuse_box_cabin__f41": [
+   -0.7,
+   0.364,
+   0.715
+  ],
+  "anchor__fuse_box_cabin__f5": [
+   -0.7,
+   0.497,
+   0.7
+  ],
+  "anchor__fuse_box_cabin__f6": [
+   -0.7,
+   0.5,
+   0.735
+  ],
+  "anchor__fuse_box_cabin__f7": [
+   -0.7,
+   0.492,
+   0.735
+  ],
+  "anchor__fuse_box_cabin__f8": [
+   -0.7,
+   0.484,
+   0.735
+  ],
+  "anchor__fuse_box_cabin__f9": [
+   -0.7,
+   0.476,
+   0.735
+  ],
+  "anchor__fuse_box_cabin__relay_fog_front": [
+   -0.7,
+   0.436,
+   0.765
+  ],
+  "anchor__fuse_box_cabin__relay_fog_rear": [
+   -0.7,
+   0.42,
+   0.765
+  ],
+  "anchor__fuse_box_cabin__relay_high_beam": [
+   -0.7,
+   0.484,
+   0.765
+  ],
+  "anchor__fuse_box_cabin__relay_horn": [
+   -0.7,
+   0.5,
+   0.765
+  ],
+  "anchor__fuse_box_cabin__relay_indicator_left": [
+   -0.7,
+   0.404,
+   0.765
+  ],
+  "anchor__fuse_box_cabin__relay_indicator_right": [
+   -0.7,
+   0.388,
+   0.765
+  ],
+  "anchor__fuse_box_cabin__relay_rear_window_heat": [
+   -0.7,
+   0.452,
+   0.765
+  ],
+  "anchor__fuse_box_cabin__relay_rear_wiper": [
+   -0.7,
+   0.372,
+   0.765
+  ],
+  "anchor__fuse_box_cabin__relay_wiper": [
+   -0.7,
+   0.468,
+   0.765
+  ],
+  "anchor__fuse_box_engine__f1": [
+   -0.44,
+   1.0,
+   0.845
+  ],
+  "anchor__fuse_box_engine__f2": [
+   -0.425,
+   1.0,
+   0.845
+  ],
+  "anchor__fuse_box_engine__f3": [
+   -0.41,
+   1.0,
+   0.845
+  ],
+  "anchor__fuse_box_engine__f4": [
+   -0.395,
+   1.0,
+   0.845
+  ],
+  "anchor__fuse_box_engine__f5": [
+   -0.38,
+   1.0,
+   0.845
+  ],
+  "anchor__fuse_box_engine__f6": [
+   -0.365,
+   1.0,
+   0.845
+  ],
+  "anchor__fuse_box_engine__f7": [
+   -0.35,
+   1.0,
+   0.845
+  ],
+  "anchor__fuse_box_engine__f8": [
+   -0.335,
+   1.0,
+   0.845
+  ],
+  "anchor__fuse_box_engine__f9": [
+   -0.32,
+   1.0,
+   0.845
+  ],
+  "anchor__relay_box__fuel_pump_relay": [
+   -0.52,
+   0.98,
+   0.84
+  ]
+ }
+}

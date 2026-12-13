@@ -1,0 +1,14 @@
+{"circuits":[
+ {"id":"dipped_beam_left","name_tr":"Sol kısa far (TEST)","trigger":{"control":"light_switch","states":["dipped"]},"requires":{"ignition":"any"},
+  "path":["anchor__battery__pos","anchor__fuse_box_engine__f12_in",[-0.55,1.95,0.72],"anchor__headlamp_left__low_beam"],"ground":["anchor__headlamp_left__gnd","anchor__body__gnd_g101"],
+  "fuse":{"id":"F12","rating_a":10,"verified":false},"wire_colors":["?"],"loads":["lamp_headlamp_left_low"],"sources":["fixture"]},
+ {"id":"dipped_beam_right","name_tr":"Sağ kısa far (TEST)","trigger":{"control":"light_switch","states":["dipped"]},"requires":{"ignition":"any"},
+  "path":["anchor__battery__pos","anchor__fuse_box_engine__f12_in",[0.2,1.95,0.72],"anchor__headlamp_right__low_beam"],"ground":["anchor__headlamp_right__gnd","anchor__body__gnd_g101"],
+  "fuse":{"id":"F13","rating_a":10,"verified":false},"loads":["lamp_headlamp_right_low"],"sources":["fixture"]},
+ {"id":"fuel_pump","name_tr":"Yakıt pompası (TEST)","trigger":{"condition":"fuel_pump_running"},"requires":{"ignition":"II"},
+  "path":["anchor__battery__pos","anchor__fuse_box_engine__f12_in",[-0.6,0.5,0.3],[-0.4,-0.6,0.3],"anchor__fuel_tank__pump_out"],"ground":["anchor__body__gnd_g101"],"fuse":{"id":"F?","verified":false},"loads":[],"sources":["fixture"]},
+ {"id":"starter","name_tr":"Marş motoru (TEST)","trigger":{"condition":"cranking"},"requires":{"ignition":"III"},
+  "path":["anchor__battery__pos",[-0.3,1.5,0.4],"anchor__starter__main"],"ground":["anchor__battery__neg"],"loads":[],"sources":["fixture"]},
+ {"id":"telltales","name_tr":"İkaz lambaları (TEST)","trigger":{"ignition":"II"},
+  "path":["anchor__battery__pos","anchor__fuse_box_engine__f12_in",[-0.37,0.7,0.9],"anchor__instrument_cluster__in"],"ground":["anchor__body__gnd_g101"],"loads":[],"sources":["fixture"]}
+]}

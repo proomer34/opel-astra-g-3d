@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Astra G Servis</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="/src/style.css" />
+</head>
+<body data-mode="normal">
+  <div id="app"></div>
+  <header class="bar">
+    <div class="title">
+      <strong>Opel Astra G Caravan</strong>
+      <span>1.6 16V Z16XE · AF13 otomatik · 2003</span>
+    </div>
+    <nav id="modes" class="seg" aria-label="Görüntü modu"></nav>
+    <nav id="views" class="actions" aria-label="Kamera"></nav>
+  </header>
+  <aside id="side" class="panel side" aria-label="Parçalar ve sistemler"></aside>
+  <aside id="info" class="panel info" hidden aria-live="polite"></aside>
+  <section id="hud" class="panel hud" aria-label="Simülasyon"></section>
+  <div id="status" class="status"></div>
+  <div id="tip" class="tip" hidden></div>
+  <div id="toasts" class="toasts"></div>
+  <div id="hint">Sol tık: döndür / seç · Sağ tık: kaydır (kumandada: geri) · Tekerlek: yakınlaştır · K: kontak · W/A/S/D: sür · 1–5: mod · Esc: seçimi kaldır</div>
+  <div id="loading">Model yükleniyor…</div>
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>

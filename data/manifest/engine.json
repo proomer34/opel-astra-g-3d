@@ -1,0 +1,2385 @@
+{
+ "part_engine_block": {
+  "type": "mesh",
+  "min": [
+   -0.152,
+   1.23,
+   0.2
+  ],
+  "max": [
+   0.27,
+   1.57,
+   0.58
+  ]
+ },
+ "anchor__engine__gnd_strap": {
+  "type": "empty",
+  "loc": [
+   -0.13,
+   1.53,
+   0.5
+  ]
+ },
+ "anchor__engine_block__main_gallery": {
+  "type": "empty",
+  "loc": [
+   0.07,
+   1.3,
+   0.4
+  ]
+ },
+ "anchor__engine_block__coolant_jacket": {
+  "type": "empty",
+  "loc": [
+   0.07,
+   1.4,
+   0.5
+  ]
+ },
+ "part_oil_pan": {
+  "type": "mesh",
+  "min": [
+   -0.152,
+   1.362,
+   0.198
+  ],
+  "max": [
+   0.27,
+   1.55,
+   0.26
+  ]
+ },
+ "anchor__oil_sump__pickup": {
+  "type": "empty",
+  "loc": [
+   0.06,
+   1.4,
+   0.215
+  ]
+ },
+ "part_oil_pump": {
+  "type": "mesh",
+  "min": [
+   0.27,
+   1.31,
+   0.25
+  ],
+  "max": [
+   0.335,
+   1.5,
+   0.47
+  ]
+ },
+ "anchor__oil_pump__in": {
+  "type": "empty",
+  "loc": [
+   0.29,
+   1.4,
+   0.27
+  ]
+ },
+ "anchor__oil_pump__out": {
+  "type": "empty",
+  "loc": [
+   0.3,
+   1.47,
+   0.4
+  ]
+ },
+ "part_oil_pressure_switch": {
+  "type": "mesh",
+  "min": [
+   0.2905,
+   1.5,
+   0.289
+  ],
+  "max": [
+   0.3095,
+   1.54,
+   0.311
+  ]
+ },
+ "anchor__oil_pressure_switch__conn": {
+  "type": "empty",
+  "loc": [
+   0.3,
+   1.542,
+   0.3
+  ]
+ },
+ "part_oil_filter": {
+  "type": "mesh",
+  "min": [
+   0.1,
+   1.5,
+   0.2579
+  ],
+  "max": [
+   0.18,
+   1.6202,
+   0.37
+  ]
+ },
+ "anchor__oil_filter__in": {
+  "type": "empty",
+  "loc": [
+   0.14,
+   1.53,
+   0.35
+  ]
+ },
+ "anchor__oil_filter__out": {
+  "type": "empty",
+  "loc": [
+   0.14,
+   1.53,
+   0.33
+  ]
+ },
+ "fastener_oil_filter_1": {
+  "type": "mesh",
+  "min": [
+   0.1296,
+   1.5966,
+   0.2746
+  ],
+  "max": [
+   0.1504,
+   1.6195,
+   0.302
+  ]
+ },
+ "part_cylinder_head": {
+  "type": "mesh",
+  "min": [
+   -0.15,
+   1.265,
+   0.577
+  ],
+  "max": [
+   0.3,
+   1.52,
+   0.72
+  ]
+ },
+ "anchor__cylinder_head__oil_feed": {
+  "type": "empty",
+  "loc": [
+   0.07,
+   1.39,
+   0.72
+  ]
+ },
+ "anchor__engine__gnd_e2": {
+  "type": "empty",
+  "loc": [
+   -0.15,
+   1.45,
+   0.69
+  ]
+ },
+ "anchor__camshaft_intake__oil": {
+  "type": "empty",
+  "loc": [
+   0.07,
+   1.325,
+   0.785
+  ]
+ },
+ "anchor__camshaft_exhaust__oil": {
+  "type": "empty",
+  "loc": [
+   0.07,
+   1.455,
+   0.785
+  ]
+ },
+ "anchor__intake_port_1__valve": {
+  "type": "empty",
+  "loc": [
+   0.2,
+   1.31,
+   0.62
+  ]
+ },
+ "anchor__exhaust_port_1__valve": {
+  "type": "empty",
+  "loc": [
+   0.2,
+   1.47,
+   0.62
+  ]
+ },
+ "anchor__intake_port_2__valve": {
+  "type": "empty",
+  "loc": [
+   0.114,
+   1.31,
+   0.62
+  ]
+ },
+ "anchor__exhaust_port_2__valve": {
+  "type": "empty",
+  "loc": [
+   0.114,
+   1.47,
+   0.62
+  ]
+ },
+ "anchor__intake_port_3__valve": {
+  "type": "empty",
+  "loc": [
+   0.028,
+   1.31,
+   0.62
+  ]
+ },
+ "anchor__exhaust_port_3__valve": {
+  "type": "empty",
+  "loc": [
+   0.028,
+   1.47,
+   0.62
+  ]
+ },
+ "anchor__intake_port_4__valve": {
+  "type": "empty",
+  "loc": [
+   -0.058,
+   1.31,
+   0.62
+  ]
+ },
+ "anchor__exhaust_port_4__valve": {
+  "type": "empty",
+  "loc": [
+   -0.058,
+   1.47,
+   0.62
+  ]
+ },
+ "part_cam_cover_intake": {
+  "type": "mesh",
+  "min": [
+   -0.145,
+   1.275,
+   0.72
+  ],
+  "max": [
+   0.3,
+   1.377,
+   0.872
+  ]
+ },
+ "anchor__cylinder_head_cover__breather": {
+  "type": "empty",
+  "loc": [
+   0.22,
+   1.3,
+   0.874
+  ]
+ },
+ "part_cam_cover_exhaust": {
+  "type": "mesh",
+  "min": [
+   -0.147,
+   1.4065,
+   0.72
+  ],
+  "max": [
+   0.302,
+   1.5065,
+   0.878
+  ]
+ },
+ "fastener_cam_cover_intake_1": {
+  "type": "mesh",
+  "min": [
+   -0.1243,
+   1.2845,
+   0.795
+  ],
+  "max": [
+   -0.1157,
+   1.2901,
+   0.805
+  ]
+ },
+ "fastener_cam_cover_intake_2": {
+  "type": "mesh",
+  "min": [
+   0.0757,
+   1.2845,
+   0.795
+  ],
+  "max": [
+   0.0843,
+   1.2901,
+   0.805
+  ]
+ },
+ "fastener_cam_cover_intake_3": {
+  "type": "mesh",
+  "min": [
+   0.2757,
+   1.2845,
+   0.795
+  ],
+  "max": [
+   0.2843,
+   1.2901,
+   0.805
+  ]
+ },
+ "fastener_cam_cover_exhaust_1": {
+  "type": "mesh",
+  "min": [
+   -0.1243,
+   1.4999,
+   0.785
+  ],
+  "max": [
+   -0.1157,
+   1.5055,
+   0.795
+  ]
+ },
+ "fastener_cam_cover_exhaust_2": {
+  "type": "mesh",
+  "min": [
+   0.0757,
+   1.4999,
+   0.785
+  ],
+  "max": [
+   0.0843,
+   1.5055,
+   0.795
+  ]
+ },
+ "fastener_cam_cover_exhaust_3": {
+  "type": "mesh",
+  "min": [
+   0.1957,
+   1.4999,
+   0.785
+  ],
+  "max": [
+   0.2043,
+   1.5055,
+   0.795
+  ]
+ },
+ "part_oil_filler_cap": {
+  "type": "mesh",
+  "min": [
+   0.206,
+   1.424,
+   0.876
+  ],
+  "max": [
+   0.274,
+   1.492,
+   0.907
+  ]
+ },
+ "part_dipstick": {
+  "type": "mesh",
+  "min": [
+   -0.135,
+   1.5393,
+   0.3386
+  ],
+  "max": [
+   -0.105,
+   1.582,
+   0.79
+  ]
+ },
+ "part_crank_pulley": {
+  "type": "mesh",
+  "min": [
+   0.335,
+   1.332,
+   0.312
+  ],
+  "max": [
+   0.448,
+   1.468,
+   0.448
+  ]
+ },
+ "crank_sprocket": {
+  "type": "mesh",
+  "min": [
+   0.343,
+   1.368,
+   0.348
+  ],
+  "max": [
+   0.367,
+   1.432,
+   0.412
+  ]
+ },
+ "rot_crank_pulley": {
+  "type": "empty",
+  "loc": [
+   0.426,
+   1.4,
+   0.38
+  ]
+ },
+ "part_cam_pulley_intake": {
+  "type": "mesh",
+  "min": [
+   0.335,
+   1.263,
+   0.723
+  ],
+  "max": [
+   0.371,
+   1.387,
+   0.847
+  ]
+ },
+ "part_cam_pulley_exhaust": {
+  "type": "mesh",
+  "min": [
+   0.335,
+   1.393,
+   0.723
+  ],
+  "max": [
+   0.371,
+   1.517,
+   0.847
+  ]
+ },
+ "rot_cam_pulley_intake": {
+  "type": "empty",
+  "loc": [
+   0.355,
+   1.325,
+   0.785
+  ]
+ },
+ "rot_cam_pulley_exhaust": {
+  "type": "empty",
+  "loc": [
+   0.355,
+   1.455,
+   0.785
+  ]
+ },
+ "part_water_pump": {
+  "type": "mesh",
+  "min": [
+   0.272,
+   1.2,
+   0.45
+  ],
+  "max": [
+   0.338,
+   1.315,
+   0.55
+  ]
+ },
+ "water_pump_pulley": {
+  "type": "mesh",
+  "min": [
+   0.343,
+   1.238,
+   0.468
+  ],
+  "max": [
+   0.367,
+   1.302,
+   0.532
+  ]
+ },
+ "rot_water_pump_pulley": {
+  "type": "empty",
+  "loc": [
+   0.355,
+   1.27,
+   0.5
+  ]
+ },
+ "anchor__water_pump__in": {
+  "type": "empty",
+  "loc": [
+   0.3,
+   1.2,
+   0.47
+  ]
+ },
+ "anchor__water_pump__out": {
+  "type": "empty",
+  "loc": [
+   0.272,
+   1.29,
+   0.52
+  ]
+ },
+ "part_timing_belt_tensioner": {
+  "type": "mesh",
+  "min": [
+   0.338,
+   1.232,
+   0.585
+  ],
+  "max": [
+   0.367,
+   1.292,
+   0.675
+  ]
+ },
+ "rot_timing_tensioner": {
+  "type": "empty",
+  "loc": [
+   0.355,
+   1.262,
+   0.645
+  ]
+ },
+ "part_timing_belt_idler": {
+  "type": "mesh",
+  "min": [
+   0.343,
+   1.472,
+   0.532
+  ],
+  "max": [
+   0.367,
+   1.528,
+   0.588
+  ]
+ },
+ "rot_timing_idler": {
+  "type": "empty",
+  "loc": [
+   0.355,
+   1.5,
+   0.56
+  ]
+ },
+ "part_timing_belt": {
+  "type": "mesh",
+  "min": [
+   0.3435,
+   1.228,
+   0.344
+  ],
+  "max": [
+   0.3665,
+   1.532,
+   0.851
+  ]
+ },
+ "timing_rear_plate": {
+  "type": "mesh",
+  "min": [
+   0.33,
+   1.225,
+   0.33
+  ],
+  "max": [
+   0.336,
+   1.525,
+   0.855
+  ]
+ },
+ "part_cam_sensor": {
+  "type": "mesh",
+  "min": [
+   0.3,
+   1.505,
+   0.8
+  ],
+  "max": [
+   0.33,
+   1.55,
+   0.83
+  ]
+ },
+ "anchor__cam_sensor__conn": {
+  "type": "empty",
+  "loc": [
+   0.315,
+   1.55,
+   0.815
+  ]
+ },
+ "part_timing_cover_upper": {
+  "type": "mesh",
+  "min": [
+   0.336,
+   1.245,
+   0.655
+  ],
+  "max": [
+   0.405,
+   1.535,
+   0.861
+  ]
+ },
+ "fastener_timing_cover_upper_1": {
+  "type": "mesh",
+  "min": [
+   0.402,
+   1.2557,
+   0.695
+  ],
+  "max": [
+   0.4075,
+   1.2643,
+   0.705
+  ]
+ },
+ "fastener_timing_cover_upper_2": {
+  "type": "mesh",
+  "min": [
+   0.402,
+   1.5157,
+   0.695
+  ],
+  "max": [
+   0.4075,
+   1.5243,
+   0.705
+  ]
+ },
+ "fastener_timing_cover_upper_3": {
+  "type": "mesh",
+  "min": [
+   0.402,
+   1.3857,
+   0.85
+  ],
+  "max": [
+   0.4075,
+   1.3943,
+   0.86
+  ]
+ },
+ "part_timing_cover_lower": {
+  "type": "mesh",
+  "min": [
+   0.336,
+   1.22,
+   0.332
+  ],
+  "max": [
+   0.402,
+   1.542,
+   0.685
+  ]
+ },
+ "part_alternator": {
+  "type": "mesh",
+  "min": [
+   0.226,
+   1.592,
+   0.335
+  ],
+  "max": [
+   0.426,
+   1.728,
+   0.505
+  ]
+ },
+ "alternator_pulley": {
+  "type": "mesh",
+  "min": [
+   0.414,
+   1.632,
+   0.392
+  ],
+  "max": [
+   0.446,
+   1.688,
+   0.448
+  ]
+ },
+ "rot_alternator_pulley": {
+  "type": "empty",
+  "loc": [
+   0.426,
+   1.66,
+   0.42
+  ]
+ },
+ "anchor__alternator__b_plus": {
+  "type": "empty",
+  "loc": [
+   0.226,
+   1.68,
+   0.44
+  ]
+ },
+ "anchor__alternator__d_plus": {
+  "type": "empty",
+  "loc": [
+   0.236,
+   1.64,
+   0.45
+  ]
+ },
+ "anchor__alternator__gnd": {
+  "type": "empty",
+  "loc": [
+   0.3,
+   1.66,
+   0.335
+  ]
+ },
+ "fastener_alternator_1": {
+  "type": "mesh",
+  "min": [
+   0.3349,
+   1.6531,
+   0.482
+  ],
+  "max": [
+   0.3437,
+   1.6669,
+   0.498
+  ]
+ },
+ "fastener_alternator_2": {
+  "type": "mesh",
+  "min": [
+   0.3349,
+   1.6531,
+   0.342
+  ],
+  "max": [
+   0.3437,
+   1.6669,
+   0.358
+  ]
+ },
+ "part_alternator_bracket": {
+  "type": "mesh",
+  "min": [
+   0.22,
+   1.505,
+   0.27
+  ],
+  "max": [
+   0.4,
+   1.66,
+   0.56
+  ]
+ },
+ "part_ac_compressor": {
+  "type": "mesh",
+  "min": [
+   0.2,
+   1.5,
+   0.16
+  ],
+  "max": [
+   0.405,
+   1.66,
+   0.3
+  ]
+ },
+ "ac_compressor_pulley": {
+  "type": "mesh",
+  "min": [
+   0.414,
+   1.542,
+   0.162
+  ],
+  "max": [
+   0.438,
+   1.658,
+   0.278
+  ]
+ },
+ "rot_ac_compressor_pulley": {
+  "type": "empty",
+  "loc": [
+   0.426,
+   1.6,
+   0.22
+  ]
+ },
+ "anchor__ac_compressor__clutch": {
+  "type": "empty",
+  "loc": [
+   0.27,
+   1.6,
+   0.3
+  ]
+ },
+ "anchor__ac_compressor__suction": {
+  "type": "empty",
+  "loc": [
+   0.25,
+   1.6,
+   0.3
+  ]
+ },
+ "anchor__ac_compressor__discharge": {
+  "type": "empty",
+  "loc": [
+   0.29,
+   1.6,
+   0.3
+  ]
+ },
+ "part_aux_belt_tensioner": {
+  "type": "mesh",
+  "min": [
+   0.4,
+   1.518,
+   0.498
+  ],
+  "max": [
+   0.438,
+   1.582,
+   0.59
+  ]
+ },
+ "rot_aux_belt_tensioner": {
+  "type": "empty",
+  "loc": [
+   0.426,
+   1.55,
+   0.53
+  ]
+ },
+ "part_aux_belt": {
+  "type": "mesh",
+  "min": [
+   0.4155,
+   1.327,
+   0.157
+  ],
+  "max": [
+   0.4365,
+   1.693,
+   0.567
+  ]
+ },
+ "part_starter": {
+  "type": "mesh",
+  "min": [
+   -0.152,
+   1.173,
+   0.318
+  ],
+  "max": [
+   0.08,
+   1.257,
+   0.4555
+  ]
+ },
+ "anchor__starter__b_plus": {
+  "type": "empty",
+  "loc": [
+   0.016,
+   1.205,
+   0.452
+  ]
+ },
+ "anchor__starter__solenoid": {
+  "type": "empty",
+  "loc": [
+   0.014,
+   1.23,
+   0.445
+  ]
+ },
+ "anchor__starter__gnd": {
+  "type": "empty",
+  "loc": [
+   -0.14,
+   1.215,
+   0.36
+  ]
+ },
+ "part_knock_sensor": {
+  "type": "mesh",
+  "min": [
+   0.054,
+   1.262,
+   0.434
+  ],
+  "max": [
+   0.1,
+   1.28,
+   0.466
+  ]
+ },
+ "fastener_knock_sensor_1": {
+  "type": "mesh",
+  "min": [
+   0.0644,
+   1.2549,
+   0.4435
+  ],
+  "max": [
+   0.0756,
+   1.2621,
+   0.4565
+  ]
+ },
+ "anchor__knock_sensor__conn": {
+  "type": "empty",
+  "loc": [
+   0.1,
+   1.267,
+   0.45
+  ]
+ },
+ "part_crank_sensor": {
+  "type": "mesh",
+  "min": [
+   0.385,
+   1.46,
+   0.25
+  ],
+  "max": [
+   0.414,
+   1.5046,
+   0.3014
+  ]
+ },
+ "anchor__crank_sensor__conn": {
+  "type": "empty",
+  "loc": [
+   0.405,
+   1.4983,
+   0.2667
+  ]
+ },
+ "part_ignition_module": {
+  "type": "mesh",
+  "min": [
+   -0.132,
+   1.352,
+   0.7
+  ],
+  "max": [
+   0.285,
+   1.428,
+   0.907
+  ]
+ },
+ "anchor__ignition_module__conn": {
+  "type": "empty",
+  "loc": [
+   -0.13,
+   1.39,
+   0.88
+  ]
+ },
+ "anchor__ignition_module__gnd_e3": {
+  "type": "empty",
+  "loc": [
+   -0.1,
+   1.39,
+   0.88
+  ]
+ },
+ "fastener_ignition_module_1": {
+  "type": "mesh",
+  "min": [
+   -0.0898,
+   1.3585,
+   0.9019
+  ],
+  "max": [
+   -0.0802,
+   1.3695,
+   0.908
+  ]
+ },
+ "fastener_ignition_module_2": {
+  "type": "mesh",
+  "min": [
+   0.0652,
+   1.4105,
+   0.9019
+  ],
+  "max": [
+   0.0748,
+   1.4215,
+   0.908
+  ]
+ },
+ "fastener_ignition_module_3": {
+  "type": "mesh",
+  "min": [
+   0.1502,
+   1.3585,
+   0.9019
+  ],
+  "max": [
+   0.1598,
+   1.3695,
+   0.908
+  ]
+ },
+ "fastener_ignition_module_4": {
+  "type": "mesh",
+  "min": [
+   0.2652,
+   1.4105,
+   0.9019
+  ],
+  "max": [
+   0.2748,
+   1.4215,
+   0.908
+  ]
+ },
+ "part_spark_plug_1": {
+  "type": "mesh",
+  "min": [
+   0.1918,
+   1.3805,
+   0.595
+  ],
+  "max": [
+   0.2082,
+   1.3995,
+   0.7
+  ]
+ },
+ "anchor__spark_plug_1__tip": {
+  "type": "empty",
+  "loc": [
+   0.2,
+   1.39,
+   0.596
+  ]
+ },
+ "anchor__spark_plug_1__top": {
+  "type": "empty",
+  "loc": [
+   0.2,
+   1.39,
+   0.7
+  ]
+ },
+ "fastener_spark_plug_1_1": {
+  "type": "mesh",
+  "min": [
+   0.1918,
+   1.3805,
+   0.6279
+  ],
+  "max": [
+   0.2082,
+   1.3995,
+   0.6384
+  ]
+ },
+ "part_spark_plug_2": {
+  "type": "mesh",
+  "min": [
+   0.1058,
+   1.3805,
+   0.595
+  ],
+  "max": [
+   0.1222,
+   1.3995,
+   0.7
+  ]
+ },
+ "anchor__spark_plug_2__tip": {
+  "type": "empty",
+  "loc": [
+   0.114,
+   1.39,
+   0.596
+  ]
+ },
+ "anchor__spark_plug_2__top": {
+  "type": "empty",
+  "loc": [
+   0.114,
+   1.39,
+   0.7
+  ]
+ },
+ "fastener_spark_plug_2_1": {
+  "type": "mesh",
+  "min": [
+   0.1058,
+   1.3805,
+   0.6279
+  ],
+  "max": [
+   0.1222,
+   1.3995,
+   0.6384
+  ]
+ },
+ "part_spark_plug_3": {
+  "type": "mesh",
+  "min": [
+   0.0198,
+   1.3805,
+   0.595
+  ],
+  "max": [
+   0.0362,
+   1.3995,
+   0.7
+  ]
+ },
+ "anchor__spark_plug_3__tip": {
+  "type": "empty",
+  "loc": [
+   0.028,
+   1.39,
+   0.596
+  ]
+ },
+ "anchor__spark_plug_3__top": {
+  "type": "empty",
+  "loc": [
+   0.028,
+   1.39,
+   0.7
+  ]
+ },
+ "fastener_spark_plug_3_1": {
+  "type": "mesh",
+  "min": [
+   0.0198,
+   1.3805,
+   0.6279
+  ],
+  "max": [
+   0.0362,
+   1.3995,
+   0.6384
+  ]
+ },
+ "part_spark_plug_4": {
+  "type": "mesh",
+  "min": [
+   -0.0662,
+   1.3805,
+   0.595
+  ],
+  "max": [
+   -0.0498,
+   1.3995,
+   0.7
+  ]
+ },
+ "anchor__spark_plug_4__tip": {
+  "type": "empty",
+  "loc": [
+   -0.058,
+   1.39,
+   0.596
+  ]
+ },
+ "anchor__spark_plug_4__top": {
+  "type": "empty",
+  "loc": [
+   -0.058,
+   1.39,
+   0.7
+  ]
+ },
+ "fastener_spark_plug_4_1": {
+  "type": "mesh",
+  "min": [
+   -0.0662,
+   1.3805,
+   0.6279
+  ],
+  "max": [
+   -0.0498,
+   1.3995,
+   0.6384
+  ]
+ },
+ "part_thermostat_housing": {
+  "type": "mesh",
+  "min": [
+   0.246,
+   1.52,
+   0.62
+  ],
+  "max": [
+   0.302,
+   1.59,
+   0.68
+  ]
+ },
+ "anchor__thermostat_housing__in": {
+  "type": "empty",
+  "loc": [
+   0.275,
+   1.52,
+   0.65
+  ]
+ },
+ "anchor__thermostat_housing__to_radiator": {
+  "type": "empty",
+  "loc": [
+   0.265,
+   1.59,
+   0.65
+  ]
+ },
+ "anchor__thermostat_housing__to_heater": {
+  "type": "empty",
+  "loc": [
+   0.3,
+   1.535,
+   0.63
+  ]
+ },
+ "anchor__thermostat_housing__bypass": {
+  "type": "empty",
+  "loc": [
+   0.25,
+   1.535,
+   0.63
+  ]
+ },
+ "fastener_thermostat_housing_1": {
+  "type": "mesh",
+  "min": [
+   0.2497,
+   1.5479,
+   0.667
+  ],
+  "max": [
+   0.2583,
+   1.5534,
+   0.677
+  ]
+ },
+ "fastener_thermostat_housing_2": {
+  "type": "mesh",
+  "min": [
+   0.2917,
+   1.5479,
+   0.667
+  ],
+  "max": [
+   0.3003,
+   1.5534,
+   0.677
+  ]
+ },
+ "fastener_thermostat_housing_3": {
+  "type": "mesh",
+  "min": [
+   0.2917,
+   1.5479,
+   0.623
+  ],
+  "max": [
+   0.3003,
+   1.5534,
+   0.633
+  ]
+ },
+ "part_coolant_temp_sensor": {
+  "type": "mesh",
+  "min": [
+   0.2842,
+   1.525,
+   0.68
+  ],
+  "max": [
+   0.2998,
+   1.543,
+   0.712
+  ]
+ },
+ "anchor__coolant_temp_sensor__conn": {
+  "type": "empty",
+  "loc": [
+   0.292,
+   1.534,
+   0.712
+  ]
+ },
+ "part_upper_radiator_hose": {
+  "type": "mesh",
+  "min": [
+   0.1764,
+   1.5715,
+   0.4837
+  ],
+  "max": [
+   0.417,
+   1.8846,
+   0.6663
+  ]
+ },
+ "anchor__upper_radiator_hose__radiator_end": {
+  "type": "empty",
+  "loc": [
+   0.4,
+   1.875,
+   0.555
+  ]
+ },
+ "part_coolant_flange": {
+  "type": "mesh",
+  "min": [
+   -0.205,
+   1.28,
+   0.62
+  ],
+  "max": [
+   -0.15,
+   1.36,
+   0.69
+  ]
+ },
+ "anchor__coolant_flange__heater_out": {
+  "type": "empty",
+  "loc": [
+   -0.205,
+   1.31,
+   0.645
+  ]
+ },
+ "anchor__coolant_flange__in": {
+  "type": "empty",
+  "loc": [
+   -0.15,
+   1.32,
+   0.655
+  ]
+ },
+ "part_intake_manifold": {
+  "type": "mesh",
+  "min": [
+   -0.13,
+   1.055,
+   0.49
+  ],
+  "max": [
+   0.255,
+   1.2719,
+   0.7086
+  ]
+ },
+ "anchor__intake_manifold__runner_1": {
+  "type": "empty",
+  "loc": [
+   0.2,
+   1.265,
+   0.65
+  ]
+ },
+ "anchor__intake_manifold__runner_2": {
+  "type": "empty",
+  "loc": [
+   0.114,
+   1.265,
+   0.65
+  ]
+ },
+ "anchor__intake_manifold__runner_3": {
+  "type": "empty",
+  "loc": [
+   0.028,
+   1.265,
+   0.65
+  ]
+ },
+ "anchor__intake_manifold__runner_4": {
+  "type": "empty",
+  "loc": [
+   -0.058,
+   1.265,
+   0.65
+  ]
+ },
+ "anchor__intake_manifold__plenum": {
+  "type": "empty",
+  "loc": [
+   0.04,
+   1.115,
+   0.55
+  ]
+ },
+ "anchor__intake_manifold__vacuum": {
+  "type": "empty",
+  "loc": [
+   -0.05,
+   1.115,
+   0.61
+  ]
+ },
+ "part_throttle_body": {
+  "type": "mesh",
+  "min": [
+   0.2,
+   1.07,
+   0.453
+  ],
+  "max": [
+   0.281,
+   1.18,
+   0.595
+  ]
+ },
+ "anchor__throttle_body__in": {
+  "type": "empty",
+  "loc": [
+   0.281,
+   1.115,
+   0.55
+  ]
+ },
+ "anchor__throttle_body__out": {
+  "type": "empty",
+  "loc": [
+   0.2,
+   1.115,
+   0.55
+  ]
+ },
+ "anchor__throttle_body__conn": {
+  "type": "empty",
+  "loc": [
+   0.232,
+   1.18,
+   0.575
+  ]
+ },
+ "fastener_throttle_body_1": {
+  "type": "mesh",
+  "min": [
+   0.2619,
+   1.0727,
+   0.583
+  ],
+  "max": [
+   0.2675,
+   1.0813,
+   0.593
+  ]
+ },
+ "fastener_throttle_body_2": {
+  "type": "mesh",
+  "min": [
+   0.2619,
+   1.1487,
+   0.583
+  ],
+  "max": [
+   0.2675,
+   1.1573,
+   0.593
+  ]
+ },
+ "fastener_throttle_body_3": {
+  "type": "mesh",
+  "min": [
+   0.2619,
+   1.0727,
+   0.507
+  ],
+  "max": [
+   0.2675,
+   1.0813,
+   0.517
+  ]
+ },
+ "fastener_throttle_body_4": {
+  "type": "mesh",
+  "min": [
+   0.2619,
+   1.1487,
+   0.507
+  ],
+  "max": [
+   0.2675,
+   1.1573,
+   0.517
+  ]
+ },
+ "part_map_sensor": {
+  "type": "mesh",
+  "min": [
+   0.0,
+   1.1,
+   0.608
+  ],
+  "max": [
+   0.05,
+   1.13,
+   0.626
+  ]
+ },
+ "anchor__map_sensor__conn": {
+  "type": "empty",
+  "loc": [
+   0.05,
+   1.115,
+   0.617
+  ]
+ },
+ "part_egr_valve": {
+  "type": "mesh",
+  "min": [
+   -0.215,
+   1.1274,
+   0.5411
+  ],
+  "max": [
+   -0.1213,
+   1.47,
+   0.742
+  ]
+ },
+ "anchor__egr_valve__in": {
+  "type": "empty",
+  "loc": [
+   -0.182,
+   1.43,
+   0.655
+  ]
+ },
+ "anchor__egr_valve__out": {
+  "type": "empty",
+  "loc": [
+   -0.13,
+   1.13,
+   0.55
+  ]
+ },
+ "anchor__egr_valve__conn": {
+  "type": "empty",
+  "loc": [
+   -0.182,
+   1.47,
+   0.732
+  ]
+ },
+ "part_fuel_rail": {
+  "type": "mesh",
+  "min": [
+   -0.095,
+   1.234,
+   0.707
+  ],
+  "max": [
+   0.285,
+   1.271,
+   0.767
+  ]
+ },
+ "anchor__fuel_rail__in": {
+  "type": "empty",
+  "loc": [
+   0.285,
+   1.245,
+   0.737
+  ]
+ },
+ "anchor__fuel_rail__test_port": {
+  "type": "empty",
+  "loc": [
+   0.01,
+   1.245,
+   0.767
+  ]
+ },
+ "part_injector_1": {
+  "type": "mesh",
+  "min": [
+   0.192,
+   1.225,
+   0.6671
+  ],
+  "max": [
+   0.208,
+   1.2629,
+   0.7274
+  ]
+ },
+ "anchor__injector_1__tip": {
+  "type": "empty",
+  "loc": [
+   0.2,
+   1.258,
+   0.668
+  ]
+ },
+ "anchor__injector_1__conn": {
+  "type": "empty",
+  "loc": [
+   0.2,
+   1.225,
+   0.714
+  ]
+ },
+ "anchor__injector_1__in": {
+  "type": "empty",
+  "loc": [
+   0.2,
+   1.247,
+   0.726
+  ]
+ },
+ "part_injector_2": {
+  "type": "mesh",
+  "min": [
+   0.106,
+   1.225,
+   0.6671
+  ],
+  "max": [
+   0.122,
+   1.2629,
+   0.7274
+  ]
+ },
+ "anchor__injector_2__tip": {
+  "type": "empty",
+  "loc": [
+   0.114,
+   1.258,
+   0.668
+  ]
+ },
+ "anchor__injector_2__conn": {
+  "type": "empty",
+  "loc": [
+   0.114,
+   1.225,
+   0.714
+  ]
+ },
+ "anchor__injector_2__in": {
+  "type": "empty",
+  "loc": [
+   0.114,
+   1.247,
+   0.726
+  ]
+ },
+ "part_injector_3": {
+  "type": "mesh",
+  "min": [
+   0.02,
+   1.225,
+   0.6671
+  ],
+  "max": [
+   0.036,
+   1.2629,
+   0.7274
+  ]
+ },
+ "anchor__injector_3__tip": {
+  "type": "empty",
+  "loc": [
+   0.028,
+   1.258,
+   0.668
+  ]
+ },
+ "anchor__injector_3__conn": {
+  "type": "empty",
+  "loc": [
+   0.028,
+   1.225,
+   0.714
+  ]
+ },
+ "anchor__injector_3__in": {
+  "type": "empty",
+  "loc": [
+   0.028,
+   1.247,
+   0.726
+  ]
+ },
+ "part_injector_4": {
+  "type": "mesh",
+  "min": [
+   -0.066,
+   1.225,
+   0.6671
+  ],
+  "max": [
+   -0.05,
+   1.2629,
+   0.7274
+  ]
+ },
+ "anchor__injector_4__tip": {
+  "type": "empty",
+  "loc": [
+   -0.058,
+   1.258,
+   0.668
+  ]
+ },
+ "anchor__injector_4__conn": {
+  "type": "empty",
+  "loc": [
+   -0.058,
+   1.225,
+   0.714
+  ]
+ },
+ "anchor__injector_4__in": {
+  "type": "empty",
+  "loc": [
+   -0.058,
+   1.247,
+   0.726
+  ]
+ },
+ "part_purge_valve": {
+  "type": "mesh",
+  "min": [
+   0.286,
+   1.15,
+   0.626
+  ],
+  "max": [
+   0.314,
+   1.19,
+   0.668
+  ]
+ },
+ "anchor__purge_valve__in": {
+  "type": "empty",
+  "loc": [
+   0.3,
+   1.19,
+   0.64
+  ]
+ },
+ "anchor__purge_valve__out": {
+  "type": "empty",
+  "loc": [
+   0.3,
+   1.15,
+   0.64
+  ]
+ },
+ "anchor__purge_valve__conn": {
+  "type": "empty",
+  "loc": [
+   0.3,
+   1.172,
+   0.668
+  ]
+ },
+ "hose_purge_to_plenum": {
+  "type": "mesh",
+  "min": [
+   0.1889,
+   1.1093,
+   0.6013
+  ],
+  "max": [
+   0.3028,
+   1.1528,
+   0.6439
+  ]
+ },
+ "part_exhaust_manifold": {
+  "type": "mesh",
+  "min": [
+   -0.1,
+   1.52,
+   0.4
+  ],
+  "max": [
+   0.25,
+   1.622,
+   0.672
+  ]
+ },
+ "anchor__exhaust_manifold__in_1": {
+  "type": "empty",
+  "loc": [
+   0.2,
+   1.52,
+   0.645
+  ]
+ },
+ "anchor__exhaust_manifold__in_2": {
+  "type": "empty",
+  "loc": [
+   0.114,
+   1.52,
+   0.645
+  ]
+ },
+ "anchor__exhaust_manifold__in_3": {
+  "type": "empty",
+  "loc": [
+   0.028,
+   1.52,
+   0.645
+  ]
+ },
+ "anchor__exhaust_manifold__in_4": {
+  "type": "empty",
+  "loc": [
+   -0.058,
+   1.52,
+   0.645
+  ]
+ },
+ "anchor__exhaust_manifold__out": {
+  "type": "empty",
+  "loc": [
+   0.1,
+   1.59,
+   0.4
+  ]
+ },
+ "fastener_exhaust_manifold_1": {
+  "type": "mesh",
+  "min": [
+   -0.0956,
+   1.5319,
+   0.6535
+  ],
+  "max": [
+   -0.0844,
+   1.5391,
+   0.6665
+  ]
+ },
+ "fastener_exhaust_manifold_2": {
+  "type": "mesh",
+  "min": [
+   0.2344,
+   1.5319,
+   0.6535
+  ],
+  "max": [
+   0.2456,
+   1.5391,
+   0.6665
+  ]
+ },
+ "part_exhaust_heat_shield": {
+  "type": "mesh",
+  "min": [
+   -0.098,
+   1.505,
+   0.4547
+  ],
+  "max": [
+   0.235,
+   1.6415,
+   0.7175
+  ]
+ },
+ "fastener_exhaust_heat_shield_1": {
+  "type": "mesh",
+  "min": [
+   -0.0898,
+   1.5199,
+   0.6945
+  ],
+  "max": [
+   -0.0802,
+   1.526,
+   0.7055
+  ]
+ },
+ "fastener_exhaust_heat_shield_2": {
+  "type": "mesh",
+  "min": [
+   0.2172,
+   1.5199,
+   0.6945
+  ],
+  "max": [
+   0.2268,
+   1.526,
+   0.7055
+  ]
+ },
+ "part_lambda_sensor_front": {
+  "type": "mesh",
+  "min": [
+   -0.082,
+   1.5774,
+   0.387
+  ],
+  "max": [
+   0.146,
+   1.723,
+   0.7126
+  ]
+ },
+ "anchor__lambda_sensor_front__tip": {
+  "type": "empty",
+  "loc": [
+   0.1,
+   1.614,
+   0.438
+  ]
+ },
+ "anchor__lambda_sensor_front__conn": {
+  "type": "empty",
+  "loc": [
+   -0.08,
+   1.58,
+   0.71
+  ]
+ },
+ "part_downpipe": {
+  "type": "mesh",
+  "min": [
+   -0.052,
+   0.9011,
+   0.1242
+  ],
+  "max": [
+   0.1237,
+   1.6293,
+   0.405
+  ]
+ },
+ "part_catalytic_converter": {
+  "type": "mesh",
+  "min": [
+   -0.092,
+   0.42,
+   0.108
+  ],
+  "max": [
+   0.052,
+   0.915,
+   0.252
+  ]
+ },
+ "anchor__catalytic_converter__in": {
+  "type": "empty",
+  "loc": [
+   -0.02,
+   0.915,
+   0.17
+  ]
+ },
+ "anchor__catalytic_converter__out": {
+  "type": "empty",
+  "loc": [
+   -0.02,
+   0.42,
+   0.18
+  ]
+ },
+ "part_lambda_sensor_rear": {
+  "type": "mesh",
+  "min": [
+   -0.0295,
+   0.489,
+   0.2
+  ],
+  "max": [
+   -0.0105,
+   0.511,
+   0.245
+  ]
+ },
+ "anchor__lambda_sensor_rear__conn": {
+  "type": "empty",
+  "loc": [
+   -0.02,
+   0.5,
+   0.245
+  ]
+ },
+ "part_ecu": {
+  "type": "mesh",
+  "min": [
+   -0.222,
+   1.13,
+   0.645
+  ],
+  "max": [
+   -0.15,
+   1.29,
+   0.785
+  ]
+ },
+ "anchor__ecu__conn": {
+  "type": "empty",
+  "loc": [
+   -0.2,
+   1.175,
+   0.785
+  ]
+ },
+ "anchor__ecu__conn_b": {
+  "type": "empty",
+  "loc": [
+   -0.2,
+   1.245,
+   0.785
+  ]
+ },
+ "anchor__ecu__gnd": {
+  "type": "empty",
+  "loc": [
+   -0.185,
+   1.25,
+   0.7
+  ]
+ },
+ "part_engine_mount_right": {
+  "type": "mesh",
+  "min": [
+   0.405,
+   1.39,
+   0.562
+  ],
+  "max": [
+   0.565,
+   1.49,
+   0.636
+  ]
+ },
+ "part_engine_mount_left": {
+  "type": "mesh",
+  "min": [
+   -0.66,
+   1.36,
+   0.595
+  ],
+  "max": [
+   -0.48,
+   1.44,
+   0.675
+  ]
+ },
+ "part_engine_mount_front": {
+  "type": "mesh",
+  "min": [
+   -0.09,
+   1.5565,
+   0.17
+  ],
+  "max": [
+   -0.03,
+   1.77,
+   0.2556
+  ]
+ },
+ "part_engine_mount_rear": {
+  "type": "mesh",
+  "min": [
+   -0.1,
+   1.018,
+   0.168
+  ],
+  "max": [
+   -0.02,
+   1.263,
+   0.2557
+  ]
+ },
+ "part_fuel_tank": {
+  "type": "mesh",
+  "min": [
+   -0.55,
+   -1.025,
+   0.166
+  ],
+  "max": [
+   0.55,
+   -0.475,
+   0.4
+  ]
+ },
+ "anchor__fuel_tank__pump_out": {
+  "type": "empty",
+  "loc": [
+   0.3,
+   -0.72,
+   0.425
+  ]
+ },
+ "anchor__fuel_tank__vent_out": {
+  "type": "empty",
+  "loc": [
+   0.0,
+   -0.75,
+   0.4
+  ]
+ },
+ "anchor__fuel_tank__pump_conn": {
+  "type": "empty",
+  "loc": [
+   0.268,
+   -0.758,
+   0.432
+  ]
+ },
+ "anchor__fuel_tank__filler_bottom": {
+  "type": "empty",
+  "loc": [
+   0.5,
+   -0.98,
+   0.37
+  ]
+ },
+ "anchor__fuel_tank__filler_top": {
+  "type": "empty",
+  "loc": [
+   0.735,
+   -1.665,
+   0.815
+  ]
+ },
+ "anchor__fuel_tank__level": {
+  "type": "empty",
+  "loc": [
+   0.3,
+   -0.75,
+   0.25
+  ]
+ },
+ "part_fuel_pump": {
+  "type": "mesh",
+  "min": [
+   0.232,
+   -0.818,
+   0.172
+  ],
+  "max": [
+   0.368,
+   -0.682,
+   0.432
+  ]
+ },
+ "anchor__fuel_pump__in": {
+  "type": "empty",
+  "loc": [
+   0.3,
+   -0.75,
+   0.177
+  ]
+ },
+ "anchor__fuel_pump__out": {
+  "type": "empty",
+  "loc": [
+   0.3,
+   -0.72,
+   0.432
+  ]
+ },
+ "anchor__fuel_pump__conn": {
+  "type": "empty",
+  "loc": [
+   0.268,
+   -0.758,
+   0.432
+  ]
+ },
+ "part_fuel_level_sender": {
+  "type": "mesh",
+  "min": [
+   0.135,
+   -0.765,
+   0.23
+  ],
+  "max": [
+   0.26,
+   -0.735,
+   0.29
+  ]
+ },
+ "anchor__fuel_level_sender__conn": {
+  "type": "empty",
+  "loc": [
+   0.268,
+   -0.758,
+   0.432
+  ]
+ },
+ "part_fuel_pressure_regulator": {
+  "type": "mesh",
+  "min": [
+   0.314,
+   -0.791,
+   0.33
+  ],
+  "max": [
+   0.346,
+   -0.759,
+   0.398
+  ]
+ },
+ "anchor__fuel_pressure_regulator__return_to_tank": {
+  "type": "empty",
+  "loc": [
+   0.33,
+   -0.775,
+   0.33
+  ]
+ },
+ "part_fuel_filter": {
+  "type": "mesh",
+  "min": [
+   0.31,
+   -0.487,
+   0.167
+  ],
+  "max": [
+   0.39,
+   -0.348,
+   0.239
+  ]
+ },
+ "anchor__fuel_filter__in": {
+  "type": "empty",
+  "loc": [
+   0.35,
+   -0.487,
+   0.205
+  ]
+ },
+ "anchor__fuel_filter__out": {
+  "type": "empty",
+  "loc": [
+   0.35,
+   -0.348,
+   0.205
+  ]
+ },
+ "part_fuel_line_feed": {
+  "type": "mesh",
+  "min": [
+   0.042,
+   -0.721,
+   0.201
+  ],
+  "max": [
+   0.386,
+   1.2489,
+   0.7626
+  ]
+ },
+ "anchor__fuel_line_feed__underbody_mid": {
+  "type": "empty",
+  "loc": [
+   0.18,
+   0.3,
+   0.235
+  ]
+ },
+ "anchor__fuel_line_feed__bay_entry": {
+  "type": "empty",
+  "loc": [
+   0.14,
+   0.97,
+   0.32
+  ]
+ },
+ "part_evap_line": {
+  "type": "mesh",
+  "min": [
+   -0.0039,
+   -0.7509,
+   0.1734
+  ],
+  "max": [
+   0.5835,
+   1.7218,
+   0.4415
+  ]
+ },
+ "part_filler_neck": {
+  "type": "mesh",
+  "min": [
+   0.4454,
+   -1.6767,
+   0.3504
+  ],
+  "max": [
+   0.7561,
+   -0.9652,
+   0.8499
+  ]
+ },
+ "part_fuel_cap": {
+  "type": "mesh",
+  "min": [
+   0.744,
+   -1.695,
+   0.785
+  ],
+  "max": [
+   0.769,
+   -1.635,
+   0.845
+  ]
+ },
+ "part_evap_canister": {
+  "type": "mesh",
+  "min": [
+   0.528,
+   1.668,
+   0.31
+  ],
+  "max": [
+   0.632,
+   1.772,
+   0.49
+  ]
+ },
+ "anchor__evap_canister__in": {
+  "type": "empty",
+  "loc": [
+   0.58,
+   1.72,
+   0.33
+  ]
+ },
+ "anchor__evap_canister__out": {
+  "type": "empty",
+  "loc": [
+   0.565,
+   1.71,
+   0.49
+  ]
+ },
+ "anchor__evap_canister__atm": {
+  "type": "empty",
+  "loc": [
+   0.58,
+   1.72,
+   0.31
+  ]
+ },
+ "hose_canister_to_purge": {
+  "type": "mesh",
+  "min": [
+   0.2972,
+   1.186,
+   0.4034
+  ],
+  "max": [
+   0.569,
+   1.7122,
+   0.6428
+  ]
+ }
+}

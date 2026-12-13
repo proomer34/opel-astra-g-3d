@@ -1,0 +1,2276 @@
+[
+ {
+  "id": "firewall",
+  "mesh": "part_firewall",
+  "name_tr": "Torpido duvarı (ön bölme saci)",
+  "system": "body",
+  "location_tr": "Motor bölmesinin arkası, kabinle motor arasında",
+  "function_tr": "Motor bölmesini kabinden ayırır; fren servosu, kablo demeti geçişi, vites seçici kablosu ve klima boruları buradan geçer.",
+  "description_tr": "Gövde rengi (4AU) boyalı sac. Lastik geçiş tapaları ayrı modellenmiştir.",
+  "specs": [],
+  "part_numbers": [],
+  "symptoms_tr": [],
+  "history_tr": [],
+  "related": [],
+  "sources": [
+   "foto 4602",
+   "docs/02-foto-analiz-raporu.md"
+  ]
+ },
+ {
+  "id": "plenum",
+  "mesh": "part_plenum",
+  "name_tr": "Plenum (hava kutusu / ön cam altı kanal)",
+  "system": "body",
+  "location_tr": "Ön cam dibinde, torpido duvarının üstünde",
+  "function_tr": "Kabin havalandırmasına giden havayı toplar, silecek mekanizmasını barındırır, suyu yanlardan tahliye eder.",
+  "description_tr": "",
+  "specs": [],
+  "part_numbers": [],
+  "symptoms_tr": [],
+  "history_tr": [],
+  "related": [],
+  "sources": [
+   "opelbook body/exterior korob-pod-vetrovym-steklom",
+   "foto 4602"
+  ]
+ },
+ {
+  "id": "cowl_cover",
+  "mesh": "part_cowl_cover",
+  "name_tr": "Ön cam altı plastik ızgara (kaporta kapağı)",
+  "system": "body",
+  "location_tr": "Ön cam ile motor bölmesi arasında, plenumun üstünde",
+  "function_tr": "Plenumu örter, havalandırma havasını ızgaralardan alır, kaput arka kenarı fitili üzerindedir.",
+  "description_tr": "Siyah dokulu plastik; iki yanda havalandırma ızgaraları (foto 4602).",
+  "specs": [],
+  "part_numbers": [],
+  "symptoms_tr": [],
+  "history_tr": [],
+  "related": [],
+  "sources": [
+   "foto 4602",
+   "foto 4603"
+  ]
+ },
+ {
+  "id": "front_crossmember",
+  "mesh": "part_front_crossmember",
+  "name_tr": "Ön üst travers (kilit paneli)",
+  "system": "body",
+  "location_tr": "Bölmenin en önü, iki farın üstünden çamurluk uçlarına kadar",
+  "function_tr": "Radyatörü, kaput kilidini, VIN plakasını ve etiketleri taşır; farlara bağlanır.",
+  "description_tr": "Üzerinde: ortada kaput kilidi deliği ve emniyet mandalı, sağ yarıda VIN plakası ve GM uyarı etiketi, sol yarıda mavi servis etiketi (fotoğraf ters çekildiği için 'solda' görünür). Boyalı, geniş ve basık panel; kesiti ters U, uçları far gövdelerinin üstünü örter (foto 4602, 4604).",
+  "specs": [],
+  "part_numbers": [],
+  "symptoms_tr": [],
+  "history_tr": [],
+  "related": [],
+  "sources": [
+   "foto 4602",
+   "foto 4605"
+  ]
+ },
+ {
+  "id": "bonnet_lock",
+  "mesh": "part_bonnet_lock",
+  "name_tr": "Kaput kilidi",
+  "system": "body",
+  "location_tr": "Ön travers ortası, x=0",
+  "function_tr": "Kaputu kapalı tutar; kabindeki kolla çekilen tel ile açılır, emniyet mandalı elle itilerek kaput kaldırılır.",
+  "description_tr": "",
+  "specs": [],
+  "part_numbers": [],
+  "symptoms_tr": [],
+  "history_tr": [],
+  "related": [
+   "bonnet_release_cable",
+   "front_crossmember"
+  ],
+  "sources": [
+   "opelbook body/exterior detali-zamka-kapota",
+   "foto 4602"
+  ]
+ },
+ {
+  "id": "bonnet_release_cable",
+  "mesh": "part_bonnet_release_cable",
+  "name_tr": "Kaput açma teli",
+  "system": "body",
+  "location_tr": "Kaput kilidinden sol çamurluk kenarı boyunca torpido duvarına",
+  "function_tr": "Kabindeki açma kolunun hareketini kilide iletir.",
+  "description_tr": "",
+  "specs": [],
+  "part_numbers": [],
+  "symptoms_tr": [],
+  "history_tr": [],
+  "related": [],
+  "sources": [
+   "opelbook body/exterior tros-privoda-zamka-kapota"
+  ]
+ },
+ {
+  "id": "vin_plate",
+  "mesh": "part_vin_plate",
+  "name_tr": "VIN / tip plakası",
+  "system": "body",
+  "location_tr": "Ön traversin üstü, ortanın sağı",
+  "function_tr": "Aracın şasi numarası ve donanım (RPO) kodlarını taşır.",
+  "description_tr": "Okunan satırlar (ters): 45CRH4 1E35 2L3 L91 KL4 / 3202621 4AU CT3 / AJ3 C60 W2N AP0 14 / AP1 VU3 / 24361. 4AU = renk (gümüş-mavi metalik), C60 = manuel klima.",
+  "specs": [
+   {
+    "label": "VIN",
+    "value": "W0L0TGF3532202621",
+    "verified": true,
+    "source": "docs/02-foto-analiz-raporu.md §A"
+   },
+   {
+    "label": "Renk kodu",
+    "value": "4AU",
+    "verified": true,
+    "source": "foto 4605"
+   },
+   {
+    "label": "Klima RPO",
+    "value": "C60",
+    "verified": true,
+    "source": "foto 4605"
+   }
+  ],
+  "part_numbers": [],
+  "symptoms_tr": [],
+  "history_tr": [],
+  "related": [],
+  "sources": [
+   "foto 4605",
+   "docs/02-foto-analiz-raporu.md"
+  ]
+ },
+ {
+  "id": "caution_label",
+  "mesh": "part_caution_label",
+  "name_tr": "GM uyarı etiketi (fan / yağ kontrolü / klima)",
+  "system": "body",
+  "location_tr": "Ön traversin üstü, VIN plakasının yanında",
+  "function_tr": "Fanın her an çalışabileceği, yağ seviyesi kontrolü ve klima gazı uyarılarını verir.",
+  "description_tr": "Etikette: R134a = 600 g, PAG yağı; etiket no 13 119 262.",
+  "specs": [
+   {
+    "label": "Soğutucu gaz",
+    "value": "R134a, 600 g",
+    "verified": true,
+    "source": "foto 4605"
+   },
+   {
+    "label": "Etiket no",
+    "value": "13 119 262",
+    "verified": true,
+    "source": "foto 4605"
+   }
+  ],
+  "part_numbers": [],
+  "symptoms_tr": [],
+  "history_tr": [],
+  "related": [],
+  "sources": [
+   "foto 4605"
+  ]
+ },
+ {
+  "id": "service_label",
+  "mesh": "part_service_label",
+  "name_tr": "Mavi servis etiketi",
+  "system": "body",
+  "location_tr": "Ön traversin sol yarısı",
+  "function_tr": "Servis/bakım bilgisi etiketi (içerik okunamadı).",
+  "description_tr": "",
+  "specs": [],
+  "part_numbers": [],
+  "symptoms_tr": [],
+  "history_tr": [],
+  "related": [],
+  "sources": [
+   "foto 4602"
+  ]
+ },
+ {
+  "id": "inner_fender_left",
+  "mesh": "part_inner_fender_left",
+  "name_tr": "İç çamurluk ve dodik kulesi (sol)",
+  "system": "body",
+  "location_tr": "Bölmenin sol kenarı",
+  "function_tr": "Tekerlek davlumbazını kapatır, amortisör kulesini taşır, çamurluk üst flanşı kaput kenarını destekler.",
+  "description_tr": "",
+  "specs": [],
+  "part_numbers": [],
+  "symptoms_tr": [],
+  "history_tr": [],
+  "related": [],
+  "sources": [
+   "foto 4602",
+   "foto 4603",
+   "foto 4604"
+  ]
+ },
+ {
+  "id": "strut_mount_left",
+  "mesh": "part_strut_mount_left",
+  "name_tr": "Amortisör üst takozu (sol)",
+  "system": "suspension",
+  "location_tr": "Sol dodik kulesinin tepesi",
+  "function_tr": "Amortisörün üst ucunu gövdeye bağlar, titreşimi sönümler; ortadaki somun amortisör milini tutar, 3 somun takozu kuleye bağlar.",
+  "description_tr": "",
+  "specs": [
+   {
+    "label": "Bağlantı",
+    "value": "Orta mil somunu + 3 saplama",
+    "verified": false,
+    "source": "opelbook chassis/suspension stoyka-peredney-podveski (tork uydurulmadı)"
+   }
+  ],
+  "part_numbers": [],
+  "symptoms_tr": [],
+  "history_tr": [],
+  "related": [
+   "inner_fender_left"
+  ],
+  "sources": [
+   "opelbook chassis/suspension stoyka-peredney-podveski",
+   "foto 4602"
+  ]
+ },
+ {
+  "id": "chassis_leg_left",
+  "mesh": "part_chassis_leg_left",
+  "name_tr": "Ön şasi kolu (sol)",
+  "system": "body",
+  "location_tr": "Bölmenin sol alt kenarı, boyuna: torpido duvarından tampona; aks bölgesinde aks mili ve şanzıman üstünden kıvrılarak geçer",
+  "function_tr": "Ön gövdenin ana taşıyıcı kirişi; çarpışmada enerjiyi sönümler, alt travers ve tampon buna bağlanır.",
+  "description_tr": "",
+  "specs": [],
+  "part_numbers": [],
+  "symptoms_tr": [],
+  "history_tr": [],
+  "related": [],
+  "sources": [
+   "genel yapı, doğrulanmadı"
+  ]
+ },
+ {
+  "id": "inner_fender_right",
+  "mesh": "part_inner_fender_right",
+  "name_tr": "İç çamurluk ve dodik kulesi (sağ)",
+  "system": "body",
+  "location_tr": "Bölmenin sağ kenarı",
+  "function_tr": "Tekerlek davlumbazını kapatır, amortisör kulesini taşır, çamurluk üst flanşı kaput kenarını destekler.",
+  "description_tr": "",
+  "specs": [],
+  "part_numbers": [],
+  "symptoms_tr": [],
+  "history_tr": [],
+  "related": [],
+  "sources": [
+   "foto 4602",
+   "foto 4603",
+   "foto 4604"
+  ]
+ },
+ {
+  "id": "strut_mount_right",
+  "mesh": "part_strut_mount_right",
+  "name_tr": "Amortisör üst takozu (sağ)",
+  "system": "suspension",
+  "location_tr": "Sağ dodik kulesinin tepesi",
+  "function_tr": "Amortisörün üst ucunu gövdeye bağlar, titreşimi sönümler; ortadaki somun amortisör milini tutar, 3 somun takozu kuleye bağlar.",
+  "description_tr": "",
+  "specs": [
+   {
+    "label": "Bağlantı",
+    "value": "Orta mil somunu + 3 saplama",
+    "verified": false,
+    "source": "opelbook chassis/suspension stoyka-peredney-podveski (tork uydurulmadı)"
+   }
+  ],
+  "part_numbers": [],
+  "symptoms_tr": [],
+  "history_tr": [],
+  "related": [
+   "inner_fender_right"
+  ],
+  "sources": [
+   "opelbook chassis/suspension stoyka-peredney-podveski",
+   "foto 4602"
+  ]
+ },
+ {
+  "id": "chassis_leg_right",
+  "mesh": "part_chassis_leg_right",
+  "name_tr": "Ön şasi kolu (sağ)",
+  "system": "body",
+  "location_tr": "Bölmenin sağ alt kenarı, boyuna: torpido duvarından tampona; aks bölgesinde aks mili ve şanzıman üstünden kıvrılarak geçer",
+  "function_tr": "Ön gövdenin ana taşıyıcı kirişi; çarpışmada enerjiyi sönümler, alt travers ve tampon buna bağlanır.",
+  "description_tr": "",
+  "specs": [],
+  "part_numbers": [],
+  "symptoms_tr": [],
+  "history_tr": [],
+  "related": [],
+  "sources": [
+   "genel yapı, doğrulanmadı"
+  ]
+ },
+ {
+  "id": "battery",
+  "mesh": "part_battery",
+  "name_tr": "Akü (ENERGY plus)",
+  "system": "electrical",
+  "location_tr": "Motor bölmesi sol ön; uzun kenarı aracın boyuna, kutuplar dış (sol) kenarda",
+  "function_tr": "Marş için akım verir, motor dururken tüm tüketicileri besler; alternatör çalışırken şarj olur.",
+  "description_tr": "Marka ENERGY plus (yedek/sonradan takılmış). Artı kutup arkada, eksi kutup önde. Üstünde kâğıt bir etiket var.",
+  "specs": [
+   {
+    "label": "Kapasite",
+    "value": "bilinmiyor (kullanıcı: yeni, önemli değil)",
+    "verified": false,
+    "source": "kullanıcı"
+   },
+   {
+    "label": "Gerilim",
+    "value": "12 V",
+    "verified": true,
+    "source": "opelbook power/starter batareya"
+   },
+   {
+    "label": "Kasa ölçüsü (model)",
+    "value": "≈242×175×190 mm (L2 sınıfı varsayımı)",
+    "verified": false,
+    "source": "docs/05 §5"
+   }
+  ],
+  "part_numbers": [],
+  "symptoms_tr": [
+   "Marş yavaş dönüyor",
+   "Kutup başlarında beyaz oksit",
+   "Sabah çalışmıyor"
+  ],
+  "history_tr": [
+   "Belgelerde akü değişimi yok; şu anki ENERGY plus sonradan takılmış (foto 4602)",
+   "Kullanıcı: akü yeni"
+  ],
+  "related": [
+   "battery_terminal_pos",
+   "battery_terminal_neg",
+   "fuse_box_engine",
+   "battery_tray"
+  ],
+  "sources": [
+   "foto 4602",
+   "foto 4604",
+   "docs/02-foto-analiz-raporu.md",
+   "opelbook power/starter batareya-snyatie-i-ustanovka",
+   "opelbook img astra_0739"
+  ]
+ },
+ {
+  "id": "battery_tray",
+  "mesh": "part_battery_tray",
+  "name_tr": "Akü tablası",
+  "system": "electrical",
+  "location_tr": "Akünün altında, sol şasi kolunun üstünde",
+  "function_tr": "Aküyü taşır; iki cıvatayla sol şasi koluna bağlanır. Akü alt kenardan bir kelepçeyle tutulur.",
+  "description_tr": "",
+  "specs": [],
+  "part_numbers": [],
+  "symptoms_tr": [],
+  "history_tr": [],
+  "related": [
+   "battery"
+  ],
+  "sources": [
+   "foto 4604",
+   "opelbook power/starter batareya-snyatie-i-ustanovka"
+  ]
+ },
+ {
+  "id": "battery_terminal_pos",
+  "mesh": "part_battery_terminal_pos",
+  "name_tr": "Akü artı kutup başı (+)",
+  "system": "electrical",
+  "location_tr": "Akünün arka-dış köşesi",
+  "function_tr": "Artı kabloyu aküye bağlar: bir kol sigorta kutusuna (Ef sigortaları), diğeri marş motoru ve alternatöre gider.",
+  "description_tr": "Kablo siyah; pabuçtan çıkan kısımda kısa kırmızı makaron var (foto 4602, 4604).",
+  "specs": [
+   {
+    "label": "Söküm sırası",
+    "value": "Önce eksi, sonra artı sökülür; takarken önce artı",
+    "verified": true,
+    "source": "opelbook power/starter batareya-snyatie-i-ustanovka"
+   }
+  ],
+  "part_numbers": [],
+  "symptoms_tr": [],
+  "history_tr": [],
+  "related": [
+   "battery",
+   "fuse_box_engine"
+  ],
+  "sources": [
+   "foto 4602",
+   "opelbook electrics/astra shema-2"
+  ]
+ },
+ {
+  "id": "battery_terminal_neg",
+  "mesh": "part_battery_terminal_neg",
+  "name_tr": "Akü eksi kutup başı (−)",
+  "system": "electrical",
+  "location_tr": "Akünün ön-dış köşesi",
+  "function_tr": "Eksi kabloyu aküye bağlar: gövde şasisine ve şanzıman/motor şasi noktasına (E1) gider.",
+  "description_tr": "",
+  "specs": [],
+  "part_numbers": [],
+  "symptoms_tr": [],
+  "history_tr": [],
+  "related": [
+   "battery"
+  ],
+  "sources": [
+   "foto 4604",
+   "opelbook electrics/astra shema-2"
+  ]
+ },
+ {
+  "id": "fuse_box_engine",
+  "mesh": "part_fuse_box_engine",
+  "name_tr": "Motor bölmesi ana sigorta kutusu (maxi sigortalar)",
+  "system": "electrical",
+  "location_tr": "Sol arka, sol dodik kulesinin yanında, röle kutusunun dışında",
+  "function_tr": "Aküden gelen ana akımı yüksek amperli (maxi) sigortalarla dağıtır: kontak anahtarı, kabin sigorta kutusu, ABS, fan, motor yönetimi, direksiyon pompası.",
+  "description_tr": "8 maxi sigorta (F1–F8; docs/06 F9'u da sayar, F9 boş yuva olarak işaretli), çıkarılabilir kapak. Konum fotoğraf + opelbook çizimi (astra_0648) ile eşleştirildi; hangi kutunun hangisi olduğu doğrulanmadı.",
+  "specs": [
+   {
+    "label": "Yuva sayısı",
+    "value": "8",
+    "verified": true,
+    "source": "opelbook electrics/device predohraniteli-i-rele"
+   }
+  ],
+  "part_numbers": [],
+  "symptoms_tr": [],
+  "history_tr": [],
+  "related": [
+   "battery",
+   "relay_box",
+   "fuse_f1",
+   "fuse_f2",
+   "fuse_f3",
+   "fuse_f4",
+   "fuse_f5",
+   "fuse_f6",
+   "fuse_f7",
+   "fuse_f8"
+  ],
+  "sources": [
+   "opelbook electrics/device predohraniteli-i-rele-obschie-svedeniya",
+   "opelbook electrics/astra shema-2",
+   "fuseandrelay.com/opel/astra-g.html",
+   "foto 4602",
+   "foto 4604"
+  ]
+ },
+ {
+  "id": "fuse_box_engine_lid",
+  "mesh": "part_fuse_box_engine_lid",
+  "name_tr": "Ana sigorta kutusu kapağı",
+  "system": "electrical",
+  "location_tr": "Sigorta kutusunun üstü",
+  "function_tr": "Sigortaları sudan ve tozdan korur; iki yan mandalla açılır.",
+  "description_tr": "",
+  "specs": [],
+  "part_numbers": [],
+  "symptoms_tr": [],
+  "history_tr": [],
+  "related": [],
+  "sources": []
+ },
+ {
+  "id": "relay_box",
+  "mesh": "part_relay_box",
+  "name_tr": "Motor bölmesi röle kutusu",
+  "system": "electrical",
+  "location_tr": "Sol arka, fren hidroliği haznesi ile sigorta kutusu arasında",
+  "function_tr": "Fan, yakıt pompası gibi yüksek akımlı devrelerin rölelerini taşır.",
+  "description_tr": "Kapağında 6 kare röle izi var (foto 4604). Hangi yuvada röle olduğu doğrulanmadı.",
+  "specs": [],
+  "part_numbers": [],
+  "symptoms_tr": [],
+  "history_tr": [],
+  "related": [
+   "fuse_box_engine",
+   "relay_pos2",
+   "relay_fuel_pump_relay",
+   "relay_pos6"
+  ],
+  "sources": [
+   "foto 4604",
+   "opelbook img astra_0647",
+   "fuseandrelay.com/opel/astra-g.html"
+  ]
+ },
+ {
+  "id": "relay_box_lid",
+  "mesh": "part_relay_box_lid",
+  "name_tr": "Röle kutusu kapağı",
+  "system": "electrical",
+  "location_tr": "Röle kutusunun üstü",
+  "function_tr": "Röleleri korur; üstünde röle yerleşim kabartması var.",
+  "description_tr": "",
+  "specs": [],
+  "part_numbers": [],
+  "symptoms_tr": [],
+  "history_tr": [],
+  "related": [],
+  "sources": [
+   "foto 4604"
+  ]
+ },
+ {
+  "id": "relay_pos2",
+  "mesh": "part_relay_pos2",
+  "name_tr": "Röle yuva 2: soğutma fanı rölesi",
+  "system": "electrical",
+  "location_tr": "Röle kutusu",
+  "function_tr": "Fan motorunu (1. kademe) çalıştırır.",
+  "description_tr": "",
+  "specs": [
+   {
+    "label": "Görev",
+    "value": "Fan motoru rölesi",
+    "verified": false,
+    "source": "fuseandrelay.com (Tip 1)"
+   }
+  ],
+  "part_numbers": [],
+  "symptoms_tr": [],
+  "history_tr": [],
+  "related": [
+   "cooling_fan"
+  ],
+  "sources": []
+ },
+ {
+  "id": "relay_fuel_pump_relay",
+  "mesh": "part_relay_fuel_pump_relay",
+  "name_tr": "Röle yuva 3: yakıt pompası rölesi",
+  "system": "electrical",
+  "location_tr": "Röle kutusu",
+  "function_tr": "Yakıt pompasını ECU komutuyla besler.",
+  "description_tr": "",
+  "specs": [
+   {
+    "label": "Görev",
+    "value": "Yakıt pompası rölesi (Z22SE/Z20LET hariç)",
+    "verified": false,
+    "source": "fuseandrelay.com (Tip 1)"
+   }
+  ],
+  "part_numbers": [],
+  "symptoms_tr": [],
+  "history_tr": [],
+  "related": [],
+  "sources": []
+ },
+ {
+  "id": "relay_pos6",
+  "mesh": "part_relay_pos6",
+  "name_tr": "Röle yuva 6: soğutma fanı rölesi (2)",
+  "system": "electrical",
+  "location_tr": "Röle kutusu",
+  "function_tr": "Fanı 2. kademede (klima/yüksek sıcaklık) çalıştırır.",
+  "description_tr": "",
+  "specs": [
+   {
+    "label": "Görev",
+    "value": "Fan motoru rölesi",
+    "verified": false,
+    "source": "fuseandrelay.com (Tip 1)"
+   }
+  ],
+  "part_numbers": [],
+  "symptoms_tr": [],
+  "history_tr": [],
+  "related": [
+   "cooling_fan"
+  ],
+  "sources": []
+ },
+ {
+  "id": "junction_box_front",
+  "mesh": "part_junction_box_front",
+  "name_tr": "Akü önündeki küçük siyah kutu",
+  "system": "electrical",
+  "location_tr": "Akünün ön-dış köşesinin altında",
+  "function_tr": "Büyük olasılıkla ön aydınlatma / ön kablo demeti bağlantı (konnektör) kutusu.",
+  "description_tr": "Fotoğrafta (4604) körüklü kablo demeti giriyor; kimliği kaynakla doğrulanmadı.",
+  "specs": [],
+  "part_numbers": [],
+  "symptoms_tr": [],
+  "history_tr": [],
+  "related": [],
+  "sources": [
+   "foto 4604"
+  ]
+ },
+ {
+  "id": "cooling_fan",
+  "mesh": "part_cooling_fan",
+  "name_tr": "Radyatör soğutma fanı ve motoru",
+  "system": "cooling",
+  "location_tr": "Radyatörün arkası, davlumbaz içinde",
+  "function_tr": "Araç yavaşken ya da klima açıkken radyatörden hava çeker; termik şalter/ECU ve röle ile kademeli çalışır.",
+  "description_tr": "Döner kanat nesnesi: rotor_cooling_fan (pivot = fan ekseni, Y). Ön resistör 2. kademe için.",
+  "specs": [
+   {
+    "label": "Sigorta",
+    "value": "Ef8 40 A (klimalı benzinli) / Ef4 20 A",
+    "verified": false,
+    "source": "fuseandrelay.com"
+   }
+  ],
+  "part_numbers": [],
+  "symptoms_tr": [
+   "Trafikte hararet",
+   "Klima rölantide soğutmuyor"
+  ],
+  "history_tr": [],
+  "related": [
+   "relay_pos2",
+   "relay_pos6",
+   "fan_shroud",
+   "fan_resistor",
+   "radiator"
+  ],
+  "sources": [
+   "opelbook power/cooling ventilyator-proverka-snyatie-i-ustanovka",
+   "foto 4605"
+  ]
+ },
+ {
+  "id": "fan_shroud",
+  "mesh": "part_fan_shroud",
+  "name_tr": "Fan davlumbazı",
+  "system": "cooling",
+  "location_tr": "Radyatörün arka yüzü",
+  "function_tr": "Fanın havayı tüm radyatör yüzeyinden çekmesini sağlar.",
+  "description_tr": "",
+  "specs": [],
+  "part_numbers": [],
+  "symptoms_tr": [],
+  "history_tr": [],
+  "related": [],
+  "sources": [
+   "foto 4605"
+  ]
+ },
+ {
+  "id": "fan_resistor",
+  "mesh": "part_fan_resistor",
+  "name_tr": "Fan ön direnci",
+  "system": "cooling",
+  "location_tr": "Fan davlumbazı üstü sağ",
+  "function_tr": "Fanın düşük kademede yavaş dönmesi için akımı sınırlar.",
+  "description_tr": "",
+  "specs": [],
+  "part_numbers": [],
+  "symptoms_tr": [],
+  "history_tr": [],
+  "related": [],
+  "sources": [
+   "genel Astra G klimalı yapı, doğrulanmadı"
+  ]
+ },
+ {
+  "id": "fan_control_unit",
+  "mesh": "part_fan_control_unit",
+  "name_tr": "Fan kontrol ünitesi",
+  "system": "cooling",
+  "location_tr": "Sol ön, tamponun arkası",
+  "function_tr": "Klimalı modelde ECU isteğine göre fanı düşük/yüksek hızda sürer.",
+  "description_tr": "Konum docs/06'dan; görünür değil, doğrulanmadı.",
+  "specs": [
+   {
+    "label": "Besleme",
+    "value": "F8 40 A",
+    "verified": false,
+    "source": "docs/06-sistemler.md"
+   }
+  ],
+  "part_numbers": [],
+  "symptoms_tr": [],
+  "history_tr": [],
+  "related": [
+   "cooling_fan",
+   "fuse_f8"
+  ],
+  "sources": [
+   "docs/06-sistemler.md"
+  ]
+ },
+ {
+  "id": "power_steering_pump",
+  "mesh": "part_power_steering_pump",
+  "name_tr": "Elektro-hidrolik direksiyon pompası",
+  "system": "steering",
+  "location_tr": "Alt traverste (subframe), direksiyon kutusunun arkasında, sol körüğün yanında",
+  "function_tr": "Direksiyon kutusuna hidrolik basınç verir; elektrik motoruyla çalışır, motor devrinden bağımsızdır.",
+  "description_tr": "opelbook: pompa direksiyon kutusuna yerleşik, ayrılmaz bir ünite oluşturur (chassis/suspension obschie-svedeniya); direksiyon kutusu sökülürken pompa kutudan besleme deposu ve borularıyla birlikte ayrılır (chassis/steering rulevoy-mehanizm, madde 7); pompa, braketi ve deposuyla birlikte sökülür, önce alt travers (subframe) indirilir (elektronasos); şekil 21.8'de pompa bağlantı cıvatası kremayer körüğünün yanında. 2000 öncesi 2 pinli, sonra 3 pinli soket. Taraf (sol/pinyon tarafı) ve ölçüler doğrulanmadı.",
+  "specs": [
+   {
+    "label": "Sigorta",
+    "value": "F7 80 A",
+    "verified": false,
+    "source": "fuseandrelay.com"
+   },
+   {
+    "label": "Soket",
+    "value": "3 pin (2000 sonrası)",
+    "verified": false,
+    "source": "opelbook chassis/steering elektronasos-gidrousilitelya"
+   }
+  ],
+  "part_numbers": [],
+  "symptoms_tr": [],
+  "history_tr": [],
+  "related": [
+   "fuse_f7"
+  ],
+  "sources": [
+   "opelbook chassis/steering elektronasos-gidrousilitelya-snyatie-i-ustanovka",
+   "opelbook chassis/steering rulevoy-mehanizm-snyatie-i-ustanovka",
+   "opelbook chassis/suspension obschie-svedeniya",
+   "opelbook img astra_1402"
+  ]
+ },
+ {
+  "id": "horn",
+  "mesh": "part_horn",
+  "name_tr": "Korna",
+  "system": "electrical",
+  "location_tr": "Ön tamponun arkası, sağ alt",
+  "function_tr": "Sesli uyarı verir.",
+  "description_tr": "",
+  "specs": [
+   {
+    "label": "Konum",
+    "value": "Ön alt sağ (alttan görünüş öğe 12)",
+    "verified": true,
+    "source": "opelbook img astra_0740"
+   }
+  ],
+  "part_numbers": [],
+  "symptoms_tr": [],
+  "history_tr": [],
+  "related": [],
+  "sources": [
+   "opelbook electrics/device zvukovoy-signal",
+   "opelbook img astra_0740"
+  ]
+ },
+ {
+  "id": "washer_pump",
+  "mesh": "part_washer_pump",
+  "name_tr": "Cam suyu pompası",
+  "system": "electrical",
+  "location_tr": "Cam suyu deposunun alt iç yüzü (sol ön, tamponun arkası)",
+  "function_tr": "Silecek kolu çekilince ön cama (ve ters dönüşte arka cama) yıkama suyu basar.",
+  "description_tr": "İki çıkışlı: ön cam ve arka cam (Caravan). Tek pompanın iki yönlü çalıştığı varsayıldı, doğrulanmadı.",
+  "specs": [],
+  "part_numbers": [],
+  "symptoms_tr": [],
+  "history_tr": [],
+  "related": [
+   "washer_reservoir"
+  ],
+  "sources": [
+   "opelbook electrics/device detali-stekloomyvateley",
+   "opelbook img astra_0740"
+  ]
+ },
+ {
+  "id": "fuse_f1",
+  "mesh": "part_fuse_f1",
+  "name_tr": "Maxi sigorta F1 (60 A)",
+  "system": "electrical",
+  "location_tr": "Motor bölmesi ana sigorta kutusu",
+  "function_tr": "Koruduğu devre: Kontak anahtarı.",
+  "description_tr": "",
+  "specs": [
+   {
+    "label": "Akım",
+    "value": "60 A",
+    "verified": false,
+    "source": "fuseandrelay.com/opel/astra-g.html"
+   },
+   {
+    "label": "Tip",
+    "value": "Maxi bıçak sigorta",
+    "verified": false,
+    "source": "opelbook img astra_0648"
+   }
+  ],
+  "part_numbers": [],
+  "symptoms_tr": [],
+  "history_tr": [],
+  "related": [
+   "fuse_box_engine"
+  ],
+  "sources": [
+   "fuseandrelay.com/opel/astra-g.html",
+   "opelbook electrics/astra shema-2 (F1)"
+  ]
+ },
+ {
+  "id": "fuse_f2",
+  "mesh": "part_fuse_f2",
+  "name_tr": "Maxi sigorta F2 (60 A)",
+  "system": "electrical",
+  "location_tr": "Motor bölmesi ana sigorta kutusu",
+  "function_tr": "Koruduğu devre: Kabin sigorta/röle kutusu: gösterge, kısa far, gündüz farı, immobilizer, motor yönetimi.",
+  "description_tr": "",
+  "specs": [
+   {
+    "label": "Akım",
+    "value": "60 A",
+    "verified": false,
+    "source": "fuseandrelay.com/opel/astra-g.html"
+   },
+   {
+    "label": "Tip",
+    "value": "Maxi bıçak sigorta",
+    "verified": false,
+    "source": "opelbook img astra_0648"
+   }
+  ],
+  "part_numbers": [],
+  "symptoms_tr": [],
+  "history_tr": [],
+  "related": [
+   "fuse_box_engine"
+  ],
+  "sources": [
+   "fuseandrelay.com/opel/astra-g.html",
+   "opelbook electrics/astra shema-2 (F1)"
+  ]
+ },
+ {
+  "id": "fuse_f3",
+  "mesh": "part_fuse_f3",
+  "name_tr": "Maxi sigorta F3 (60 A)",
+  "system": "electrical",
+  "location_tr": "Motor bölmesi ana sigorta kutusu",
+  "function_tr": "Koruduğu devre: Elektrikli tüketicilerin çoğu (kabin sigorta kutusu).",
+  "description_tr": "",
+  "specs": [
+   {
+    "label": "Akım",
+    "value": "60 A",
+    "verified": false,
+    "source": "fuseandrelay.com/opel/astra-g.html"
+   },
+   {
+    "label": "Tip",
+    "value": "Maxi bıçak sigorta",
+    "verified": false,
+    "source": "opelbook img astra_0648"
+   }
+  ],
+  "part_numbers": [],
+  "symptoms_tr": [],
+  "history_tr": [],
+  "related": [
+   "fuse_box_engine"
+  ],
+  "sources": [
+   "fuseandrelay.com/opel/astra-g.html",
+   "opelbook electrics/astra shema-2 (F1)"
+  ]
+ },
+ {
+  "id": "fuse_f4",
+  "mesh": "part_fuse_f4",
+  "name_tr": "Maxi sigorta F4 (20 A)",
+  "system": "electrical",
+  "location_tr": "Motor bölmesi ana sigorta kutusu",
+  "function_tr": "Koruduğu devre: Soğutma fanı (X12XE klimasız). docs/06 bu sigortayı farklı veriyor (F4 40 A klimasız fan / F6 20 A yakıt pompası rölesi); kaynaklar çelişkili.",
+  "description_tr": "",
+  "specs": [
+   {
+    "label": "Akım",
+    "value": "20 A",
+    "verified": false,
+    "source": "fuseandrelay.com/opel/astra-g.html"
+   },
+   {
+    "label": "Tip",
+    "value": "Maxi bıçak sigorta",
+    "verified": false,
+    "source": "opelbook img astra_0648"
+   }
+  ],
+  "part_numbers": [],
+  "symptoms_tr": [],
+  "history_tr": [],
+  "related": [
+   "fuse_box_engine"
+  ],
+  "sources": [
+   "fuseandrelay.com/opel/astra-g.html",
+   "opelbook electrics/astra shema-2 (F1)"
+  ]
+ },
+ {
+  "id": "fuse_f5",
+  "mesh": "part_fuse_f5",
+  "name_tr": "Maxi sigorta F5 (60 A)",
+  "system": "electrical",
+  "location_tr": "Motor bölmesi ana sigorta kutusu",
+  "function_tr": "Koruduğu devre: ABS.",
+  "description_tr": "",
+  "specs": [
+   {
+    "label": "Akım",
+    "value": "60 A",
+    "verified": false,
+    "source": "fuseandrelay.com/opel/astra-g.html"
+   },
+   {
+    "label": "Tip",
+    "value": "Maxi bıçak sigorta",
+    "verified": false,
+    "source": "opelbook img astra_0648"
+   }
+  ],
+  "part_numbers": [],
+  "symptoms_tr": [],
+  "history_tr": [],
+  "related": [
+   "fuse_box_engine"
+  ],
+  "sources": [
+   "fuseandrelay.com/opel/astra-g.html",
+   "opelbook electrics/astra shema-2 (F1)"
+  ]
+ },
+ {
+  "id": "fuse_f6",
+  "mesh": "part_fuse_f6",
+  "name_tr": "Maxi sigorta F6 (30 A)",
+  "system": "electrical",
+  "location_tr": "Motor bölmesi ana sigorta kutusu",
+  "function_tr": "Koruduğu devre: Motor yönetimi. docs/06 bu sigortayı farklı veriyor (F4 40 A klimasız fan / F6 20 A yakıt pompası rölesi); kaynaklar çelişkili.",
+  "description_tr": "",
+  "specs": [
+   {
+    "label": "Akım",
+    "value": "30 A",
+    "verified": false,
+    "source": "fuseandrelay.com/opel/astra-g.html"
+   },
+   {
+    "label": "Tip",
+    "value": "Maxi bıçak sigorta",
+    "verified": false,
+    "source": "opelbook img astra_0648"
+   }
+  ],
+  "part_numbers": [],
+  "symptoms_tr": [],
+  "history_tr": [],
+  "related": [
+   "fuse_box_engine"
+  ],
+  "sources": [
+   "fuseandrelay.com/opel/astra-g.html",
+   "opelbook electrics/astra shema-2 (F1)"
+  ]
+ },
+ {
+  "id": "fuse_f7",
+  "mesh": "part_fuse_f7",
+  "name_tr": "Maxi sigorta F7 (80 A)",
+  "system": "electrical",
+  "location_tr": "Motor bölmesi ana sigorta kutusu",
+  "function_tr": "Koruduğu devre: Elektro-hidrolik direksiyon pompası.",
+  "description_tr": "",
+  "specs": [
+   {
+    "label": "Akım",
+    "value": "80 A",
+    "verified": false,
+    "source": "fuseandrelay.com/opel/astra-g.html"
+   },
+   {
+    "label": "Tip",
+    "value": "Maxi bıçak sigorta",
+    "verified": false,
+    "source": "opelbook img astra_0648"
+   }
+  ],
+  "part_numbers": [],
+  "symptoms_tr": [],
+  "history_tr": [],
+  "related": [
+   "fuse_box_engine"
+  ],
+  "sources": [
+   "fuseandrelay.com/opel/astra-g.html",
+   "opelbook electrics/astra shema-2 (F1)"
+  ]
+ },
+ {
+  "id": "fuse_f8",
+  "mesh": "part_fuse_f8",
+  "name_tr": "Maxi sigorta F8 (40 A)",
+  "system": "electrical",
+  "location_tr": "Motor bölmesi ana sigorta kutusu",
+  "function_tr": "Koruduğu devre: Soğutma fanı (benzinli, klimalı).",
+  "description_tr": "",
+  "specs": [
+   {
+    "label": "Akım",
+    "value": "40 A",
+    "verified": false,
+    "source": "fuseandrelay.com/opel/astra-g.html"
+   },
+   {
+    "label": "Tip",
+    "value": "Maxi bıçak sigorta",
+    "verified": false,
+    "source": "opelbook img astra_0648"
+   }
+  ],
+  "part_numbers": [],
+  "symptoms_tr": [],
+  "history_tr": [],
+  "related": [
+   "fuse_box_engine"
+  ],
+  "sources": [
+   "fuseandrelay.com/opel/astra-g.html",
+   "opelbook electrics/astra shema-2 (F1)"
+  ]
+ },
+ {
+  "id": "radiator",
+  "mesh": "part_radiator",
+  "name_tr": "Radyatör (ATF soğutuculu)",
+  "system": "cooling",
+  "location_tr": "Ön traversin altında, kondenserin arkasında",
+  "function_tr": "Motor soğutma sıvısının ısısını havaya verir; sol tankındaki ayrı soğutucu otomatik şanzıman yağını (ATF) soğutur.",
+  "description_tr": "Giriş sağ üst (üst hortum Ajan B1'in: GM 24 413 975, TEKLAS — foto 4605), çıkış sağ alt (devirdaim pompasına), sol üstte hava alma nipeli, sol tankta ATF soğutucu bağlantıları.",
+  "specs": [
+   {
+    "label": "ATF soğutucu",
+    "value": "Var (otomatik şanzımanlı modeller)",
+    "verified": true,
+    "source": "opelbook power/cooling radiator-snyatie-i-ustanovka adım 8"
+   }
+  ],
+  "part_numbers": [],
+  "symptoms_tr": [],
+  "history_tr": [],
+  "related": [
+   "upper_radiator_hose",
+   "radiator_hose_lower",
+   "coolant_tank",
+   "cooling_fan",
+   "transmission"
+  ],
+  "sources": [
+   "opelbook power/cooling radiator-snyatie-i-ustanovka",
+   "foto 4602"
+  ]
+ },
+ {
+  "id": "radiator_hose_lower",
+  "mesh": "part_radiator_hose_lower",
+  "name_tr": "Radyatör alt hortumu",
+  "system": "cooling",
+  "location_tr": "Radyatörün sol alt çıkışından motora",
+  "function_tr": "Soğumuş sıvıyı devirdaim pompası emişine geri götürür.",
+  "description_tr": "Radyatör sağ alt çıkışından devirdaim pompası girişine (Ajan B1 water_pump__in). Güzergâh yaklaşık.",
+  "specs": [],
+  "part_numbers": [],
+  "symptoms_tr": [],
+  "history_tr": [],
+  "related": [],
+  "sources": [
+   "opelbook power/cooling radiator-snyatie-i-ustanovka"
+  ]
+ },
+ {
+  "id": "coolant_tank",
+  "mesh": "part_coolant_tank",
+  "name_tr": "Antifriz genleşme kabı",
+  "system": "cooling",
+  "location_tr": "Sol ön, akünün dışında (çamurluk tarafı), dodik kulesinin önünde",
+  "function_tr": "Soğutma sistemindeki ısıl genleşmeyi karşılar, havayı ayırır, seviye kontrolü yapılır.",
+  "description_tr": "Yarı saydam; üstüne elle '-38°C 4/10' yazılmış. Seviye MIN-MAX arasında görülüyor.",
+  "specs": [
+   {
+    "label": "Seviye",
+    "value": "Soğukken MIN ile MAX arası",
+    "verified": true,
+    "source": "opelbook main/care proverka-urovnya-ohlazhdayuschey-zhidkosti"
+   }
+  ],
+  "part_numbers": [],
+  "symptoms_tr": [],
+  "history_tr": [
+   "Kabın üstüne elle '-38°C 4/10' notu yazılmış (antifriz ölçümü, foto 4604)"
+  ],
+  "related": [
+   "coolant_tank_cap",
+   "radiator"
+  ],
+  "sources": [
+   "foto 4602",
+   "foto 4604",
+   "docs/02-foto-analiz-raporu.md"
+  ]
+ },
+ {
+  "id": "coolant_tank_cap",
+  "mesh": "part_coolant_tank_cap",
+  "name_tr": "Genleşme kabı kapağı (sarı)",
+  "system": "cooling",
+  "location_tr": "Genleşme kabının arka üstü",
+  "function_tr": "Sistemi basınçlı tutar (basınç valfli). Motor sıcakken açılmaz.",
+  "description_tr": "",
+  "specs": [],
+  "part_numbers": [],
+  "symptoms_tr": [],
+  "history_tr": [],
+  "related": [],
+  "sources": [
+   "foto 4604"
+  ]
+ },
+ {
+  "id": "ac_condenser",
+  "mesh": "part_ac_condenser",
+  "name_tr": "Klima kondenseri",
+  "system": "hvac",
+  "location_tr": "Radyatörün önü",
+  "function_tr": "Kompresörden gelen sıcak gaz halindeki R134a'yı yoğuşturur.",
+  "description_tr": "",
+  "specs": [
+   {
+    "label": "Gaz",
+    "value": "R134a 600 g",
+    "verified": true,
+    "source": "foto 4605 etiket"
+   }
+  ],
+  "part_numbers": [],
+  "symptoms_tr": [],
+  "history_tr": [],
+  "related": [],
+  "sources": [
+   "foto 4605",
+   "opelbook power/cooling sistema-kondicionirovaniya"
+  ]
+ },
+ {
+  "id": "ac_receiver_drier",
+  "mesh": "part_ac_receiver_drier",
+  "name_tr": "Klima kurutucu (filtre-kurutucu)",
+  "system": "hvac",
+  "location_tr": "Kondenserin sağ yanı",
+  "function_tr": "Soğutucudaki nemi tutar, sıvı hattını filtreler.",
+  "description_tr": "Konumu doğrulanmadı.",
+  "specs": [],
+  "part_numbers": [],
+  "symptoms_tr": [],
+  "history_tr": [],
+  "related": [],
+  "sources": [
+   "opelbook power/cooling sistema-kondicionirovaniya"
+  ]
+ },
+ {
+  "id": "washer_reservoir",
+  "mesh": "part_washer_reservoir",
+  "name_tr": "Cam suyu deposu ve dolum boynu",
+  "system": "body",
+  "location_tr": "Sol ön köşe; dolum boynu genleşme kabının önünde, depo tamponun arkasında aşağıda",
+  "function_tr": "Ön ve arka cam yıkama suyunu depolar.",
+  "description_tr": "",
+  "specs": [],
+  "part_numbers": [],
+  "symptoms_tr": [],
+  "history_tr": [],
+  "related": [],
+  "sources": [
+   "foto 4604",
+   "docs/02-foto-analiz-raporu.md",
+   "opelbook main/care proverka-urovnya-zhidkosti-v-bachke-stekloomyvatelya",
+   "opelbook img astra_0740"
+  ]
+ },
+ {
+  "id": "washer_cap",
+  "mesh": "part_washer_cap",
+  "name_tr": "Cam suyu kapağı (sarı)",
+  "system": "body",
+  "location_tr": "Sol ön köşe",
+  "function_tr": "Dolum boynunu kapatır.",
+  "description_tr": "",
+  "specs": [],
+  "part_numbers": [],
+  "symptoms_tr": [],
+  "history_tr": [],
+  "related": [],
+  "sources": [
+   "foto 4604"
+  ]
+ },
+ {
+  "id": "brake_servo",
+  "mesh": "part_brake_servo",
+  "name_tr": "Fren servosu (vakum takviyesi)",
+  "system": "brakes",
+  "location_tr": "Sol arka, torpido duvarına bağlı, ana merkezin arkasında",
+  "function_tr": "Emme manifoldu vakumuyla pedal kuvvetini artırır.",
+  "description_tr": "",
+  "specs": [],
+  "part_numbers": [],
+  "symptoms_tr": [],
+  "history_tr": [],
+  "related": [
+   "brake_vacuum_hose",
+   "brake_master_cylinder"
+  ],
+  "sources": [
+   "opelbook chassis/brake vakuumnyy-usilitel-tormozov"
+  ]
+ },
+ {
+  "id": "brake_vacuum_hose",
+  "mesh": "part_brake_vacuum_hose",
+  "name_tr": "Servo vakum hortumu ve çek valf",
+  "system": "brakes",
+  "location_tr": "Servodan emme manifolduna",
+  "function_tr": "Servoya vakum taşır; çek valf vakumun geri kaçmasını önler.",
+  "description_tr": "",
+  "specs": [],
+  "part_numbers": [],
+  "symptoms_tr": [],
+  "history_tr": [],
+  "related": [
+   "brake_servo"
+  ],
+  "sources": [
+   "opelbook chassis/brake obratnyy-klapan-vakuumnogo-usilitelya"
+  ]
+ },
+ {
+  "id": "brake_master_cylinder",
+  "mesh": "part_brake_master_cylinder",
+  "name_tr": "Fren ana merkezi",
+  "system": "brakes",
+  "location_tr": "Servonun önünde",
+  "function_tr": "Pedal kuvvetini iki devreli hidrolik basınca çevirir.",
+  "description_tr": "",
+  "specs": [],
+  "part_numbers": [],
+  "symptoms_tr": [],
+  "history_tr": [],
+  "related": [
+   "brake_fluid_reservoir",
+   "abs_unit"
+  ],
+  "sources": [
+   "opelbook chassis/brake glavnyy-cilindr-tormozov"
+  ]
+ },
+ {
+  "id": "brake_fluid_reservoir",
+  "mesh": "part_brake_fluid_reservoir",
+  "name_tr": "Fren hidroliği haznesi (Lucas)",
+  "system": "brakes",
+  "location_tr": "Sol arka, torpidoya yakın, ana merkezin üstünde",
+  "function_tr": "Fren hidroliğini depolar; kapaktaki seviye sensörü düşük seviyede ikaz lambasını yakar.",
+  "description_tr": "Yarı saydam, 'Lucas' yazılı.",
+  "specs": [
+   {
+    "label": "Sıvı",
+    "value": "DOT 4",
+    "verified": false,
+    "source": "opelbook main/manual zhidkost-gidroprivoda-tormozov"
+   },
+   {
+    "label": "Değişim",
+    "value": "2 yılda bir",
+    "verified": false,
+    "source": "opelbook main/service kazhdye-2-goda"
+   }
+  ],
+  "part_numbers": [],
+  "symptoms_tr": [],
+  "history_tr": [
+   "2004–2014 arası servislerde fren hidroliği birçok kez değişti (servis kitabı)",
+   "2024 muayenesinde fren boruları korozyon kusuru; tekrar muayeneden geçti"
+  ],
+  "related": [
+   "brake_master_cylinder",
+   "brake_fluid_cap"
+  ],
+  "sources": [
+   "foto 4602",
+   "docs/02-foto-analiz-raporu.md"
+  ]
+ },
+ {
+  "id": "brake_fluid_cap",
+  "mesh": "part_brake_fluid_cap",
+  "name_tr": "Fren hidroliği kapağı ve seviye sensörü",
+  "system": "brakes",
+  "location_tr": "Haznenin üstü",
+  "function_tr": "Haznenin kapağı; seviye şalteri bağlantısı üstünde.",
+  "description_tr": "",
+  "specs": [],
+  "part_numbers": [],
+  "symptoms_tr": [],
+  "history_tr": [],
+  "related": [],
+  "sources": []
+ },
+ {
+  "id": "brake_fluid_label",
+  "mesh": "part_brake_fluid_label",
+  "name_tr": "Haznenin yanındaki siyah etiket/kapak",
+  "system": "brakes",
+  "location_tr": "Haznenin sağı",
+  "function_tr": "Fotoğrafta haznenin yanındaki siyah plaka (içeriği okunamadı).",
+  "description_tr": "",
+  "specs": [],
+  "part_numbers": [],
+  "symptoms_tr": [],
+  "history_tr": [],
+  "related": [],
+  "sources": [
+   "foto 4602"
+  ]
+ },
+ {
+  "id": "abs_unit",
+  "mesh": "part_abs_unit",
+  "name_tr": "ABS hidrolik ünitesi (valf bloğu + pompa + beyin)",
+  "system": "brakes",
+  "location_tr": "Sol arka, röle/sigorta paneli braketinin altında",
+  "function_tr": "Tekerlek kilitlenmesini önlemek için fren basıncını tekerlek başına ayarlar.",
+  "description_tr": "Konum: opelbook söküm talimatına göre akü, akü tablası ve röle paneli sökülerek erişilir; görünür değil, yaklaşık yerleştirildi.",
+  "specs": [
+   {
+    "label": "Sigorta",
+    "value": "Ef5 60 A",
+    "verified": false,
+    "source": "fuseandrelay.com"
+   }
+  ],
+  "part_numbers": [],
+  "symptoms_tr": [],
+  "history_tr": [],
+  "related": [],
+  "sources": [
+   "opelbook chassis/brake uzly-i-agregaty-anti-blokirovochnyh-abs"
+  ]
+ },
+ {
+  "id": "air_box",
+  "mesh": "part_air_box",
+  "name_tr": "Hava filtresi kutusu (alt gövde)",
+  "system": "intake",
+  "location_tr": "Sağ ön, farın arkası",
+  "function_tr": "Motora giden havayı süzen filtreyi taşır.",
+  "description_tr": "Büyük, siyah, nervürlü (foto 4602/4603). Sağ far ampulüne erişimi daraltır.",
+  "specs": [],
+  "part_numbers": [],
+  "symptoms_tr": [],
+  "history_tr": [],
+  "related": [
+   "air_box_lid",
+   "air_filter_element",
+   "intake_duct"
+  ],
+  "sources": [
+   "foto 4602",
+   "foto 4603",
+   "opelbook power/fuel vozdushnyy-filtr"
+  ]
+ },
+ {
+  "id": "air_box_lid",
+  "mesh": "part_air_box_lid",
+  "name_tr": "Hava filtresi kapağı",
+  "system": "intake",
+  "location_tr": "Filtre kutusunun üstü",
+  "function_tr": "Kapak; 4 yaylı mandalla kutuya tutturulur, çıkışına körük bağlıdır.",
+  "description_tr": "",
+  "specs": [],
+  "part_numbers": [],
+  "symptoms_tr": [],
+  "history_tr": [],
+  "related": [],
+  "sources": [
+   "foto 4603",
+   "opelbook power/fuel vozdushnyy-filtr-snyatie-i-ustanovka"
+  ]
+ },
+ {
+  "id": "air_filter_element",
+  "mesh": "part_air_filter_element",
+  "name_tr": "Hava filtresi elemanı (panel)",
+  "system": "intake",
+  "location_tr": "Filtre kutusunun içi",
+  "function_tr": "Havadaki tozu tutar.",
+  "description_tr": "",
+  "specs": [
+   {
+    "label": "Değişim aralığı",
+    "value": "2 yıl / 30 000 km",
+    "verified": true,
+    "source": "servis planı foto 4515–4517"
+   }
+  ],
+  "part_numbers": [],
+  "symptoms_tr": [],
+  "history_tr": [
+   "2007 (28 996 km) ve 2012 (54 618 km) servislerinde değişti"
+  ],
+  "related": [],
+  "sources": [
+   "docs/02-foto-analiz-raporu.md"
+  ]
+ },
+ {
+  "id": "air_intake_snorkel",
+  "mesh": "part_air_intake_snorkel",
+  "name_tr": "Emiş ağzı (ön hava girişi)",
+  "system": "intake",
+  "location_tr": "Filtre kutusunun ön altı, sağ farın arkası",
+  "function_tr": "Soğuk havayı önden alır.",
+  "description_tr": "",
+  "specs": [],
+  "part_numbers": [],
+  "symptoms_tr": [],
+  "history_tr": [],
+  "related": [],
+  "sources": [
+   "foto 4602"
+  ]
+ },
+ {
+  "id": "intake_duct",
+  "mesh": "part_intake_duct",
+  "name_tr": "Körüklü emiş hortumu",
+  "system": "intake",
+  "location_tr": "Filtre kutusundan rezonatöre, triger kapağının dışından arka sağa",
+  "function_tr": "Filtrelenmiş havayı gaz kelebeğine taşır.",
+  "description_tr": "Yaklaşık 8 cm çaplı siyah kauçuk hortum, enine bölümü körüklü (foto 4602, 4603). Çap fotoğraftan tahmin, ölçülmedi.",
+  "specs": [],
+  "part_numbers": [],
+  "symptoms_tr": [],
+  "history_tr": [],
+  "related": [],
+  "sources": [
+   "foto 4602",
+   "foto 4603"
+  ]
+ },
+ {
+  "id": "intake_resonator",
+  "mesh": "part_intake_resonator",
+  "name_tr": "Emiş rezonatör kutusu",
+  "system": "intake",
+  "location_tr": "Arka sağ-orta, torpido duvarının önünde, motorun üstünde",
+  "function_tr": "Emiş gürültüsünü azaltır.",
+  "description_tr": "",
+  "specs": [],
+  "part_numbers": [],
+  "symptoms_tr": [],
+  "history_tr": [],
+  "related": [],
+  "sources": [
+   "foto 4602",
+   "opelbook power/cooling radiator (rezonatör)"
+  ]
+ },
+ {
+  "id": "intake_elbow",
+  "mesh": "part_intake_elbow",
+  "name_tr": "Gaz kelebeği dirseği",
+  "system": "intake",
+  "location_tr": "Rezonatörün altında",
+  "function_tr": "Havayı gaz kelebeği gövdesine indirir (Ajan B1 bağlantısı).",
+  "description_tr": "",
+  "specs": [],
+  "part_numbers": [],
+  "symptoms_tr": [],
+  "history_tr": [],
+  "related": [],
+  "sources": [
+   "foto 4602"
+  ]
+ },
+ {
+  "id": "headlamp_left",
+  "mesh": "part_headlamp_left",
+  "name_tr": "Far ünitesi (sol)",
+  "system": "lighting",
+  "location_tr": "Ön sol köşe, dış camın arkası",
+  "function_tr": "Kısa far (dış hazne), uzun far (iç hazne), park ve sinyal lambalarını taşır.",
+  "description_tr": "Ampuller arkadan, saat yönünün tersine çevrilen tutucularla çıkar (opelbook).",
+  "specs": [
+   {
+    "label": "Kısa far",
+    "value": "H7 55 W",
+    "verified": true,
+    "source": "opelbook main/manual zamena-lamp + cararac.com"
+   },
+   {
+    "label": "Uzun far",
+    "value": "H1 55 W",
+    "verified": false,
+    "source": "yaygın Astra G bilgisi, doğrulanmadı"
+   },
+   {
+    "label": "Park",
+    "value": "W5W",
+    "verified": false,
+    "source": "Hella 1EG 007 640-311 ürün sayfası"
+   },
+   {
+    "label": "Sinyal",
+    "value": "PY21W",
+    "verified": false,
+    "source": "Hella 1EG 007 640-311 ürün sayfası"
+   }
+  ],
+  "part_numbers": [
+   {
+    "number": "1EG 007 640-311 (sol)",
+    "brand": "Hella",
+    "verified": false,
+    "source": "arnoldclarkautoparts.com"
+   }
+  ],
+  "symptoms_tr": [],
+  "history_tr": [],
+  "related": [
+   "bulb_low_left",
+   "bulb_high_left",
+   "headlamp_motor_left"
+  ],
+  "sources": [
+   "opelbook main/manual zamena-lamp-v-avtomobile",
+   "opelbook electrics/astra shema-11",
+   "docs/02-foto-analiz-raporu.md"
+  ]
+ },
+ {
+  "id": "headlamp_cap_low_left",
+  "mesh": "part_headlamp_cap_low_left",
+  "name_tr": "Kısa far tutucu kapağı (sol)",
+  "system": "lighting",
+  "location_tr": "Far gövdesinin arkası, dış",
+  "function_tr": "Saat yönünün tersine çevrilerek çıkar; H7 ampul bunun içindedir.",
+  "description_tr": "",
+  "specs": [],
+  "part_numbers": [],
+  "symptoms_tr": [],
+  "history_tr": [],
+  "related": [],
+  "sources": [
+   "opelbook main/manual zamena-lamp (9377–9379)"
+  ]
+ },
+ {
+  "id": "headlamp_cap_high_left",
+  "mesh": "part_headlamp_cap_high_left",
+  "name_tr": "Uzun far tutucu kapağı (sol)",
+  "system": "lighting",
+  "location_tr": "Far gövdesinin arkası, iç",
+  "function_tr": "Saat yönünün tersine çevrilerek çıkar; H1 ampul bunun içindedir.",
+  "description_tr": "",
+  "specs": [],
+  "part_numbers": [],
+  "symptoms_tr": [],
+  "history_tr": [],
+  "related": [],
+  "sources": [
+   "opelbook main/manual zamena-lamp (9380–9382)"
+  ]
+ },
+ {
+  "id": "bulb_low_left",
+  "mesh": "part_bulb_low_left",
+  "name_tr": "Kısa far ampulü H7 (sol)",
+  "system": "lighting",
+  "location_tr": "Far ünitesi, dış hazne",
+  "function_tr": "Kısa huzmeyi üretir.",
+  "description_tr": "Kullanıcı tarafından değiştirildi: Philips RacingVision GT200 (H7).",
+  "specs": [
+   {
+    "label": "Tip",
+    "value": "H7, PX26d",
+    "verified": true,
+    "source": "opelbook + cararac.com"
+   },
+   {
+    "label": "Güç",
+    "value": "55 W, 12 V",
+    "verified": true,
+    "source": "cararac.com"
+   },
+   {
+    "label": "Takılı ürün",
+    "value": "Philips RacingVision GT200",
+    "verified": true,
+    "source": "kullanıcı"
+   }
+  ],
+  "part_numbers": [],
+  "symptoms_tr": [
+   "Tek taraf kısa far yanmıyor",
+   "Ampul kararmış"
+  ],
+  "history_tr": [
+   "Far ampulü kullanıcı tarafından değiştirildi (Philips RacingVision GT200 H7)"
+  ],
+  "related": [
+   "headlamp_left",
+   "headlamp_cap_low_left"
+  ],
+  "sources": [
+   "kullanıcı",
+   "opelbook main/manual zamena-lamp"
+  ]
+ },
+ {
+  "id": "bulb_high_left",
+  "mesh": "part_bulb_high_left",
+  "name_tr": "Uzun far ampulü H1 (sol)",
+  "system": "lighting",
+  "location_tr": "Far ünitesi, iç hazne",
+  "function_tr": "Uzun huzmeyi üretir.",
+  "description_tr": "",
+  "specs": [
+   {
+    "label": "Tip",
+    "value": "H1, P14.5s",
+    "verified": false,
+    "source": "doğrulanmadı"
+   },
+   {
+    "label": "Güç",
+    "value": "55 W, 12 V",
+    "verified": false,
+    "source": "doğrulanmadı"
+   }
+  ],
+  "part_numbers": [],
+  "symptoms_tr": [],
+  "history_tr": [],
+  "related": [],
+  "sources": []
+ },
+ {
+  "id": "bulb_side_left",
+  "mesh": "part_bulb_side_left",
+  "name_tr": "Park lambası ampulü W5W (sol)",
+  "system": "lighting",
+  "location_tr": "Far ünitesi, kısa far reflektörü yanında",
+  "function_tr": "Park/konum ışığı.",
+  "description_tr": "",
+  "specs": [
+   {
+    "label": "Tip",
+    "value": "W5W, W2.1x9.5d, 5 W",
+    "verified": false,
+    "source": "cararac.com / Hella"
+   }
+  ],
+  "part_numbers": [],
+  "symptoms_tr": [],
+  "history_tr": [],
+  "related": [],
+  "sources": []
+ },
+ {
+  "id": "bulb_indicator_left",
+  "mesh": "part_bulb_indicator_left",
+  "name_tr": "Ön sinyal ampulü PY21W (sol)",
+  "system": "lighting",
+  "location_tr": "Far ünitesi, dış köşe",
+  "function_tr": "Dönüş sinyali (turuncu).",
+  "description_tr": "",
+  "specs": [
+   {
+    "label": "Tip",
+    "value": "PY21W, BAU15s, 21 W",
+    "verified": false,
+    "source": "cararac.com / Hella"
+   }
+  ],
+  "part_numbers": [],
+  "symptoms_tr": [],
+  "history_tr": [],
+  "related": [],
+  "sources": []
+ },
+ {
+  "id": "bulb_holder_side_left",
+  "mesh": "part_bulb_holder_side_left",
+  "name_tr": "Park lambası duyu (sol)",
+  "system": "lighting",
+  "location_tr": "Far arkası",
+  "function_tr": "Saat yönünün tersine çevrilerek çıkar.",
+  "description_tr": "",
+  "specs": [],
+  "part_numbers": [],
+  "symptoms_tr": [],
+  "history_tr": [],
+  "related": [],
+  "sources": [
+   "opelbook zamena-lamp (9384)"
+  ]
+ },
+ {
+  "id": "bulb_holder_indicator_left",
+  "mesh": "part_bulb_holder_indicator_left",
+  "name_tr": "Sinyal lambası duyu (sol)",
+  "system": "lighting",
+  "location_tr": "Far arkası, dış köşe",
+  "function_tr": "Saat yönünün tersine çevrilerek çıkar.",
+  "description_tr": "",
+  "specs": [],
+  "part_numbers": [],
+  "symptoms_tr": [],
+  "history_tr": [],
+  "related": [],
+  "sources": [
+   "opelbook zamena-lamp (9386–9387)"
+  ]
+ },
+ {
+  "id": "headlamp_plug_low_left",
+  "mesh": "part_headlamp_plug_low_left",
+  "name_tr": "Kısa far soketi (sol)",
+  "system": "lighting",
+  "location_tr": "Kısa far tutucusunun arkası",
+  "function_tr": "Ampule akım getirir; ampul değişiminde önce çıkarılır.",
+  "description_tr": "",
+  "specs": [],
+  "part_numbers": [],
+  "symptoms_tr": [],
+  "history_tr": [],
+  "related": [],
+  "sources": []
+ },
+ {
+  "id": "headlamp_plug_high_left",
+  "mesh": "part_headlamp_plug_high_left",
+  "name_tr": "Uzun far soketi (sol)",
+  "system": "lighting",
+  "location_tr": "Uzun far tutucusunun arkası",
+  "function_tr": "Ampule akım getirir.",
+  "description_tr": "",
+  "specs": [],
+  "part_numbers": [],
+  "symptoms_tr": [],
+  "history_tr": [],
+  "related": [],
+  "sources": []
+ },
+ {
+  "id": "headlamp_motor_left",
+  "mesh": "part_headlamp_motor_left",
+  "name_tr": "Far yükseklik ayar motoru (sol)",
+  "system": "lighting",
+  "location_tr": "Far gövdesinin arka alt kısmı",
+  "function_tr": "Kabindeki ayar düğmesine göre reflektörü eğerek huzme yüksekliğini ayarlar.",
+  "description_tr": "",
+  "specs": [],
+  "part_numbers": [],
+  "symptoms_tr": [],
+  "history_tr": [],
+  "related": [],
+  "sources": [
+   "opelbook electrics/device regulirovka-puchka-sveta-far",
+   "docs/02-foto-analiz-raporu.md"
+  ]
+ },
+ {
+  "id": "headlamp_right",
+  "mesh": "part_headlamp_right",
+  "name_tr": "Far ünitesi (sağ)",
+  "system": "lighting",
+  "location_tr": "Ön sağ köşe, dış camın arkası",
+  "function_tr": "Kısa far (dış hazne), uzun far (iç hazne), park ve sinyal lambalarını taşır.",
+  "description_tr": "Ampuller arkadan, saat yönünün tersine çevrilen tutucularla çıkar (opelbook).",
+  "specs": [
+   {
+    "label": "Kısa far",
+    "value": "H7 55 W",
+    "verified": true,
+    "source": "opelbook main/manual zamena-lamp + cararac.com"
+   },
+   {
+    "label": "Uzun far",
+    "value": "H1 55 W",
+    "verified": false,
+    "source": "yaygın Astra G bilgisi, doğrulanmadı"
+   },
+   {
+    "label": "Park",
+    "value": "W5W",
+    "verified": false,
+    "source": "Hella 1EG 007 640-311 ürün sayfası"
+   },
+   {
+    "label": "Sinyal",
+    "value": "PY21W",
+    "verified": false,
+    "source": "Hella 1EG 007 640-311 ürün sayfası"
+   }
+  ],
+  "part_numbers": [
+   {
+    "number": "1EG 007 640-311 (sol)",
+    "brand": "Hella",
+    "verified": false,
+    "source": "arnoldclarkautoparts.com"
+   }
+  ],
+  "symptoms_tr": [],
+  "history_tr": [
+   "22.01.2024 muayene: sağ kısa far camı matlaşmış (ciddi kusur)",
+   "22.01.2024 muayene: sağ far yükseklik ayarı çalışmıyor",
+   "15.02.2024 tekrar muayene kusursuz: far onarılmış ya da değişmiş olmalı"
+  ],
+  "related": [
+   "bulb_low_right",
+   "bulb_high_right",
+   "headlamp_motor_right"
+  ],
+  "sources": [
+   "opelbook main/manual zamena-lamp-v-avtomobile",
+   "opelbook electrics/astra shema-11",
+   "docs/02-foto-analiz-raporu.md"
+  ]
+ },
+ {
+  "id": "headlamp_cap_low_right",
+  "mesh": "part_headlamp_cap_low_right",
+  "name_tr": "Kısa far tutucu kapağı (sağ)",
+  "system": "lighting",
+  "location_tr": "Far gövdesinin arkası, dış",
+  "function_tr": "Saat yönünün tersine çevrilerek çıkar; H7 ampul bunun içindedir.",
+  "description_tr": "",
+  "specs": [],
+  "part_numbers": [],
+  "symptoms_tr": [],
+  "history_tr": [],
+  "related": [],
+  "sources": [
+   "opelbook main/manual zamena-lamp (9377–9379)"
+  ]
+ },
+ {
+  "id": "headlamp_cap_high_right",
+  "mesh": "part_headlamp_cap_high_right",
+  "name_tr": "Uzun far tutucu kapağı (sağ)",
+  "system": "lighting",
+  "location_tr": "Far gövdesinin arkası, iç",
+  "function_tr": "Saat yönünün tersine çevrilerek çıkar; H1 ampul bunun içindedir.",
+  "description_tr": "",
+  "specs": [],
+  "part_numbers": [],
+  "symptoms_tr": [],
+  "history_tr": [],
+  "related": [],
+  "sources": [
+   "opelbook main/manual zamena-lamp (9380–9382)"
+  ]
+ },
+ {
+  "id": "bulb_low_right",
+  "mesh": "part_bulb_low_right",
+  "name_tr": "Kısa far ampulü H7 (sağ)",
+  "system": "lighting",
+  "location_tr": "Far ünitesi, dış hazne",
+  "function_tr": "Kısa huzmeyi üretir.",
+  "description_tr": "Kullanıcı tarafından değiştirildi: Philips RacingVision GT200 (H7).",
+  "specs": [
+   {
+    "label": "Tip",
+    "value": "H7, PX26d",
+    "verified": true,
+    "source": "opelbook + cararac.com"
+   },
+   {
+    "label": "Güç",
+    "value": "55 W, 12 V",
+    "verified": true,
+    "source": "cararac.com"
+   },
+   {
+    "label": "Takılı ürün",
+    "value": "Philips RacingVision GT200",
+    "verified": true,
+    "source": "kullanıcı"
+   }
+  ],
+  "part_numbers": [],
+  "symptoms_tr": [
+   "Tek taraf kısa far yanmıyor",
+   "Ampul kararmış"
+  ],
+  "history_tr": [
+   "Far ampulü kullanıcı tarafından değiştirildi (Philips RacingVision GT200 H7)"
+  ],
+  "related": [
+   "headlamp_right",
+   "headlamp_cap_low_right"
+  ],
+  "sources": [
+   "kullanıcı",
+   "opelbook main/manual zamena-lamp"
+  ]
+ },
+ {
+  "id": "bulb_high_right",
+  "mesh": "part_bulb_high_right",
+  "name_tr": "Uzun far ampulü H1 (sağ)",
+  "system": "lighting",
+  "location_tr": "Far ünitesi, iç hazne",
+  "function_tr": "Uzun huzmeyi üretir.",
+  "description_tr": "",
+  "specs": [
+   {
+    "label": "Tip",
+    "value": "H1, P14.5s",
+    "verified": false,
+    "source": "doğrulanmadı"
+   },
+   {
+    "label": "Güç",
+    "value": "55 W, 12 V",
+    "verified": false,
+    "source": "doğrulanmadı"
+   }
+  ],
+  "part_numbers": [],
+  "symptoms_tr": [],
+  "history_tr": [],
+  "related": [],
+  "sources": []
+ },
+ {
+  "id": "bulb_side_right",
+  "mesh": "part_bulb_side_right",
+  "name_tr": "Park lambası ampulü W5W (sağ)",
+  "system": "lighting",
+  "location_tr": "Far ünitesi, kısa far reflektörü yanında",
+  "function_tr": "Park/konum ışığı.",
+  "description_tr": "",
+  "specs": [
+   {
+    "label": "Tip",
+    "value": "W5W, W2.1x9.5d, 5 W",
+    "verified": false,
+    "source": "cararac.com / Hella"
+   }
+  ],
+  "part_numbers": [],
+  "symptoms_tr": [],
+  "history_tr": [],
+  "related": [],
+  "sources": []
+ },
+ {
+  "id": "bulb_indicator_right",
+  "mesh": "part_bulb_indicator_right",
+  "name_tr": "Ön sinyal ampulü PY21W (sağ)",
+  "system": "lighting",
+  "location_tr": "Far ünitesi, dış köşe",
+  "function_tr": "Dönüş sinyali (turuncu).",
+  "description_tr": "",
+  "specs": [
+   {
+    "label": "Tip",
+    "value": "PY21W, BAU15s, 21 W",
+    "verified": false,
+    "source": "cararac.com / Hella"
+   }
+  ],
+  "part_numbers": [],
+  "symptoms_tr": [],
+  "history_tr": [],
+  "related": [],
+  "sources": []
+ },
+ {
+  "id": "bulb_holder_side_right",
+  "mesh": "part_bulb_holder_side_right",
+  "name_tr": "Park lambası duyu (sağ)",
+  "system": "lighting",
+  "location_tr": "Far arkası",
+  "function_tr": "Saat yönünün tersine çevrilerek çıkar.",
+  "description_tr": "",
+  "specs": [],
+  "part_numbers": [],
+  "symptoms_tr": [],
+  "history_tr": [],
+  "related": [],
+  "sources": [
+   "opelbook zamena-lamp (9384)"
+  ]
+ },
+ {
+  "id": "bulb_holder_indicator_right",
+  "mesh": "part_bulb_holder_indicator_right",
+  "name_tr": "Sinyal lambası duyu (sağ)",
+  "system": "lighting",
+  "location_tr": "Far arkası, dış köşe",
+  "function_tr": "Saat yönünün tersine çevrilerek çıkar.",
+  "description_tr": "",
+  "specs": [],
+  "part_numbers": [],
+  "symptoms_tr": [],
+  "history_tr": [],
+  "related": [],
+  "sources": [
+   "opelbook zamena-lamp (9386–9387)"
+  ]
+ },
+ {
+  "id": "headlamp_plug_low_right",
+  "mesh": "part_headlamp_plug_low_right",
+  "name_tr": "Kısa far soketi (sağ)",
+  "system": "lighting",
+  "location_tr": "Kısa far tutucusunun arkası",
+  "function_tr": "Ampule akım getirir; ampul değişiminde önce çıkarılır.",
+  "description_tr": "",
+  "specs": [],
+  "part_numbers": [],
+  "symptoms_tr": [],
+  "history_tr": [],
+  "related": [],
+  "sources": []
+ },
+ {
+  "id": "headlamp_plug_high_right",
+  "mesh": "part_headlamp_plug_high_right",
+  "name_tr": "Uzun far soketi (sağ)",
+  "system": "lighting",
+  "location_tr": "Uzun far tutucusunun arkası",
+  "function_tr": "Ampule akım getirir.",
+  "description_tr": "",
+  "specs": [],
+  "part_numbers": [],
+  "symptoms_tr": [],
+  "history_tr": [],
+  "related": [],
+  "sources": []
+ },
+ {
+  "id": "headlamp_motor_right",
+  "mesh": "part_headlamp_motor_right",
+  "name_tr": "Far yükseklik ayar motoru (sağ)",
+  "system": "lighting",
+  "location_tr": "Far gövdesinin arka alt kısmı",
+  "function_tr": "Kabindeki ayar düğmesine göre reflektörü eğerek huzme yüksekliğini ayarlar.",
+  "description_tr": "",
+  "specs": [],
+  "part_numbers": [],
+  "symptoms_tr": [],
+  "history_tr": [
+   "2024 muayenesi: sağ far yükseklik ayarı düzgün çalışmıyordu (kusur), sonra giderildi"
+  ],
+  "related": [],
+  "sources": [
+   "opelbook electrics/device regulirovka-puchka-sveta-far",
+   "docs/02-foto-analiz-raporu.md"
+  ]
+ },
+ {
+  "id": "transmission",
+  "mesh": "part_transmission",
+  "name_tr": "Otomatik şanzıman AF13 (Aisin AW 50-40LE)",
+  "system": "transmission",
+  "location_tr": "Motorun solunda, akünün altında",
+  "function_tr": "4 ileri otomatik şanzıman + diferansiyel; tork konvertörüyle motora bağlı.",
+  "description_tr": "Fotoğraflarda görünmüyor; şekil yaklaşık. Seçici mil kolu üstte, ATF soğutucu boruları radyatörün sol tankına gider.",
+  "specs": [
+   {
+    "label": "Tip",
+    "value": "AF13, 4 ileri",
+    "verified": true,
+    "source": "docs/02-foto-analiz-raporu.md §A"
+   },
+   {
+    "label": "ATF değişimi",
+    "value": "ağır kullanımda 4 yıl / 60 000 km",
+    "verified": true,
+    "source": "servis planı (docs/02 §F)"
+   }
+  ],
+  "part_numbers": [],
+  "symptoms_tr": [
+   "Geç ya da sert vites geçişi",
+   "Alt kısımda yağ terlemesi"
+  ],
+  "history_tr": [
+   "01/2014 (64 817 km): şanzıman yağı değişti",
+   "22.01.2024 muayene: şanzımanda yağ terlemesi (hafif kusur)"
+  ],
+  "related": [
+   "selector_lever",
+   "selector_cable",
+   "radiator",
+   "atf_dipstick"
+  ],
+  "sources": [
+   "docs/02-foto-analiz-raporu.md",
+   "opelbook main/manual avtomaticheskaya-korobka-peredach"
+  ]
+ },
+ {
+  "id": "transmission_mount",
+  "mesh": "part_transmission_mount",
+  "name_tr": "Şanzıman takozu (sol)",
+  "system": "transmission",
+  "location_tr": "Şanzımanın sol ucu üstü, sol şasi kolunun üstünde",
+  "function_tr": "Güç aktarma grubunu gövdeye bağlar.",
+  "description_tr": "",
+  "specs": [],
+  "part_numbers": [],
+  "symptoms_tr": [],
+  "history_tr": [],
+  "related": [],
+  "sources": [
+   "opelbook power/engine-1 opory-silovogo-agregata"
+  ]
+ },
+ {
+  "id": "selector_lever",
+  "mesh": "part_selector_lever",
+  "name_tr": "Şanzıman seçici mil kolu",
+  "system": "transmission",
+  "location_tr": "Şanzımanın üstü, arka",
+  "function_tr": "Vites kolu konumunu (P-R-N-D-3-2-1) şanzımanın valf gövdesine iletir. Pivot = seçici mil (X ekseni).",
+  "description_tr": "",
+  "specs": [],
+  "part_numbers": [],
+  "symptoms_tr": [],
+  "history_tr": [],
+  "related": [
+   "selector_cable",
+   "selector_cable_bush"
+  ],
+  "sources": [
+   "docs/05 §5"
+  ]
+ },
+ {
+  "id": "selector_cable",
+  "mesh": "part_selector_cable",
+  "name_tr": "Vites seçici kablosu",
+  "system": "transmission",
+  "location_tr": "Seçici kolundan torpido duvarından geçerek orta konsoldaki vites koluna",
+  "function_tr": "Kabindeki vites kolunun hareketini şanzımana taşır.",
+  "description_tr": "",
+  "specs": [
+   {
+    "label": "Vites konumları",
+    "value": "P-R-N-D-3-2-1",
+    "verified": true,
+    "source": "foto 4598/4599"
+   }
+  ],
+  "part_numbers": [],
+  "symptoms_tr": [],
+  "history_tr": [],
+  "related": [
+   "selector_lever",
+   "selector_cable_bush"
+  ],
+  "sources": [
+   "foto 4598",
+   "docs/02-foto-analiz-raporu.md"
+  ]
+ },
+ {
+  "id": "selector_cable_bush",
+  "mesh": "part_selector_cable_bush",
+  "name_tr": "Seçici kablo ucu burcu",
+  "system": "transmission",
+  "location_tr": "Kablo ucu gözü ile seçici kol pimi arası",
+  "function_tr": "Kablo ucunu kol pimine boşluksuz bağlar; eskiyince vites konumu kayar, gösterge ile gerçek vites uyuşmaz.",
+  "description_tr": "",
+  "specs": [],
+  "part_numbers": [],
+  "symptoms_tr": [
+   "Vites kolu boşluklu",
+   "P'de anahtar çıkmıyor / gösterge yanlış vites"
+  ],
+  "history_tr": [
+   "Kullanıcı burcu değiştirdi (2024 sonrası, Romanya)"
+  ],
+  "related": [
+   "selector_cable",
+   "selector_lever"
+  ],
+  "sources": [
+   "docs/02-foto-analiz-raporu.md",
+   "kullanıcı"
+  ]
+ },
+ {
+  "id": "atf_dipstick",
+  "mesh": "part_atf_dipstick",
+  "name_tr": "ATF (şanzıman yağı) çubuğu",
+  "system": "transmission",
+  "location_tr": "Akünün arka-iç köşesi yanında",
+  "function_tr": "Şanzıman yağı seviyesini kontrol etmek ve doldurmak için.",
+  "description_tr": "Konum ve renk doğrulanmadı.",
+  "specs": [],
+  "part_numbers": [],
+  "symptoms_tr": [],
+  "history_tr": [],
+  "related": [],
+  "sources": [
+   "doğrulanmadı"
+  ]
+ },
+ {
+  "id": "atf_dipstick_tube",
+  "mesh": "part_atf_dipstick_tube",
+  "name_tr": "ATF çubuğu borusu",
+  "system": "transmission",
+  "location_tr": "Şanzıman üstünden yukarı",
+  "function_tr": "Çubuk kılavuzu ve dolum yolu.",
+  "description_tr": "",
+  "specs": [],
+  "part_numbers": [],
+  "symptoms_tr": [],
+  "history_tr": [],
+  "related": [],
+  "sources": [
+   "doğrulanmadı"
+  ]
+ }
+]

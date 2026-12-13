@@ -1,0 +1,1241 @@
+[
+ {
+  "id": "flexplate",
+  "mesh": "part_flexplate",
+  "name_tr": "Flexplate (marş dişli çemberli tahrik sacı)",
+  "system": "transmission",
+  "location_tr": "Motor bloğu ile şanzıman çan muhafazası arası",
+  "function_tr": "Krank milini tork konvertörüne bağlar; dış çemberine marş motoru pinyonu geçer.",
+  "description_tr": "Diş sayısı görseldir, kaynaktan alınmadı.",
+  "specs": [
+   {
+    "label": "Görsel diş sayısı",
+    "value": "118 (görsel)",
+    "verified": false,
+    "source": "doğrulanmadı"
+   }
+  ],
+  "part_numbers": [],
+  "symptoms_tr": [],
+  "history_tr": [],
+  "related": [
+   "torque_converter",
+   "starter"
+  ],
+  "sources": [
+   "docs/09-aktarma-organlari.md"
+  ]
+ },
+ {
+  "id": "torque_converter",
+  "mesh": "part_torque_converter",
+  "name_tr": "Tork konvertörü (pompa gövdesi)",
+  "system": "transmission",
+  "location_tr": "Çan muhafazasının içinde, krank ekseninde",
+  "function_tr": "Pompa çarkı motorla döner, yağ ile türbini çevirir; duruşta torku yaklaşık 2 kat artırır, kaymaya izin verir.",
+  "description_tr": "Ölçüler yaklaşık (Ø 236 mm varsayıldı).",
+  "specs": [
+   {
+    "label": "Yapı",
+    "value": "Tork konvertörü + planet dişli + hidrolik kavramalar",
+    "verified": true,
+    "source": "opelbook transmission/automatic (obschie-svedeniya, tehnicheskie-dannye img astra_1350)"
+   },
+   {
+    "label": "Çap",
+    "value": "~236 mm",
+    "verified": false,
+    "source": "doğrulanmadı"
+   }
+  ],
+  "part_numbers": [],
+  "symptoms_tr": [],
+  "history_tr": [],
+  "related": [
+   "tc_turbine",
+   "flexplate"
+  ],
+  "sources": [
+   "opelbook transmission/automatic (obschie-svedeniya, tehnicheskie-dannye img astra_1350)",
+   "docs/09-aktarma-organlari.md"
+  ]
+ },
+ {
+  "id": "tc_turbine",
+  "mesh": "part_tc_turbine",
+  "name_tr": "Tork konvertörü türbini",
+  "system": "transmission",
+  "location_tr": "Konvertör gövdesinin içinde",
+  "function_tr": "Pompanın yağ akışıyla döner ve giriş milini çevirir. Röntgen modunda görünür.",
+  "description_tr": "Kanat sayısı görsel.",
+  "specs": [],
+  "part_numbers": [],
+  "symptoms_tr": [],
+  "history_tr": [],
+  "related": [
+   "torque_converter",
+   "trans_input_shaft"
+  ],
+  "sources": [
+   "opelbook transmission/automatic (obschie-svedeniya, tehnicheskie-dannye img astra_1350)"
+  ]
+ },
+ {
+  "id": "trans_input_shaft",
+  "mesh": "part_trans_input_shaft",
+  "name_tr": "Şanzıman giriş mili",
+  "system": "transmission",
+  "location_tr": "Konvertör türbininden planet dişli setine",
+  "function_tr": "Türbin torkunu planet dişli setine taşır.",
+  "description_tr": "",
+  "specs": [],
+  "part_numbers": [],
+  "symptoms_tr": [],
+  "history_tr": [],
+  "related": [
+   "tc_turbine",
+   "planetary_set"
+  ],
+  "sources": [
+   "opelbook transmission/automatic (obschie-svedeniya, tehnicheskie-dannye img astra_1350)"
+  ]
+ },
+ {
+  "id": "planetary_set",
+  "mesh": "part_planetary_set",
+  "name_tr": "Planet dişli seti (şematik)",
+  "system": "transmission",
+  "location_tr": "Şanzıman ana gövdesinin içinde",
+  "function_tr": "4 ileri ve 1 geri oranı, hidrolik kavrama ve frenlerle üretir.",
+  "description_tr": "İç yapısı için kaynak yok; bilerek tek şematik silindir olarak gösterildi, diş sayısı verilmedi.",
+  "specs": [
+   {
+    "label": "Vites sayısı",
+    "value": "4 ileri + 1 geri",
+    "verified": true,
+    "source": "opelbook img astra_1350"
+   },
+   {
+    "label": "Sürüş modları",
+    "value": "Ekonomi, Sport, Kış (3. vitesten kalkış)",
+    "verified": true,
+    "source": "opelbook transmission/automatic (obschie-svedeniya, tehnicheskie-dannye img astra_1350)"
+   }
+  ],
+  "part_numbers": [],
+  "symptoms_tr": [],
+  "history_tr": [],
+  "related": [
+   "trans_input_shaft",
+   "trans_output_gear"
+  ],
+  "sources": [
+   "opelbook transmission/automatic (obschie-svedeniya, tehnicheskie-dannye img astra_1350)"
+  ]
+ },
+ {
+  "id": "trans_output_gear",
+  "mesh": "part_trans_output_gear",
+  "name_tr": "Şanzıman çıkış dişlisi",
+  "system": "transmission",
+  "location_tr": "Ana eksen, planet setinin yanında",
+  "function_tr": "Seçili vitesin çıkışı; ara mil üzerinden diferansiyel çanak dişlisini sürer (ara mil modellenmedi).",
+  "description_tr": "Diş sayısı görsel.",
+  "specs": [],
+  "part_numbers": [],
+  "symptoms_tr": [],
+  "history_tr": [],
+  "related": [
+   "planetary_set",
+   "diff_ring_gear"
+  ],
+  "sources": [
+   "docs/09-aktarma-organlari.md"
+  ]
+ },
+ {
+  "id": "diff_ring_gear",
+  "mesh": "part_diff_ring_gear",
+  "name_tr": "Diferansiyel çanak dişlisi",
+  "system": "transmission",
+  "location_tr": "Diferansiyel kutusuna bağlı, aks ekseninde",
+  "function_tr": "Son dişli oranını uygular, diferansiyel kutusunu döndürür.",
+  "description_tr": "Diş sayısı görsel; son oran uygulamada kalibre edilir.",
+  "specs": [
+   {
+    "label": "Son dişli oranı",
+    "value": "uygulamada kalibre edilir (D2: 4,40)",
+    "verified": false,
+    "source": "doğrulanmadı"
+   }
+  ],
+  "part_numbers": [],
+  "symptoms_tr": [],
+  "history_tr": [],
+  "related": [
+   "diff_case",
+   "trans_output_gear"
+  ],
+  "sources": [
+   "docs/09-aktarma-organlari.md"
+  ]
+ },
+ {
+  "id": "diff_case",
+  "mesh": "part_diff_case",
+  "name_tr": "Diferansiyel kutusu",
+  "system": "transmission",
+  "location_tr": "Şanzımanın alt arka kısmı, aks ekseninde",
+  "function_tr": "Çanak dişliyle döner; uydu milini taşır. Virajda iki tekerin farklı hızda dönmesine izin verir.",
+  "description_tr": "",
+  "specs": [],
+  "part_numbers": [],
+  "symptoms_tr": [],
+  "history_tr": [],
+  "related": [
+   "diff_ring_gear",
+   "diff_spider_gear_1",
+   "diff_spider_gear_2"
+  ],
+  "sources": [
+   "docs/09-aktarma-organlari.md"
+  ]
+ },
+ {
+  "id": "diff_spider_gear_1",
+  "mesh": "part_diff_spider_gear_1",
+  "name_tr": "Diferansiyel uydu dişlisi 1",
+  "system": "transmission",
+  "location_tr": "Diferansiyel kutusunun içinde, uydu milinde",
+  "function_tr": "Düz giderken kutuyla birlikte döner ama kendi ekseninde durur; virajda sol ve sağ yan dişli farkıyla döner.",
+  "description_tr": "Konik dişli basitleştirildi, diş sayısı görsel.",
+  "specs": [
+   {
+    "label": "Görsel yan/uydu oranı",
+    "value": "1.5",
+    "verified": false,
+    "source": "doğrulanmadı"
+   }
+  ],
+  "part_numbers": [],
+  "symptoms_tr": [],
+  "history_tr": [],
+  "related": [
+   "diff_case",
+   "diff_side_gear_left",
+   "diff_side_gear_right"
+  ],
+  "sources": [
+   "docs/09-aktarma-organlari.md"
+  ]
+ },
+ {
+  "id": "diff_spider_gear_2",
+  "mesh": "part_diff_spider_gear_2",
+  "name_tr": "Diferansiyel uydu dişlisi 2",
+  "system": "transmission",
+  "location_tr": "Diferansiyel kutusunun içinde, uydu milinde",
+  "function_tr": "Düz giderken kutuyla birlikte döner ama kendi ekseninde durur; virajda sol ve sağ yan dişli farkıyla döner.",
+  "description_tr": "Konik dişli basitleştirildi, diş sayısı görsel.",
+  "specs": [
+   {
+    "label": "Görsel yan/uydu oranı",
+    "value": "1.5",
+    "verified": false,
+    "source": "doğrulanmadı"
+   }
+  ],
+  "part_numbers": [],
+  "symptoms_tr": [],
+  "history_tr": [],
+  "related": [
+   "diff_case",
+   "diff_side_gear_left",
+   "diff_side_gear_right"
+  ],
+  "sources": [
+   "docs/09-aktarma-organlari.md"
+  ]
+ },
+ {
+  "id": "diff_side_gear_left",
+  "mesh": "part_diff_side_gear_left",
+  "name_tr": "Diferansiyel yan dişlisi (sol)",
+  "system": "transmission",
+  "location_tr": "Diferansiyel kutusunun içinde",
+  "function_tr": "Aks milinin iç mafsalına bağlıdır, tekerle aynı hızda döner.",
+  "description_tr": "",
+  "specs": [],
+  "part_numbers": [],
+  "symptoms_tr": [],
+  "history_tr": [],
+  "related": [
+   "driveshaft_left",
+   "diff_case"
+  ],
+  "sources": [
+   "docs/09-aktarma-organlari.md"
+  ]
+ },
+ {
+  "id": "diff_side_gear_right",
+  "mesh": "part_diff_side_gear_right",
+  "name_tr": "Diferansiyel yan dişlisi (sağ)",
+  "system": "transmission",
+  "location_tr": "Diferansiyel kutusunun içinde",
+  "function_tr": "Aks milinin iç mafsalına bağlıdır, tekerle aynı hızda döner.",
+  "description_tr": "",
+  "specs": [],
+  "part_numbers": [],
+  "symptoms_tr": [],
+  "history_tr": [],
+  "related": [
+   "driveshaft_right",
+   "diff_case"
+  ],
+  "sources": [
+   "docs/09-aktarma-organlari.md"
+  ]
+ },
+ {
+  "id": "driveshaft_left",
+  "mesh": "part_driveshaft_left",
+  "name_tr": "Aks mili (sol)",
+  "system": "transmission",
+  "location_tr": "Diferansiyelden ön göbeğe",
+  "function_tr": "Diferansiyel yan dişlisinin torkunu tekere taşır; iki ucundaki mafsallar süspansiyon ve direksiyon hareketine izin verir.",
+  "description_tr": "İç mafsal tripod tipindedir (opelbook: 2000 sonrası 1.8'de kesin; 1.6 AF13 için doğrulanmadı). Sol mil, şanzımanın sol çıkışı (B2 modeli x=-0,48) ile göbek arasında çok kısa kaldı.",
+  "specs": [
+   {
+    "label": "Tip",
+    "value": "Çelik mil, iç ve dış homokinetik mafsallı",
+    "verified": true,
+    "source": "opelbook img astra_1366"
+   },
+   {
+    "label": "Mafsallar arası (model)",
+    "value": "92 mm",
+    "verified": false,
+    "source": "doğrulanmadı"
+   }
+  ],
+  "part_numbers": [],
+  "symptoms_tr": [
+   "Dönüşte tıkırtı (dış mafsal)",
+   "Körükten gres sızıntısı"
+  ],
+  "history_tr": [],
+  "related": [
+   "tripod_joint_left",
+   "cv_joint_outer_left",
+   "diff_side_gear_left"
+  ],
+  "sources": [
+   "opelbook transmission/semiaxis (tehnicheskie-dannye, obschie-svedeniya)"
+  ]
+ },
+ {
+  "id": "tripod_joint_left",
+  "mesh": "part_tripod_joint_left",
+  "name_tr": "İç homokinetik mafsal, tripod (sol)",
+  "system": "transmission",
+  "location_tr": "Aks milinin şanzıman ucu",
+  "function_tr": "Mil boyunun kısalıp uzamasına ve açılanmasına izin verir; diferansiyel yan dişlisine kilit halkasıyla takılır.",
+  "description_tr": "",
+  "specs": [
+   {
+    "label": "Bağlantı",
+    "value": "Diferansiyele kilit halkasıyla",
+    "verified": true,
+    "source": "opelbook transmission/semiaxis (tehnicheskie-dannye, obschie-svedeniya)"
+   }
+  ],
+  "part_numbers": [],
+  "symptoms_tr": [],
+  "history_tr": [],
+  "related": [
+   "driveshaft_left"
+  ],
+  "sources": [
+   "opelbook transmission/semiaxis (tehnicheskie-dannye, obschie-svedeniya)"
+  ]
+ },
+ {
+  "id": "cv_joint_outer_left",
+  "mesh": "part_cv_joint_outer_left",
+  "name_tr": "Dış homokinetik mafsal (sol)",
+  "system": "transmission",
+  "location_tr": "Aks milinin teker ucu, göbeğin içinde",
+  "function_tr": "Teker dönerken ve direksiyon kırılırken sabit hızla tork iletir; kanallı ucu göbeğe geçer.",
+  "description_tr": "",
+  "specs": [
+   {
+    "label": "Gres",
+    "value": "Opel P/N 90094176",
+    "verified": true,
+    "source": "opelbook img astra_1366"
+   }
+  ],
+  "part_numbers": [],
+  "symptoms_tr": [
+   "Tam kırıkken dönüşte tıkırtı"
+  ],
+  "history_tr": [],
+  "related": [
+   "driveshaft_left"
+  ],
+  "sources": [
+   "opelbook transmission/semiaxis (tehnicheskie-dannye, obschie-svedeniya)"
+  ]
+ },
+ {
+  "id": "driveshaft_right",
+  "mesh": "part_driveshaft_right",
+  "name_tr": "Aks mili (sağ)",
+  "system": "transmission",
+  "location_tr": "Diferansiyelden ön göbeğe",
+  "function_tr": "Diferansiyel yan dişlisinin torkunu tekere taşır; iki ucundaki mafsallar süspansiyon ve direksiyon hareketine izin verir.",
+  "description_tr": "İç mafsal tripod tipindedir (opelbook: 2000 sonrası 1.8'de kesin; 1.6 AF13 için doğrulanmadı). Sağ milde titreşim sönümleyici vardır.",
+  "specs": [
+   {
+    "label": "Tip",
+    "value": "Çelik mil, iç ve dış homokinetik mafsallı",
+    "verified": true,
+    "source": "opelbook img astra_1366"
+   },
+   {
+    "label": "Mafsallar arası (model)",
+    "value": "750 mm",
+    "verified": false,
+    "source": "doğrulanmadı"
+   },
+   {
+    "label": "Titreşim sönümleyici konumu",
+    "value": "dış mafsaldan 332,0 mm (1.4 ve 1.6)",
+    "verified": true,
+    "source": "opelbook img astra_1366"
+   }
+  ],
+  "part_numbers": [],
+  "symptoms_tr": [
+   "Dönüşte tıkırtı (dış mafsal)",
+   "Körükten gres sızıntısı"
+  ],
+  "history_tr": [],
+  "related": [
+   "tripod_joint_right",
+   "cv_joint_outer_right",
+   "diff_side_gear_right"
+  ],
+  "sources": [
+   "opelbook transmission/semiaxis (tehnicheskie-dannye, obschie-svedeniya)"
+  ]
+ },
+ {
+  "id": "tripod_joint_right",
+  "mesh": "part_tripod_joint_right",
+  "name_tr": "İç homokinetik mafsal, tripod (sağ)",
+  "system": "transmission",
+  "location_tr": "Aks milinin şanzıman ucu",
+  "function_tr": "Mil boyunun kısalıp uzamasına ve açılanmasına izin verir; diferansiyel yan dişlisine kilit halkasıyla takılır.",
+  "description_tr": "",
+  "specs": [
+   {
+    "label": "Bağlantı",
+    "value": "Diferansiyele kilit halkasıyla",
+    "verified": true,
+    "source": "opelbook transmission/semiaxis (tehnicheskie-dannye, obschie-svedeniya)"
+   }
+  ],
+  "part_numbers": [],
+  "symptoms_tr": [],
+  "history_tr": [],
+  "related": [
+   "driveshaft_right"
+  ],
+  "sources": [
+   "opelbook transmission/semiaxis (tehnicheskie-dannye, obschie-svedeniya)"
+  ]
+ },
+ {
+  "id": "cv_joint_outer_right",
+  "mesh": "part_cv_joint_outer_right",
+  "name_tr": "Dış homokinetik mafsal (sağ)",
+  "system": "transmission",
+  "location_tr": "Aks milinin teker ucu, göbeğin içinde",
+  "function_tr": "Teker dönerken ve direksiyon kırılırken sabit hızla tork iletir; kanallı ucu göbeğe geçer.",
+  "description_tr": "",
+  "specs": [
+   {
+    "label": "Gres",
+    "value": "Opel P/N 90094176",
+    "verified": true,
+    "source": "opelbook img astra_1366"
+   }
+  ],
+  "part_numbers": [],
+  "symptoms_tr": [
+   "Tam kırıkken dönüşte tıkırtı"
+  ],
+  "history_tr": [],
+  "related": [
+   "driveshaft_right"
+  ],
+  "sources": [
+   "opelbook transmission/semiaxis (tehnicheskie-dannye, obschie-svedeniya)"
+  ]
+ },
+ {
+  "id": "steering_rack",
+  "mesh": "part_steering_rack",
+  "name_tr": "Kremayer (dişli çubuk)",
+  "system": "steering",
+  "location_tr": "Motorun arkasında, ön aksın gerisinde",
+  "function_tr": "Pinyonun dönüşünü sağa-sola kaymaya çevirir; uçlarındaki rotları iter-çeker.",
+  "description_tr": "Yerleşim yaklaşık; pinyon sol tarafta (LHD).",
+  "specs": [
+   {
+    "label": "Tip",
+    "value": "Kremayer-pinyon, hidrolik (elektrik pompalı) yardımlı",
+    "verified": true,
+    "source": "opelbook chassis/suspension obschie-svedeniya; chassis/steering"
+   },
+   {
+    "label": "Direksiyon oranı",
+    "value": "17:1",
+    "verified": true,
+    "source": "opelbook img astra_0861"
+   },
+   {
+    "label": "Kremayer stroku (model)",
+    "value": "±72.9 mm (10,1 m dönüş çapına kalibre)",
+    "verified": false,
+    "source": "doğrulanmadı"
+   },
+   {
+    "label": "Pinyon etkin yarıçapı (model)",
+    "value": "7.85 mm (17:1'den)",
+    "verified": false,
+    "source": "doğrulanmadı"
+   },
+   {
+    "label": "Simit kilitten kilide (model)",
+    "value": "±532° (Ajan C: ±520°)",
+    "verified": false,
+    "source": "doğrulanmadı"
+   }
+  ],
+  "part_numbers": [],
+  "symptoms_tr": [],
+  "history_tr": [],
+  "related": [
+   "steering_pinion",
+   "tierod_left",
+   "tierod_right"
+  ],
+  "sources": [
+   "opelbook chassis/suspension obschie-svedeniya; chassis/steering"
+  ]
+ },
+ {
+  "id": "steering_rack_housing",
+  "mesh": "part_steering_rack_housing",
+  "name_tr": "Direksiyon kutusu gövdesi ve körükleri",
+  "system": "steering",
+  "location_tr": "Ön aks gerisinde, motorun arkasında",
+  "function_tr": "Kremayeri taşır ve korur; körükler rot iç mafsallarını kirden korur.",
+  "description_tr": "Opelbook'a göre direksiyon kutusu ön traverse bağlıdır; elektrikli hidrolik pompa kutuyla tek ünitedir (bay.glb'deki pompa konumu bununla çelişebilir).",
+  "specs": [
+   {
+    "label": "Yerleşim",
+    "value": "Ön traverse (podramnik) bağlı",
+    "verified": true,
+    "source": "opelbook chassis/suspension obschie-svedeniya; chassis/steering"
+   }
+  ],
+  "part_numbers": [],
+  "symptoms_tr": [
+   "Körük yırtığı",
+   "Hidrolik sızıntı"
+  ],
+  "history_tr": [],
+  "related": [
+   "steering_rack",
+   "steering_pinion_housing"
+  ],
+  "sources": [
+   "opelbook chassis/suspension obschie-svedeniya; chassis/steering"
+  ]
+ },
+ {
+  "id": "steering_pinion_housing",
+  "mesh": "part_steering_pinion_housing",
+  "name_tr": "Pinyon ve valf gövdesi",
+  "system": "steering",
+  "location_tr": "Kremayer gövdesinin sol ucu, sürücü tarafı",
+  "function_tr": "Pinyonu yataklar; hidrolik valfi taşır.",
+  "description_tr": "",
+  "specs": [],
+  "part_numbers": [],
+  "symptoms_tr": [],
+  "history_tr": [],
+  "related": [
+   "steering_pinion",
+   "steering_rack_housing"
+  ],
+  "sources": [
+   "opelbook chassis/suspension obschie-svedeniya; chassis/steering"
+  ]
+ },
+ {
+  "id": "steering_pinion",
+  "mesh": "part_steering_pinion",
+  "name_tr": "Direksiyon pinyonu",
+  "system": "steering",
+  "location_tr": "Pinyon gövdesinin içinde",
+  "function_tr": "Ara milden gelen dönüşü kremayere iletir.",
+  "description_tr": "7 diş görsel; hatve yarıçapı kinematik değerle aynı.",
+  "specs": [
+   {
+    "label": "Etkin yarıçap (model)",
+    "value": "7.85 mm",
+    "verified": false,
+    "source": "doğrulanmadı"
+   }
+  ],
+  "part_numbers": [],
+  "symptoms_tr": [],
+  "history_tr": [],
+  "related": [
+   "steering_rack",
+   "steering_intermediate_shaft"
+  ],
+  "sources": [
+   "opelbook chassis/suspension obschie-svedeniya; chassis/steering"
+  ]
+ },
+ {
+  "id": "steering_intermediate_shaft",
+  "mesh": "part_steering_intermediate_shaft",
+  "name_tr": "Direksiyon ara mili (iki kardanlı)",
+  "system": "steering",
+  "location_tr": "Sürücü ayak boşluğundan torpido duvarından geçerek pinyona",
+  "function_tr": "Kolonu pinyona bağlar; iki kardan mafsalı açı farkını karşılar. Sökülemez, arızada komple değişir.",
+  "description_tr": "",
+  "specs": [
+   {
+    "label": "Mafsal",
+    "value": "2 kardan mafsal",
+    "verified": true,
+    "source": "opelbook chassis/steering promezhutochnyy-val"
+   }
+  ],
+  "part_numbers": [],
+  "symptoms_tr": [],
+  "history_tr": [],
+  "related": [
+   "steering_column_lower_shaft",
+   "steering_pinion"
+  ],
+  "sources": [
+   "opelbook chassis/steering promezhutochnyy-val-rulevoy-kolonki"
+  ]
+ },
+ {
+  "id": "steering_column_lower_shaft",
+  "mesh": "part_steering_column_lower_shaft",
+  "name_tr": "Direksiyon kolonu alt mili",
+  "system": "steering",
+  "location_tr": "Kolon borusunun ucu, ilk kardan mafsalı",
+  "function_tr": "Simidin dönüşünü ara mile aktarır.",
+  "description_tr": "Kolon gövdesi interior.glb'dedir.",
+  "specs": [],
+  "part_numbers": [],
+  "symptoms_tr": [],
+  "history_tr": [],
+  "related": [
+   "steering_intermediate_shaft"
+  ],
+  "sources": [
+   "opelbook chassis/suspension obschie-svedeniya; chassis/steering"
+  ]
+ },
+ {
+  "id": "tierod_left",
+  "mesh": "part_tierod_left",
+  "name_tr": "Rot kolu ve rot başı (sol)",
+  "system": "steering",
+  "location_tr": "Kremayer ucundan aks taşıyıcısının koluna",
+  "function_tr": "Kremayerin kaymasını aks taşıyıcısına iletir; boyu çevrilerek ön düzlük (toe) ayarlanır.",
+  "description_tr": "Rot kremayere vidalıdır, rot başı rota vidalıdır.",
+  "specs": [
+   {
+    "label": "Boy, mafsal merkezleri (model)",
+    "value": "286.6 mm",
+    "verified": false,
+    "source": "doğrulanmadı"
+   },
+   {
+    "label": "Ön düzlük (toe)",
+    "value": "+0°00' ±20' (2000+)",
+    "verified": true,
+    "source": "opelbook chassis/suspension tehnicheskie-dannye (img astra_0859-0861)"
+   }
+  ],
+  "part_numbers": [],
+  "symptoms_tr": [
+   "Direksiyonda boşluk",
+   "Lastik iç kenarı aşınması"
+  ],
+  "history_tr": [],
+  "related": [
+   "steering_rack",
+   "front_knuckle_fl"
+  ],
+  "sources": [
+   "opelbook chassis/steering rulevye-tyagi, nakonechniki"
+  ]
+ },
+ {
+  "id": "tierod_right",
+  "mesh": "part_tierod_right",
+  "name_tr": "Rot kolu ve rot başı (sağ)",
+  "system": "steering",
+  "location_tr": "Kremayer ucundan aks taşıyıcısının koluna",
+  "function_tr": "Kremayerin kaymasını aks taşıyıcısına iletir; boyu çevrilerek ön düzlük (toe) ayarlanır.",
+  "description_tr": "Rot kremayere vidalıdır, rot başı rota vidalıdır.",
+  "specs": [
+   {
+    "label": "Boy, mafsal merkezleri (model)",
+    "value": "286.6 mm",
+    "verified": false,
+    "source": "doğrulanmadı"
+   },
+   {
+    "label": "Ön düzlük (toe)",
+    "value": "+0°00' ±20' (2000+)",
+    "verified": true,
+    "source": "opelbook chassis/suspension tehnicheskie-dannye (img astra_0859-0861)"
+   }
+  ],
+  "part_numbers": [],
+  "symptoms_tr": [
+   "Direksiyonda boşluk",
+   "Lastik iç kenarı aşınması"
+  ],
+  "history_tr": [],
+  "related": [
+   "steering_rack",
+   "front_knuckle_fr"
+  ],
+  "sources": [
+   "opelbook chassis/steering rulevye-tyagi, nakonechniki"
+  ]
+ },
+ {
+  "id": "front_knuckle_fl",
+  "mesh": "part_front_knuckle_fl",
+  "name_tr": "Aks taşıyıcısı / porya (sol ön)",
+  "system": "suspension",
+  "location_tr": "Ön tekerin içinde",
+  "function_tr": "Göbek rulmanını, fren kaliperini ve rot kolunu taşır; amortisöre iki cıvatayla, salıncağa rotille bağlanır, pivot ekseni etrafında döner.",
+  "description_tr": "Amortisör bağlantı cıvataları kamber ayarını da belirler (opelbook).",
+  "specs": [
+   {
+    "label": "Kaster",
+    "value": "3°30' ±30' (2000+, standart)",
+    "verified": true,
+    "source": "opelbook chassis/suspension tehnicheskie-dannye (img astra_0859-0861)"
+   },
+   {
+    "label": "Kamber",
+    "value": "-1°00' ±30' (2000+, standart)",
+    "verified": true,
+    "source": "opelbook chassis/suspension tehnicheskie-dannye (img astra_0859-0861)"
+   },
+   {
+    "label": "Viraj ön açıklığı",
+    "value": "iç teker 20°'de 1°20' ±45'",
+    "verified": true,
+    "source": "opelbook chassis/suspension tehnicheskie-dannye (img astra_0859-0861)"
+   },
+   {
+    "label": "Pivot eğimi KPI (model)",
+    "value": "7.6°",
+    "verified": false,
+    "source": "doğrulanmadı"
+   },
+   {
+    "label": "Rot kolu boyu (model)",
+    "value": "135 mm, içe açı 0.93° (Ackermann kalibrasyonu)",
+    "verified": false,
+    "source": "doğrulanmadı"
+   }
+  ],
+  "part_numbers": [],
+  "symptoms_tr": [],
+  "history_tr": [],
+  "related": [
+   "front_strut_fl",
+   "lower_control_arm_fl",
+   "wheel_hub_fl",
+   "tierod_left"
+  ],
+  "sources": [
+   "opelbook chassis/suspension kronshteyn-stupicy",
+   "opelbook chassis/suspension tehnicheskie-dannye (img astra_0859-0861)"
+  ]
+ },
+ {
+  "id": "front_strut_fl",
+  "mesh": "part_front_strut_fl",
+  "name_tr": "McPherson amortisör ve helezon yay (sol ön)",
+  "system": "suspension",
+  "location_tr": "Dodik kulesinden aks taşıyıcısına",
+  "function_tr": "Aracı taşır ve salınımı söndürür; üst yatağı sayesinde direksiyonla birlikte döner.",
+  "description_tr": "Üst yatak modelde y≈1,26'da (kaster 3,5° gereği); bay.glb'deki dodik kulesi y=1,05'te, aradaki fark raporda.",
+  "specs": [
+   {
+    "label": "Amortisör",
+    "value": "Gazlı (pnömatik)",
+    "verified": true,
+    "source": "opelbook chassis/suspension tehnicheskie-dannye (img astra_0859-0861)"
+   },
+   {
+    "label": "Değişim",
+    "value": "Çift olarak değiştirilir",
+    "verified": true,
+    "source": "opelbook stoyka-peredney-podveski"
+   }
+  ],
+  "part_numbers": [],
+  "symptoms_tr": [
+   "Tümseklerde vuruntu",
+   "Yağ sızıntısı"
+  ],
+  "history_tr": [],
+  "related": [
+   "front_knuckle_fl",
+   "strut_mount_left"
+  ],
+  "sources": [
+   "opelbook chassis/suspension stoyka-peredney-podveski",
+   "opelbook chassis/suspension tehnicheskie-dannye (img astra_0859-0861)"
+  ]
+ },
+ {
+  "id": "lower_control_arm_fl",
+  "mesh": "part_lower_control_arm_fl",
+  "name_tr": "Alt salıncak ve rotil (sol ön)",
+  "system": "suspension",
+  "location_tr": "Ön traversten aks taşıyıcısına",
+  "function_tr": "Tekerin alt ucunu konumlar; rotil taşıyıcının pivot ekseninin alt noktasıdır.",
+  "description_tr": "Rotil salıncağa cıvatalı, taşıyıcıya kelepçeli (opelbook). Ön traverse ve viraj demiri modellenmedi.",
+  "specs": [
+   {
+    "label": "Rotil bağlantısı",
+    "value": "Salıncağa cıvatalı, taşıyıcıya sıkma cıvatalı kelepçe",
+    "verified": true,
+    "source": "opelbook chassis/suspension sharovaya-opora"
+   }
+  ],
+  "part_numbers": [],
+  "symptoms_tr": [
+   "Rotil boşluğu: tıkırtı"
+  ],
+  "history_tr": [],
+  "related": [
+   "front_knuckle_fl"
+  ],
+  "sources": [
+   "opelbook chassis/suspension rychag-podveski, sharovaya-opora"
+  ]
+ },
+ {
+  "id": "wheel_hub_fl",
+  "mesh": "part_wheel_hub_fl",
+  "name_tr": "Ön teker göbeği (sol ön)",
+  "system": "suspension",
+  "location_tr": "Aks taşıyıcısında, fren diskinin arkasında",
+  "function_tr": "Disk ve jant buna bağlanır; dış homokinetik mafsalın kanallı ucu göbeğe geçer.",
+  "description_tr": "Rulman boşluğu ayarlanmaz (opelbook).",
+  "specs": [
+   {
+    "label": "Bijon düzeni",
+    "value": "4 delik (model)",
+    "verified": false,
+    "source": "doğrulanmadı"
+   }
+  ],
+  "part_numbers": [],
+  "symptoms_tr": [
+   "Uğultu (rulman)"
+  ],
+  "history_tr": [],
+  "related": [
+   "front_knuckle_fl",
+   "cv_joint_outer_left"
+  ],
+  "sources": [
+   "opelbook chassis/suspension podshipniki-perednego-kolesa"
+  ]
+ },
+ {
+  "id": "front_knuckle_fr",
+  "mesh": "part_front_knuckle_fr",
+  "name_tr": "Aks taşıyıcısı / porya (sağ ön)",
+  "system": "suspension",
+  "location_tr": "Ön tekerin içinde",
+  "function_tr": "Göbek rulmanını, fren kaliperini ve rot kolunu taşır; amortisöre iki cıvatayla, salıncağa rotille bağlanır, pivot ekseni etrafında döner.",
+  "description_tr": "Amortisör bağlantı cıvataları kamber ayarını da belirler (opelbook).",
+  "specs": [
+   {
+    "label": "Kaster",
+    "value": "3°30' ±30' (2000+, standart)",
+    "verified": true,
+    "source": "opelbook chassis/suspension tehnicheskie-dannye (img astra_0859-0861)"
+   },
+   {
+    "label": "Kamber",
+    "value": "-1°00' ±30' (2000+, standart)",
+    "verified": true,
+    "source": "opelbook chassis/suspension tehnicheskie-dannye (img astra_0859-0861)"
+   },
+   {
+    "label": "Viraj ön açıklığı",
+    "value": "iç teker 20°'de 1°20' ±45'",
+    "verified": true,
+    "source": "opelbook chassis/suspension tehnicheskie-dannye (img astra_0859-0861)"
+   },
+   {
+    "label": "Pivot eğimi KPI (model)",
+    "value": "7.6°",
+    "verified": false,
+    "source": "doğrulanmadı"
+   },
+   {
+    "label": "Rot kolu boyu (model)",
+    "value": "135 mm, içe açı 0.93° (Ackermann kalibrasyonu)",
+    "verified": false,
+    "source": "doğrulanmadı"
+   }
+  ],
+  "part_numbers": [],
+  "symptoms_tr": [],
+  "history_tr": [],
+  "related": [
+   "front_strut_fr",
+   "lower_control_arm_fr",
+   "wheel_hub_fr",
+   "tierod_right"
+  ],
+  "sources": [
+   "opelbook chassis/suspension kronshteyn-stupicy",
+   "opelbook chassis/suspension tehnicheskie-dannye (img astra_0859-0861)"
+  ]
+ },
+ {
+  "id": "front_strut_fr",
+  "mesh": "part_front_strut_fr",
+  "name_tr": "McPherson amortisör ve helezon yay (sağ ön)",
+  "system": "suspension",
+  "location_tr": "Dodik kulesinden aks taşıyıcısına",
+  "function_tr": "Aracı taşır ve salınımı söndürür; üst yatağı sayesinde direksiyonla birlikte döner.",
+  "description_tr": "Üst yatak modelde y≈1,26'da (kaster 3,5° gereği); bay.glb'deki dodik kulesi y=1,05'te, aradaki fark raporda.",
+  "specs": [
+   {
+    "label": "Amortisör",
+    "value": "Gazlı (pnömatik)",
+    "verified": true,
+    "source": "opelbook chassis/suspension tehnicheskie-dannye (img astra_0859-0861)"
+   },
+   {
+    "label": "Değişim",
+    "value": "Çift olarak değiştirilir",
+    "verified": true,
+    "source": "opelbook stoyka-peredney-podveski"
+   }
+  ],
+  "part_numbers": [],
+  "symptoms_tr": [
+   "Tümseklerde vuruntu",
+   "Yağ sızıntısı"
+  ],
+  "history_tr": [],
+  "related": [
+   "front_knuckle_fr",
+   "strut_mount_right"
+  ],
+  "sources": [
+   "opelbook chassis/suspension stoyka-peredney-podveski",
+   "opelbook chassis/suspension tehnicheskie-dannye (img astra_0859-0861)"
+  ]
+ },
+ {
+  "id": "lower_control_arm_fr",
+  "mesh": "part_lower_control_arm_fr",
+  "name_tr": "Alt salıncak ve rotil (sağ ön)",
+  "system": "suspension",
+  "location_tr": "Ön traversten aks taşıyıcısına",
+  "function_tr": "Tekerin alt ucunu konumlar; rotil taşıyıcının pivot ekseninin alt noktasıdır.",
+  "description_tr": "Rotil salıncağa cıvatalı, taşıyıcıya kelepçeli (opelbook). Ön traverse ve viraj demiri modellenmedi.",
+  "specs": [
+   {
+    "label": "Rotil bağlantısı",
+    "value": "Salıncağa cıvatalı, taşıyıcıya sıkma cıvatalı kelepçe",
+    "verified": true,
+    "source": "opelbook chassis/suspension sharovaya-opora"
+   }
+  ],
+  "part_numbers": [],
+  "symptoms_tr": [
+   "Rotil boşluğu: tıkırtı"
+  ],
+  "history_tr": [],
+  "related": [
+   "front_knuckle_fr"
+  ],
+  "sources": [
+   "opelbook chassis/suspension rychag-podveski, sharovaya-opora"
+  ]
+ },
+ {
+  "id": "wheel_hub_fr",
+  "mesh": "part_wheel_hub_fr",
+  "name_tr": "Ön teker göbeği (sağ ön)",
+  "system": "suspension",
+  "location_tr": "Aks taşıyıcısında, fren diskinin arkasında",
+  "function_tr": "Disk ve jant buna bağlanır; dış homokinetik mafsalın kanallı ucu göbeğe geçer.",
+  "description_tr": "Rulman boşluğu ayarlanmaz (opelbook).",
+  "specs": [
+   {
+    "label": "Bijon düzeni",
+    "value": "4 delik (model)",
+    "verified": false,
+    "source": "doğrulanmadı"
+   }
+  ],
+  "part_numbers": [],
+  "symptoms_tr": [
+   "Uğultu (rulman)"
+  ],
+  "history_tr": [],
+  "related": [
+   "front_knuckle_fr",
+   "cv_joint_outer_right"
+  ],
+  "sources": [
+   "opelbook chassis/suspension podshipniki-perednego-kolesa"
+  ]
+ },
+ {
+  "id": "rear_twist_beam",
+  "mesh": "part_rear_twist_beam",
+  "name_tr": "Arka burulma kirişi ve arka kollar",
+  "system": "suspension",
+  "location_tr": "Arka aks, yakıt deposunun arkası",
+  "function_tr": "İki arka kolu birbirine bağlayan burulma kirişi; yarı bağımsız arka süspansiyon.",
+  "description_tr": "Kiriş kesiti ve kol yerleşimi yaklaşık.",
+  "specs": [
+   {
+    "label": "Tip",
+    "value": "Yarı bağımsız, burulma kirişli, arka kollu",
+    "verified": true,
+    "source": "opelbook chassis/suspension tehnicheskie-dannye (img astra_0859-0861)"
+   },
+   {
+    "label": "Arka kamber",
+    "value": "-1°45' ±30' (Caravan, 2000+)",
+    "verified": true,
+    "source": "opelbook chassis/suspension tehnicheskie-dannye (img astra_0859-0861)"
+   },
+   {
+    "label": "Arka toe",
+    "value": "0°12' +30'/-20' (Caravan, standart)",
+    "verified": true,
+    "source": "opelbook chassis/suspension tehnicheskie-dannye (img astra_0859-0861)"
+   }
+  ],
+  "part_numbers": [],
+  "symptoms_tr": [],
+  "history_tr": [],
+  "related": [
+   "rear_spring_rl",
+   "rear_spring_rr",
+   "rear_shock_rl",
+   "rear_shock_rr"
+  ],
+  "sources": [
+   "opelbook chassis/suspension torsionnaya-balka",
+   "opelbook chassis/suspension tehnicheskie-dannye (img astra_0859-0861)"
+  ]
+ },
+ {
+  "id": "rear_spring_rl",
+  "mesh": "part_rear_spring_rl",
+  "name_tr": "Arka helezon yay (sol arka)",
+  "system": "suspension",
+  "location_tr": "Arka kol ile gövde altı arası",
+  "function_tr": "Arka aksı taşır.",
+  "description_tr": "Konik/fıçı biçimli yay.",
+  "specs": [
+   {
+    "label": "Yay tablası - gövde arası (montaj)",
+    "value": "168 ±1 mm (sedan/hatchback); Caravan için verilmedi",
+    "verified": false,
+    "source": "opelbook torsionnaya-balka adım B"
+   }
+  ],
+  "part_numbers": [],
+  "symptoms_tr": [],
+  "history_tr": [],
+  "related": [
+   "rear_twist_beam"
+  ],
+  "sources": [
+   "opelbook chassis/suspension pruzhiny-zadney-podveski",
+   "opelbook torsionnaya-balka"
+  ]
+ },
+ {
+  "id": "rear_shock_rl",
+  "mesh": "part_rear_shock_rl",
+  "name_tr": "Arka amortisör (sol arka)",
+  "system": "suspension",
+  "location_tr": "Arka kolun ucundan gövdeye",
+  "function_tr": "Arka aksın salınımını söndürür.",
+  "description_tr": "",
+  "specs": [
+   {
+    "label": "Tip",
+    "value": "Teleskopik",
+    "verified": true,
+    "source": "opelbook chassis/suspension tehnicheskie-dannye (img astra_0859-0861)"
+   }
+  ],
+  "part_numbers": [],
+  "symptoms_tr": [
+   "Yağ sızıntısı",
+   "Arka sallanma"
+  ],
+  "history_tr": [],
+  "related": [
+   "rear_twist_beam"
+  ],
+  "sources": [
+   "opelbook chassis/suspension zadnie-amortizatory",
+   "docs/02-foto-analiz-raporu.md"
+  ]
+ },
+ {
+  "id": "wheel_hub_rl",
+  "mesh": "part_wheel_hub_rl",
+  "name_tr": "Arka teker göbeği (sol arka)",
+  "system": "suspension",
+  "location_tr": "Arka kolun ucundaki taşıyıcıda",
+  "function_tr": "Arka kampana ve jant buna bağlanır; rulmanla tek parça, sökülmez.",
+  "description_tr": "",
+  "specs": [
+   {
+    "label": "Rulman eksenel/radyal salgı",
+    "value": "≤ 0,05 mm",
+    "verified": true,
+    "source": "opelbook img astra_0861"
+   }
+  ],
+  "part_numbers": [],
+  "symptoms_tr": [],
+  "history_tr": [],
+  "related": [
+   "rear_twist_beam"
+  ],
+  "sources": [
+   "opelbook chassis/suspension podshipniki-zadnih-koles"
+  ]
+ },
+ {
+  "id": "rear_spring_rr",
+  "mesh": "part_rear_spring_rr",
+  "name_tr": "Arka helezon yay (sağ arka)",
+  "system": "suspension",
+  "location_tr": "Arka kol ile gövde altı arası",
+  "function_tr": "Arka aksı taşır.",
+  "description_tr": "Konik/fıçı biçimli yay.",
+  "specs": [
+   {
+    "label": "Yay tablası - gövde arası (montaj)",
+    "value": "168 ±1 mm (sedan/hatchback); Caravan için verilmedi",
+    "verified": false,
+    "source": "opelbook torsionnaya-balka adım B"
+   }
+  ],
+  "part_numbers": [],
+  "symptoms_tr": [],
+  "history_tr": [],
+  "related": [
+   "rear_twist_beam"
+  ],
+  "sources": [
+   "opelbook chassis/suspension pruzhiny-zadney-podveski",
+   "opelbook torsionnaya-balka"
+  ]
+ },
+ {
+  "id": "rear_shock_rr",
+  "mesh": "part_rear_shock_rr",
+  "name_tr": "Arka amortisör (sağ arka)",
+  "system": "suspension",
+  "location_tr": "Arka kolun ucundan gövdeye",
+  "function_tr": "Arka aksın salınımını söndürür.",
+  "description_tr": "",
+  "specs": [
+   {
+    "label": "Tip",
+    "value": "Teleskopik",
+    "verified": true,
+    "source": "opelbook chassis/suspension tehnicheskie-dannye (img astra_0859-0861)"
+   }
+  ],
+  "part_numbers": [],
+  "symptoms_tr": [
+   "Yağ sızıntısı",
+   "Arka sallanma"
+  ],
+  "history_tr": [
+   "2024 muayenesi: arka sağ amortisör kaçırıyordu; sonra onarılmış olmalı (docs/02)"
+  ],
+  "related": [
+   "rear_twist_beam"
+  ],
+  "sources": [
+   "opelbook chassis/suspension zadnie-amortizatory",
+   "docs/02-foto-analiz-raporu.md"
+  ]
+ },
+ {
+  "id": "wheel_hub_rr",
+  "mesh": "part_wheel_hub_rr",
+  "name_tr": "Arka teker göbeği (sağ arka)",
+  "system": "suspension",
+  "location_tr": "Arka kolun ucundaki taşıyıcıda",
+  "function_tr": "Arka kampana ve jant buna bağlanır; rulmanla tek parça, sökülmez.",
+  "description_tr": "",
+  "specs": [
+   {
+    "label": "Rulman eksenel/radyal salgı",
+    "value": "≤ 0,05 mm",
+    "verified": true,
+    "source": "opelbook img astra_0861"
+   }
+  ],
+  "part_numbers": [],
+  "symptoms_tr": [],
+  "history_tr": [],
+  "related": [
+   "rear_twist_beam"
+  ],
+  "sources": [
+   "opelbook chassis/suspension podshipniki-zadnih-koles"
+  ]
+ }
+]

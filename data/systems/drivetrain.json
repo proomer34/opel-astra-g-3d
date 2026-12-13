@@ -1,0 +1,770 @@
+{
+ "_note": "Ajan B3 (chassis_build.py) üretir. Koordinatlar Blender metre (docs/05). verified:false değerler uygulamanın kalibrasyonunu ezmez (D2). Geometri her zaman GLB anchor/extras'tan okunmalı; buradaki sayılar aynı modelin kopyasıdır.",
+ "engine": {
+  "power_kw": {
+   "value": 74,
+   "rpm": 6000,
+   "verified": true,
+   "source": "ADAC"
+  },
+  "torque_nm": {
+   "value": 150,
+   "rpm": 3600,
+   "verified": true,
+   "source": "ADAC"
+  }
+ },
+ "transmission": {
+  "type": {
+   "value": "AF13 (Aisin AW 50-40LE), 4 ileri + 1 geri, tork konvertörlü",
+   "verified": true,
+   "source": "opelbook img astra_1350; docs/09"
+  },
+  "gear_ratios": {
+   "1": {
+    "value": 2.875,
+    "verified": false,
+    "note": "docs/09 §1 başlangıç değeri, doğrulanmadı"
+   },
+   "2": {
+    "value": 1.568,
+    "verified": false,
+    "note": "docs/09 §1 başlangıç değeri, doğrulanmadı"
+   },
+   "3": {
+    "value": 1.0,
+    "verified": false,
+    "note": "docs/09 §1 başlangıç değeri, doğrulanmadı"
+   },
+   "4": {
+    "value": 0.697,
+    "verified": false,
+    "note": "docs/09 §1 başlangıç değeri, doğrulanmadı"
+   },
+   "R": {
+    "value": 2.3,
+    "verified": false,
+    "note": "docs/09 §1 başlangıç değeri, doğrulanmadı"
+   }
+  },
+  "final_drive": {
+   "value": null,
+   "verified": false,
+   "note": "uygulamada kalibre edilir (D2: 4,40); kaynak yok"
+  },
+  "diff_side_to_spider_ratio": {
+   "value": 1.5,
+   "verified": false,
+   "note": "görsel diş oranı 15/10"
+  }
+ },
+ "steering": {
+  "ratio": {
+   "value": 17.0,
+   "verified": true,
+   "source": "opelbook img astra_0861"
+  },
+  "turning_circle_m": {
+   "value": 10.1,
+   "verified": true,
+   "source": "ADAC"
+  },
+  "steering_wheel_lock_deg": {
+   "value": 532.2,
+   "verified": false,
+   "note": "geometriden: stroke / pinyon yarıçapı; Ajan C ±520°"
+  },
+  "rack_travel_m": {
+   "value": 0.07288,
+   "verified": false,
+   "note": "10,1 m dönüş çapı için (dış teker = asin(L/R))"
+  },
+  "pinion_radius_m_per_rad": {
+   "value": 0.007846,
+   "verified": false,
+   "note": "merkezde 17:1 oranından"
+  },
+  "lock_inner_deg": {
+   "value": 36.36,
+   "verified": false,
+   "note": "doğrulanmadı"
+  },
+  "lock_outer_deg": {
+   "value": 31.13,
+   "verified": false,
+   "note": "doğrulanmadı"
+  },
+  "toe_out_on_turn_deg_at_inner_20": {
+   "value": 1.3333,
+   "target": 1.3333,
+   "verified": true,
+   "source": "opelbook img astra_0860 (1°20' ±45')"
+  },
+  "sign": "simit + = sola (sürücüden bakınca saat yönü tersi); kremayer + = +X; taşıyıcı + = sola"
+ },
+ "geometry": {
+  "wheelbase_m": {
+   "value": 2.611,
+   "verified": false,
+   "note": "common.py (ADAC 2,606)"
+  },
+  "caster_deg": {
+   "value": 3.5,
+   "verified": true,
+   "source": "opelbook chassis/suspension tehnicheskie-dannye (img astra_0859-0861)"
+  },
+  "rack_center": {
+   "value": [
+    0.0,
+    1.125,
+    0.285
+   ],
+   "verified": false,
+   "note": "doğrulanmadı"
+  },
+  "rack_inner_joint_x_m": {
+   "value": 0.37,
+   "verified": false,
+   "note": "doğrulanmadı"
+  },
+  "pinion_center": {
+   "value": [
+    -0.27,
+    1.1408,
+    0.2961
+   ],
+   "verified": false,
+   "note": "doğrulanmadı"
+  },
+  "pinion_axis": {
+   "value": [
+    0.0,
+    -0.5736,
+    0.8192
+   ],
+   "verified": false,
+   "note": "doğrulanmadı"
+  },
+  "ujoint_upper": {
+   "value": [
+    -0.37,
+    0.8525,
+    0.7472
+   ],
+   "verified": false,
+   "note": "doğrulanmadı"
+  },
+  "ujoint_lower": {
+   "value": [
+    -0.27,
+    1.0806,
+    0.3821
+   ],
+   "verified": false,
+   "note": "doğrulanmadı"
+  },
+  "knuckle_arm_length_m": {
+   "value": 0.135,
+   "verified": false,
+   "note": "doğrulanmadı"
+  },
+  "knuckle_arm_inward_deg": {
+   "value": 0.9345,
+   "verified": false,
+   "note": "Ackermann: iç 20° -> dış 18°40' kalibrasyonu"
+  },
+  "corners": {
+   "fl": {
+    "ball_joint": [
+     -0.668,
+     1.31,
+     0.165
+    ],
+    "strut_top": [
+     -0.575,
+     1.2672,
+     0.865
+    ],
+    "steer_axis": [
+     0.13146,
+     -0.06052,
+     0.98947
+    ],
+    "tierod_outer": [
+     -0.6525,
+     1.1689,
+     0.265
+    ],
+    "tierod_inner_rest": [
+     -0.37,
+     1.125,
+     0.285
+    ],
+    "tierod_length_m": 0.2866,
+    "cv_outer_center": [
+     -0.595,
+     1.3055,
+     0.3075
+    ],
+    "verified": false
+   },
+   "fr": {
+    "ball_joint": [
+     0.668,
+     1.31,
+     0.165
+    ],
+    "strut_top": [
+     0.575,
+     1.2672,
+     0.865
+    ],
+    "steer_axis": [
+     -0.13146,
+     -0.06052,
+     0.98947
+    ],
+    "tierod_outer": [
+     0.6525,
+     1.1689,
+     0.265
+    ],
+    "tierod_inner_rest": [
+     0.37,
+     1.125,
+     0.285
+    ],
+    "tierod_length_m": 0.2866,
+    "cv_outer_center": [
+     0.595,
+     1.3055,
+     0.3075
+    ],
+    "verified": false
+   }
+  },
+  "driveshafts": {
+   "left": {
+    "inner": [
+     -0.505,
+     1.29,
+     0.3
+    ],
+    "outer": [
+     -0.595,
+     1.3055,
+     0.3075
+    ],
+    "length_m": 0.0916,
+    "spin_axis": [
+     -0.98219,
+     0.16915,
+     0.08185
+    ],
+    "verified": false
+   },
+   "right": {
+    "inner": [
+     -0.155,
+     1.29,
+     0.3
+    ],
+    "outer": [
+     0.595,
+     1.3055,
+     0.3075
+    ],
+    "length_m": 0.7502,
+    "spin_axis": [
+     -0.99974,
+     -0.02066,
+     -0.01
+    ],
+    "verified": false
+   }
+  },
+  "rear": {
+   "rl": {
+    "arm_pivot": [
+     -0.585,
+     -0.86,
+     0.24
+    ],
+    "spring_seat": [
+     -0.49,
+     -1.28,
+     0.278
+    ],
+    "shock_lower": [
+     -0.548,
+     -1.455,
+     0.25
+    ],
+    "shock_upper": [
+     -0.535,
+     -1.535,
+     0.555
+    ],
+    "verified": false
+   },
+   "rr": {
+    "arm_pivot": [
+     0.585,
+     -0.86,
+     0.24
+    ],
+    "spring_seat": [
+     0.49,
+     -1.28,
+     0.278
+    ],
+    "shock_lower": [
+     0.548,
+     -1.455,
+     0.25
+    ],
+    "shock_upper": [
+     0.535,
+     -1.535,
+     0.555
+    ],
+    "verified": false
+   }
+  }
+ },
+ "pivots": {
+  "dt_rot_flexplate": {
+   "kind": "spin",
+   "source": "engine",
+   "axis": [
+    -1,
+    0,
+    0
+   ],
+   "ratio": 1,
+   "loc": [
+    -0.17,
+    1.4,
+    0.38
+   ],
+   "parent": null
+  },
+  "dt_rot_tc_impeller": {
+   "kind": "spin",
+   "source": "engine",
+   "axis": [
+    -1,
+    0,
+    0
+   ],
+   "ratio": 1,
+   "loc": [
+    -0.2525,
+    1.4,
+    0.38
+   ],
+   "parent": null
+  },
+  "dt_rot_tc_turbine": {
+   "kind": "spin",
+   "source": "turbine",
+   "axis": [
+    -1,
+    0,
+    0
+   ],
+   "ratio": 1,
+   "loc": [
+    -0.2525,
+    1.4,
+    0.38
+   ],
+   "parent": null
+  },
+  "dt_rot_input_shaft": {
+   "kind": "spin",
+   "source": "turbine",
+   "axis": [
+    -1,
+    0,
+    0
+   ],
+   "ratio": 1,
+   "loc": [
+    -0.4,
+    1.4,
+    0.38
+   ],
+   "parent": null
+  },
+  "dt_rot_output_gear": {
+   "kind": "spin",
+   "source": "output",
+   "axis": [
+    -1,
+    0,
+    0
+   ],
+   "ratio": 1,
+   "loc": [
+    -0.42,
+    1.4,
+    0.38
+   ],
+   "parent": null
+  },
+  "dt_rot_diff_case": {
+   "kind": "spin",
+   "source": "diff",
+   "axis": [
+    -1,
+    0,
+    0
+   ],
+   "ratio": 1,
+   "loc": [
+    -0.36,
+    1.29,
+    0.3
+   ],
+   "parent": null
+  },
+  "dt_rot_diff_spider_1": {
+   "kind": "spin",
+   "source": "diff_spider",
+   "axis": [
+    0,
+    0,
+    -1
+   ],
+   "ratio": 1,
+   "side_to_spider_ratio": 1.5,
+   "frame": "parent",
+   "loc": [
+    -0.36,
+    1.29,
+    0.328
+   ],
+   "parent": "dt_rot_diff_case"
+  },
+  "dt_rot_diff_spider_2": {
+   "kind": "spin",
+   "source": "diff_spider",
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "ratio": 1,
+   "side_to_spider_ratio": 1.5,
+   "frame": "parent",
+   "loc": [
+    -0.36,
+    1.29,
+    0.272
+   ],
+   "parent": "dt_rot_diff_case"
+  },
+  "dt_rot_side_gear_left": {
+   "kind": "spin",
+   "source": "wheel_fl",
+   "axis": [
+    -1,
+    0,
+    0
+   ],
+   "ratio": 1,
+   "loc": [
+    -0.388,
+    1.29,
+    0.3
+   ],
+   "parent": null
+  },
+  "dt_rot_side_gear_right": {
+   "kind": "spin",
+   "source": "wheel_fr",
+   "axis": [
+    -1,
+    0,
+    0
+   ],
+   "ratio": 1,
+   "loc": [
+    -0.332,
+    1.29,
+    0.3
+   ],
+   "parent": null
+  },
+  "dt_slide_rack": {
+   "kind": "slide",
+   "source": "rack",
+   "axis": [
+    1,
+    0,
+    0
+   ],
+   "travel_max_m": 0.07288,
+   "pinion_radius_m": 0.007846,
+   "per_rad_steering_m": 0.007846,
+   "note": "kremayer_x = simit_açısı(rad, + sola) * per_rad_steering_m; doğrulanmadı",
+   "loc": [
+    0.0,
+    1.125,
+    0.285
+   ],
+   "parent": null
+  },
+  "dt_rot_pinion": {
+   "kind": "angle",
+   "source": "steering_wheel",
+   "axis": [
+    0.0,
+    -0.57358,
+    0.81915
+   ],
+   "ratio": 1,
+   "loc": [
+    -0.27,
+    1.14085,
+    0.2961
+   ],
+   "parent": null
+  },
+  "dt_steer_column": {
+   "kind": "angle",
+   "source": "steering_wheel",
+   "axis": [
+    -0.0,
+    -0.9272,
+    0.3746
+   ],
+   "ratio": 1,
+   "note": "kolonun alt ucu (interior kolon borusu ile ara mil arası)",
+   "loc": [
+    -0.37,
+    0.82651,
+    0.75768
+   ],
+   "parent": null
+  },
+  "dt_steer_intermediate": {
+   "kind": "angle",
+   "source": "steering_wheel",
+   "axis": [
+    -0.22626,
+    -0.5162,
+    0.82604
+   ],
+   "ratio": 1,
+   "note": "ara mil, iki kardan mafsal arası (sabit hız varsayımı)",
+   "loc": [
+    -0.37,
+    0.85247,
+    0.7472
+   ],
+   "parent": null
+  },
+  "dt_tierod_left": {
+   "kind": "link",
+   "from": "anchor__tierod_left__inner",
+   "to": "anchor__tierod_left__outer",
+   "length_m": 0.2866,
+   "rest_dir": [
+    -0.98573,
+    0.15318,
+    -0.06978
+   ],
+   "local_axis": [
+    1,
+    0,
+    0
+   ],
+   "note": "pivot dönüşsüz; mesh yerel +X dinlenmede rest_dir yönünde",
+   "loc": [
+    -0.37,
+    1.125,
+    0.285
+   ],
+   "parent": null
+  },
+  "dt_tierod_right": {
+   "kind": "link",
+   "from": "anchor__tierod_right__inner",
+   "to": "anchor__tierod_right__outer",
+   "length_m": 0.2866,
+   "rest_dir": [
+    0.98573,
+    0.15318,
+    -0.06978
+   ],
+   "local_axis": [
+    1,
+    0,
+    0
+   ],
+   "note": "pivot dönüşsüz; mesh yerel +X dinlenmede rest_dir yönünde",
+   "loc": [
+    0.37,
+    1.125,
+    0.285
+   ],
+   "parent": null
+  },
+  "dt_steer_knuckle_fl": {
+   "kind": "steer",
+   "axis": [
+    0.13146,
+    -0.06052,
+    0.98947
+   ],
+   "arm": "anchor__knuckle_fl__tierod",
+   "top": "anchor__strut_fl__top",
+   "balljoint": "anchor__balljoint_fl",
+   "arm_length_m": 0.135,
+   "arm_inward_deg": 0.9345,
+   "tierod": "dt_tierod_left",
+   "tierod_length_m": 0.2866,
+   "caster_deg": 3.5,
+   "kpi_deg": 7.568,
+   "lock_inner_deg": 36.356,
+   "lock_outer_deg": 31.133,
+   "loc": [
+    -0.668,
+    1.31,
+    0.165
+   ],
+   "parent": null
+  },
+  "dt_rot_hub_fl": {
+   "kind": "spin",
+   "source": "wheel_fl",
+   "axis": [
+    -1,
+    0,
+    0
+   ],
+   "ratio": 1,
+   "frame": "parent",
+   "loc": [
+    -0.66,
+    1.3055,
+    0.3075
+   ],
+   "parent": "dt_steer_knuckle_fl"
+  },
+  "dt_steer_knuckle_fr": {
+   "kind": "steer",
+   "axis": [
+    -0.13146,
+    -0.06052,
+    0.98947
+   ],
+   "arm": "anchor__knuckle_fr__tierod",
+   "top": "anchor__strut_fr__top",
+   "balljoint": "anchor__balljoint_fr",
+   "arm_length_m": 0.135,
+   "arm_inward_deg": 0.9345,
+   "tierod": "dt_tierod_right",
+   "tierod_length_m": 0.2866,
+   "caster_deg": 3.5,
+   "kpi_deg": 7.568,
+   "lock_inner_deg": 36.356,
+   "lock_outer_deg": 31.133,
+   "loc": [
+    0.668,
+    1.31,
+    0.165
+   ],
+   "parent": null
+  },
+  "dt_rot_hub_fr": {
+   "kind": "spin",
+   "source": "wheel_fr",
+   "axis": [
+    -1,
+    0,
+    0
+   ],
+   "ratio": 1,
+   "frame": "parent",
+   "loc": [
+    0.66,
+    1.3055,
+    0.3075
+   ],
+   "parent": "dt_steer_knuckle_fr"
+  },
+  "dt_rot_driveshaft_left": {
+   "kind": "spin",
+   "source": "wheel_fl",
+   "axis": [
+    -0.98219,
+    0.16915,
+    0.08185
+   ],
+   "ratio": 1,
+   "inner": "anchor__driveshaft_left__inner",
+   "outer": "anchor__cv_joint_outer_left__center",
+   "note": "dönerken mil iç mafsaldan dış mafsal merkezine yeniden yöneltilebilir (direksiyonda dış mafsal hafif yer değiştirir)",
+   "loc": [
+    -0.505,
+    1.29,
+    0.3
+   ],
+   "parent": null
+  },
+  "dt_rot_driveshaft_right": {
+   "kind": "spin",
+   "source": "wheel_fr",
+   "axis": [
+    -0.99974,
+    -0.02066,
+    -0.01
+   ],
+   "ratio": 1,
+   "inner": "anchor__driveshaft_right__inner",
+   "outer": "anchor__cv_joint_outer_right__center",
+   "note": "dönerken mil iç mafsaldan dış mafsal merkezine yeniden yöneltilebilir (direksiyonda dış mafsal hafif yer değiştirir)",
+   "loc": [
+    -0.155,
+    1.29,
+    0.3
+   ],
+   "parent": null
+  },
+  "dt_rot_hub_rl": {
+   "kind": "spin",
+   "source": "wheel_rl",
+   "axis": [
+    -1,
+    0,
+    0
+   ],
+   "ratio": 1,
+   "loc": [
+    -0.64,
+    -1.3055,
+    0.3075
+   ],
+   "parent": null
+  },
+  "dt_rot_hub_rr": {
+   "kind": "spin",
+   "source": "wheel_rr",
+   "axis": [
+    -1,
+    0,
+    0
+   ],
+   "ratio": 1,
+   "loc": [
+    0.64,
+    -1.3055,
+    0.3075
+   ],
+   "parent": null
+  }
+ }
+}

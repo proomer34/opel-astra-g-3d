@@ -1,0 +1,3599 @@
+[
+ {
+  "id": "trip_reset",
+  "mesh": "ctl_trip_reset",
+  "name_tr": "Günlük km sıfırlama / saat ayar düğmesi (Stellknopf)",
+  "type": "push",
+  "axis": [
+   0,
+   0,
+   -1
+  ],
+  "states": [
+   {
+    "id": "released",
+    "label_tr": "Bırakıldı",
+    "travel": 0.0
+   },
+   {
+    "id": "pressed",
+    "label_tr": "Basılı",
+    "travel": 0.003
+   }
+  ],
+  "default": "released",
+  "momentary": true,
+  "circuits": [],
+  "note_tr": "Gösterge içi işlev (ayrı devre yok): kontak açıkken basınca günlük km sıfırlanır; kontak kapalıyken toplam km 15 s görünür (kılavuz 'Control devices')."
+ },
+ {
+  "id": "steering_wheel",
+  "mesh": "ctl_steering_wheel",
+  "name_tr": "Direksiyon simidi (deri, 3 kollu, sürücü hava yastıklı)",
+  "type": "rotary",
+  "axis": [
+   0,
+   0,
+   -1
+  ],
+  "states": [
+   {
+    "id": "left_lock",
+    "label_tr": "Sol sonuna kadar",
+    "angle": -520
+   },
+   {
+    "id": "center",
+    "label_tr": "Düz",
+    "angle": 0
+   },
+   {
+    "id": "right_lock",
+    "label_tr": "Sağ sonuna kadar",
+    "angle": 520
+   }
+  ],
+  "default": "center",
+  "range": [
+   -520,
+   520
+  ],
+  "continuous": true,
+  "note_tr": "Kilitten kilide ~2,9 tur (doğrulanmadı). Kontak 0'da direksiyon kilidi devrede.",
+  "circuits": []
+ },
+ {
+  "id": "horn",
+  "mesh": "ctl_horn",
+  "name_tr": "Korna düğmeleri (göbeğin sol ve sağ üst köşesi; ikisi de aynı devre)",
+  "type": "push",
+  "axis": [
+   0,
+   0,
+   -1
+  ],
+  "states": [
+   {
+    "id": "released",
+    "label_tr": "Bırakıldı",
+    "travel": 0.0
+   },
+   {
+    "id": "pressed",
+    "label_tr": "Basılı",
+    "travel": 0.003
+   }
+  ],
+  "default": "released",
+  "momentary": true,
+  "source": "El kitabı 4554 (12379 T), foto 4598",
+  "circuits": [
+   "horn"
+  ],
+  "circuits_by_state": {
+   "pressed": [
+    "horn"
+   ]
+  },
+  "circuits_proposed_C": [
+   "horn"
+  ]
+ },
+ {
+  "id": "indicator_stalk",
+  "mesh": "ctl_indicator_stalk",
+  "name_tr": "Sinyal / far kolu (sol)",
+  "type": "lever",
+  "axis": [
+   0,
+   0,
+   1
+  ],
+  "states": [
+   {
+    "id": "left",
+    "label_tr": "Sol sinyal (aşağı)",
+    "angle": 12
+   },
+   {
+    "id": "left_lane",
+    "label_tr": "Sol şerit değiştirme (yaylı)",
+    "angle": 6,
+    "momentary": true,
+    "hold_s": 1.5
+   },
+   {
+    "id": "neutral",
+    "label_tr": "Nötr (kısa far)",
+    "angle": 0
+   },
+   {
+    "id": "right_lane",
+    "label_tr": "Sağ şerit değiştirme (yaylı)",
+    "angle": -6,
+    "momentary": true,
+    "hold_s": 1.5
+   },
+   {
+    "id": "right",
+    "label_tr": "Sağ sinyal (yukarı)",
+    "angle": -12
+   },
+   {
+    "id": "main",
+    "label_tr": "Uzun far (ileri it)",
+    "angle": 0,
+    "angle2": -8
+   },
+   {
+    "id": "flash",
+    "label_tr": "Selektör (kendine çek, yaylı)",
+    "angle": 0,
+    "angle2": 6,
+    "momentary": true,
+    "hold_s": 0.5
+   }
+  ],
+  "default": "neutral",
+  "axis2": [
+   0,
+   1,
+   0
+  ],
+  "pose_rule": "R(axis, angle) * R(axis2, angle2), ikisi de aynı pivotta",
+  "note_tr": "Uzun far yalnız far anahtarı 'kısa far'dayken; selektör her zaman. Şerit değiştirme: ilk kademe yaylı, tutulduğu sürece sinyal yanar. Sinyal, direksiyon dönüşten geri gelince kendiliğinden kapanır (kılavuz). Tıklayınca konum menüsü açılır.",
+  "source": "opelbook vyklyuchateli-i-knopki; foto 4598",
+  "circuits": [
+   "indicators_left",
+   "indicators_right",
+   "main_beam_left",
+   "main_beam_right"
+  ],
+  "circuits_by_state": {
+   "main": [
+    "main_beam_left",
+    "main_beam_right"
+   ],
+   "flash": [
+    "main_beam_left",
+    "main_beam_right"
+   ],
+   "left": [
+    "indicators_left"
+   ],
+   "right": [
+    "indicators_right"
+   ],
+   "left_lane": [
+    "indicators_left"
+   ],
+   "right_lane": [
+    "indicators_right"
+   ]
+  },
+  "circuits_proposed_C": [
+   "turn_left",
+   "turn_right",
+   "high_beam",
+   "headlight_flash"
+  ]
+ },
+ {
+  "id": "wiper_stalk",
+  "mesh": "ctl_wiper_stalk",
+  "name_tr": "Silecek / yıkama kolu (sağ)",
+  "type": "lever",
+  "axis": [
+   0,
+   0,
+   1
+  ],
+  "states": [
+   {
+    "id": "single",
+    "label_tr": "Tek silme (aşağı, yaylı) [doğrulanmadı]",
+    "angle": -8,
+    "momentary": true,
+    "hold_s": 0.5
+   },
+   {
+    "id": "off",
+    "label_tr": "Kapalı (0)",
+    "angle": 0
+   },
+   {
+    "id": "int",
+    "label_tr": "Aralıklı",
+    "angle": 8
+   },
+   {
+    "id": "slow",
+    "label_tr": "Yavaş",
+    "angle": 16
+   },
+   {
+    "id": "fast",
+    "label_tr": "Hızlı",
+    "angle": 24
+   },
+   {
+    "id": "wash",
+    "label_tr": "Ön cam yıkama (kendine çek, yaylı)",
+    "angle": 0,
+    "angle2": -7,
+    "momentary": true,
+    "hold_s": 1.2
+   },
+   {
+    "id": "rear",
+    "label_tr": "Arka silecek (ileri, kilitli)",
+    "angle": 0,
+    "angle2": 8
+   },
+   {
+    "id": "rear_wash",
+    "label_tr": "Arka yıkama (ileri basılı tut)",
+    "angle": 0,
+    "angle2": 14,
+    "momentary": true,
+    "hold_s": 1.2
+   }
+  ],
+  "default": "off",
+  "axis2": [
+   0,
+   1,
+   0
+  ],
+  "pose_rule": "R(axis, angle) * R(axis2, angle2), ikisi de aynı pivotta",
+  "source": "El kitabı foto 4554 (14055 H, 14056 H, 14057 H)",
+  "circuits": [
+   "washer_front",
+   "washer_rear",
+   "wiper_front",
+   "wiper_rear"
+  ],
+  "circuits_by_state": {
+   "int": [
+    "wiper_front"
+   ],
+   "slow": [
+    "wiper_front"
+   ],
+   "fast": [
+    "wiper_front"
+   ],
+   "wash": [
+    "washer_front"
+   ],
+   "rear": [
+    "wiper_rear"
+   ],
+   "rear_wash": [
+    "wiper_rear",
+    "washer_rear"
+   ],
+   "single": [
+    "wiper_front"
+   ]
+  },
+  "circuits_proposed_C": [
+   "wiper_front_interval",
+   "wiper_front_slow",
+   "wiper_front_fast",
+   "washer_front",
+   "wiper_rear",
+   "washer_rear"
+  ],
+  "note_tr": "Kontak II. Yıkama bırakılınca silecekler birkaç kez daha süpürür (kılavuz). Arka: 1. konum aralıklı silme, 2. konum (yaylı) silme + yıkama. Hızlar/aralık doğrulanmadı."
+ },
+ {
+  "id": "ignition_key",
+  "mesh": "ctl_ignition_key",
+  "name_tr": "Kontak anahtarı ve direksiyon kilidi",
+  "type": "key",
+  "axis": [
+   0,
+   0,
+   -1
+  ],
+  "states": [
+   {
+    "id": "0",
+    "label_tr": "0 — Kontak kapalı, direksiyon kilitli, anahtar çıkar",
+    "angle": 0
+   },
+   {
+    "id": "I",
+    "label_tr": "I — Direksiyon kilidi açık, aksesuar (radyo)",
+    "angle": 30
+   },
+   {
+    "id": "II",
+    "label_tr": "II — Kontak açık (ikaz lambaları, yakıt pompası ön basınç)",
+    "angle": 60
+   },
+   {
+    "id": "III",
+    "label_tr": "III — Marş (bırakınca II'ye döner)",
+    "angle": 90,
+    "momentary": true,
+    "returns_to": "II"
+   }
+  ],
+  "default": "0",
+  "removable_in": [
+   "0"
+  ],
+  "source": "opelbook zamok-zazhiganiya; docs/05 §7",
+  "note_tr": "Açılar doğrulanmadı (tipik 0/30/60/90°). Marş yalnız vites kolu P veya N'deyken (starter_inhibit).",
+  "circuits": [
+   "charge_telltale",
+   "ecu_power",
+   "fuel_pump",
+   "instrument_cluster",
+   "starter_motor_main",
+   "starting_control",
+   "tcm_power",
+   "throttle_actuator"
+  ],
+  "circuits_by_state": {
+   "III": [
+    "starting_control",
+    "starter_motor_main",
+    "charge_telltale",
+    "ecu_power",
+    "fuel_pump",
+    "throttle_actuator",
+    "instrument_cluster",
+    "tcm_power"
+   ],
+   "II": [
+    "charge_telltale",
+    "ecu_power",
+    "fuel_pump",
+    "throttle_actuator",
+    "instrument_cluster",
+    "tcm_power"
+   ]
+  },
+  "circuits_proposed_C": [
+   "accessory",
+   "ignition_on",
+   "starter"
+  ]
+ },
+ {
+  "id": "light_switch_pull",
+  "mesh": "ctl_light_switch_pull",
+  "name_tr": "Far anahtarı çekme konumu (iç aydınlatma sürekli)",
+  "type": "toggle",
+  "axis": [
+   0,
+   0,
+   1
+  ],
+  "states": [
+   {
+    "id": "in",
+    "label_tr": "İçeride",
+    "travel": 0.0
+   },
+   {
+    "id": "out",
+    "label_tr": "Çekili — iç aydınlatma sürekli açık",
+    "travel": 0.006
+   }
+  ],
+  "default": "in",
+  "circuit_map": {
+   "out": [
+    "interior_light"
+   ]
+  },
+  "source": "El kitabı foto 4585 (Innenbeleuchtung: Dauerbetrieb Lichtschalter ziehen)",
+  "circuits": [
+   "interior_light"
+  ],
+  "note_tr": "Far anahtarı çekilince iç aydınlatma sürekli yanar (el kitabı 4585)."
+ },
+ {
+  "id": "light_switch",
+  "mesh": "ctl_light_switch",
+  "name_tr": "Far anahtarı (döner)",
+  "type": "rotary",
+  "axis": [
+   0,
+   0,
+   -1
+  ],
+  "states": [
+   {
+    "id": "off",
+    "label_tr": "0 — Kapalı",
+    "angle": 0
+   },
+   {
+    "id": "park",
+    "label_tr": "Park (Standlicht)",
+    "angle": 30
+   },
+   {
+    "id": "dipped",
+    "label_tr": "Kısa far (Abblendlicht)",
+    "angle": 60
+   }
+  ],
+  "default": "off",
+  "source": "Foto 4600 (O / park / kısa far, düğme 11 yönünde = 0), el kitabı 4584",
+  "circuits": [
+   "dipped_beam_left",
+   "dipped_beam_right",
+   "parking_lights_left",
+   "parking_lights_right",
+   "plate_lights"
+  ],
+  "circuits_by_state": {
+   "dipped": [
+    "dipped_beam_left",
+    "parking_lights_left",
+    "dipped_beam_right",
+    "parking_lights_right",
+    "plate_lights"
+   ],
+   "park": [
+    "parking_lights_left",
+    "parking_lights_right",
+    "plate_lights"
+   ]
+  },
+  "circuits_proposed_C": [
+   "parking_light_left",
+   "parking_light_right",
+   "tail_light_left",
+   "tail_light_right",
+   "licence_plate_light",
+   "instrument_illumination",
+   "dipped_beam_left",
+   "dipped_beam_right"
+  ]
+ },
+ {
+  "id": "headlight_range",
+  "mesh": "ctl_headlight_range",
+  "name_tr": "Far yükseklik ayar tekerleği (manuel)",
+  "type": "rotary",
+  "axis": [
+   1,
+   0,
+   0
+  ],
+  "states": [
+   {
+    "id": "0",
+    "label_tr": "0 — Ön koltuklar dolu",
+    "angle": 0
+   },
+   {
+    "id": "1",
+    "label_tr": "1 — Tüm koltuklar dolu",
+    "angle": 25
+   },
+   {
+    "id": "2",
+    "label_tr": "2 — Tüm koltuklar + bagaj yüklü",
+    "angle": 50
+   },
+   {
+    "id": "3",
+    "label_tr": "3 — Sürücü + bagaj tam yüklü",
+    "angle": 75
+   }
+  ],
+  "default": "0",
+  "source": "El kitabı foto 4584 (Caravan tablosu); muayene 2024: sağ far ayarı çalışmıyordu (docs/02)",
+  "circuits": [
+   "headlight_range"
+  ],
+  "note_tr": "Kontak II'de far ayar motorlarını sürer; ışık huzmesi konum başına ~0,6° aşağı (açı doğrulanmadı). Etki yalnız farlar yanarken görünür."
+ },
+ {
+  "id": "dimmer",
+  "mesh": "ctl_dimmer",
+  "name_tr": "Gösterge/ekran aydınlatma tekerleği (Rändelrad)",
+  "type": "rotary",
+  "axis": [
+   1,
+   0,
+   0
+  ],
+  "states": [
+   {
+    "id": "min",
+    "label_tr": "En karanlık",
+    "angle": -40
+   },
+   {
+    "id": "mid",
+    "label_tr": "Orta",
+    "angle": 0
+   },
+   {
+    "id": "max",
+    "label_tr": "En parlak",
+    "angle": 40
+   }
+  ],
+  "default": "mid",
+  "range": [
+   -40,
+   40
+  ],
+  "continuous": true,
+  "source": "Foto 4600; el kitabı 4585 (Instrumentenbeleuchtung)",
+  "circuits": [
+   "instrument_illumination"
+  ],
+  "note_tr": "Yalnız park/kısa far açıkken etkili: gösterge, ekran ve düğme aydınlatma parlaklığı (kılavuz)."
+ },
+ {
+  "id": "fog_front",
+  "mesh": "ctl_fog_front",
+  "name_tr": "Boş tuş (ön sis farı yok)",
+  "type": "toggle",
+  "axis": [
+   0,
+   0,
+   -1
+  ],
+  "states": [
+   {
+    "id": "off",
+    "label_tr": "Kapalı",
+    "travel": 0.0
+   },
+   {
+    "id": "on",
+    "label_tr": "Açık (basılı kalır değil; her basışta değişir)",
+    "travel": 0.0025
+   }
+  ],
+  "default": "off",
+  "note_tr": "Kullanıcı doğruladı (09.10.2026): araçta ön sis farı YOK. Sol tuş kör tapa, devresi yok. Basılınca açıklama gösterilir, tuş geri gelir.",
+  "latching": true,
+  "requires_tr": "Ön sis: park/kısa far açık; arka sis: kısa far veya ön sis açık",
+  "circuits": []
+ },
+ {
+  "id": "fog_rear",
+  "mesh": "ctl_fog_rear",
+  "name_tr": "Arka sis lambası düğmesi",
+  "type": "toggle",
+  "axis": [
+   0,
+   0,
+   -1
+  ],
+  "states": [
+   {
+    "id": "off",
+    "label_tr": "Kapalı",
+    "travel": 0.0
+   },
+   {
+    "id": "on",
+    "label_tr": "Açık (basılı kalır değil; her basışta değişir)",
+    "travel": 0.0025
+   }
+  ],
+  "default": "off",
+  "note_tr": "Foto 4600; el kitabı 4584",
+  "latching": true,
+  "requires_tr": "Ön sis: park/kısa far açık; arka sis: kısa far veya ön sis açık",
+  "circuits": [
+   "fog_rear"
+  ],
+  "circuits_by_state": {
+   "on": [
+    "fog_rear"
+   ]
+  },
+  "circuits_proposed_C": [
+   "fog_rear"
+  ]
+ },
+ {
+  "id": "vent_left_louvres",
+  "mesh": "ctl_vent_left_louvres",
+  "name_tr": "Havalandırma ızgarası (left) yön",
+  "type": "lever",
+  "axis": [
+   1,
+   0,
+   0
+  ],
+  "states": [
+   {
+    "id": "down",
+    "label_tr": "Aşağı",
+    "angle": -25
+   },
+   {
+    "id": "mid",
+    "label_tr": "Orta",
+    "angle": 0
+   },
+   {
+    "id": "up",
+    "label_tr": "Yukarı",
+    "angle": 25
+   }
+  ],
+  "default": "mid",
+  "range": [
+   -25,
+   25
+  ],
+  "continuous": true,
+  "circuits": []
+ },
+ {
+  "id": "vent_left_wheel",
+  "mesh": "ctl_vent_left_wheel",
+  "name_tr": "Havalandırma aç/kapa tekerleği (left)",
+  "type": "rotary",
+  "axis": [
+   1,
+   0,
+   0
+  ],
+  "states": [
+   {
+    "id": "closed",
+    "label_tr": "Kapalı",
+    "angle": -60
+   },
+   {
+    "id": "open",
+    "label_tr": "Açık",
+    "angle": 0
+   }
+  ],
+  "default": "open",
+  "circuits": []
+ },
+ {
+  "id": "vent_right_louvres",
+  "mesh": "ctl_vent_right_louvres",
+  "name_tr": "Havalandırma ızgarası (right) yön",
+  "type": "lever",
+  "axis": [
+   1,
+   0,
+   0
+  ],
+  "states": [
+   {
+    "id": "down",
+    "label_tr": "Aşağı",
+    "angle": -25
+   },
+   {
+    "id": "mid",
+    "label_tr": "Orta",
+    "angle": 0
+   },
+   {
+    "id": "up",
+    "label_tr": "Yukarı",
+    "angle": 25
+   }
+  ],
+  "default": "mid",
+  "range": [
+   -25,
+   25
+  ],
+  "continuous": true,
+  "circuits": []
+ },
+ {
+  "id": "vent_right_wheel",
+  "mesh": "ctl_vent_right_wheel",
+  "name_tr": "Havalandırma aç/kapa tekerleği (right)",
+  "type": "rotary",
+  "axis": [
+   1,
+   0,
+   0
+  ],
+  "states": [
+   {
+    "id": "closed",
+    "label_tr": "Kapalı",
+    "angle": -60
+   },
+   {
+    "id": "open",
+    "label_tr": "Açık",
+    "angle": 0
+   }
+  ],
+  "default": "open",
+  "circuits": []
+ },
+ {
+  "id": "storage_left",
+  "mesh": "ctl_storage_left",
+  "name_tr": "Sol saklama gözü / sigorta kutusu kapağı (Ablagefach, Sicherungskasten)",
+  "type": "lever",
+  "axis": [
+   1,
+   0,
+   0
+  ],
+  "states": [
+   {
+    "id": "closed",
+    "label_tr": "Kapalı",
+    "angle": 0
+   },
+   {
+    "id": "open",
+    "label_tr": "Açık (sigorta kutusuna erişim)",
+    "angle": 75
+   }
+  ],
+  "default": "closed",
+  "source": "El kitabı 4551 no.27; opelbook predohraniteli (gözü aç, yan dilleri bastır, geri katla)",
+  "circuits": []
+ },
+ {
+  "id": "hood_release",
+  "mesh": "ctl_hood_release",
+  "name_tr": "Kaput açma kolu",
+  "type": "lever",
+  "axis": [
+   1,
+   0,
+   0
+  ],
+  "states": [
+   {
+    "id": "rest",
+    "label_tr": "Serbest",
+    "angle": 0
+   },
+   {
+    "id": "pulled",
+    "label_tr": "Çekildi (kaput kilidi açılır)",
+    "angle": -25,
+    "momentary": true,
+    "hold_s": 0.6
+   }
+  ],
+  "default": "rest",
+  "mechanical": "hood_latch",
+  "source": "El kitabı 4551 no.28",
+  "circuits": [],
+  "note_tr": "Çekince kaput emniyet mandalına kadar açılır (sim: kaput açılır)."
+ },
+ {
+  "id": "tid_button_1",
+  "mesh": "ctl_tid_button_1",
+  "name_tr": "TID ayar düğmesi 1 (saat/menü)",
+  "type": "push",
+  "axis": [
+   0,
+   0,
+   -1
+  ],
+  "states": [
+   {
+    "id": "released",
+    "label_tr": "Bırakıldı",
+    "travel": 0.0
+   },
+   {
+    "id": "pressed",
+    "label_tr": "Basılı",
+    "travel": 0.002
+   }
+  ],
+  "default": "released",
+  "momentary": true,
+  "source": "Foto 4598/4599 (ekranın sağında iki yuvarlak düğme)",
+  "circuits": [],
+  "note_tr": "Üst (saat simgeli) düğme: 2 s basılı → saat ayarı (saat → dakika); kontak kapalıyken basınca ekran 15 s açılır (kılavuz 'Setting the time')."
+ },
+ {
+  "id": "tid_button_2",
+  "mesh": "ctl_tid_button_2",
+  "name_tr": "TID ayar düğmesi 2 (ayar)",
+  "type": "push",
+  "axis": [
+   0,
+   0,
+   -1
+  ],
+  "states": [
+   {
+    "id": "released",
+    "label_tr": "Bırakıldı",
+    "travel": 0.0
+   },
+   {
+    "id": "pressed",
+    "label_tr": "Basılı",
+    "travel": 0.002
+   }
+  ],
+  "default": "released",
+  "momentary": true,
+  "source": "Foto 4598/4599 (ekranın sağında iki yuvarlak düğme)",
+  "circuits": [],
+  "note_tr": "Alt düğme: ayar modunda yanıp sönen haneyi artırır; kontak kapalıyken ekranı 15 s açar."
+ },
+ {
+  "id": "vent_center_left_louvres",
+  "mesh": "ctl_vent_center_left_louvres",
+  "name_tr": "Havalandırma ızgarası (center_left) yön",
+  "type": "lever",
+  "axis": [
+   1,
+   0,
+   0
+  ],
+  "states": [
+   {
+    "id": "down",
+    "label_tr": "Aşağı",
+    "angle": -25
+   },
+   {
+    "id": "mid",
+    "label_tr": "Orta",
+    "angle": 0
+   },
+   {
+    "id": "up",
+    "label_tr": "Yukarı",
+    "angle": 25
+   }
+  ],
+  "default": "mid",
+  "range": [
+   -25,
+   25
+  ],
+  "continuous": true,
+  "circuits": []
+ },
+ {
+  "id": "vent_center_left_wheel",
+  "mesh": "ctl_vent_center_left_wheel",
+  "name_tr": "Havalandırma aç/kapa tekerleği (center_left)",
+  "type": "rotary",
+  "axis": [
+   1,
+   0,
+   0
+  ],
+  "states": [
+   {
+    "id": "closed",
+    "label_tr": "Kapalı",
+    "angle": -60
+   },
+   {
+    "id": "open",
+    "label_tr": "Açık",
+    "angle": 0
+   }
+  ],
+  "default": "open",
+  "circuits": []
+ },
+ {
+  "id": "vent_center_right_louvres",
+  "mesh": "ctl_vent_center_right_louvres",
+  "name_tr": "Havalandırma ızgarası (center_right) yön",
+  "type": "lever",
+  "axis": [
+   1,
+   0,
+   0
+  ],
+  "states": [
+   {
+    "id": "down",
+    "label_tr": "Aşağı",
+    "angle": -25
+   },
+   {
+    "id": "mid",
+    "label_tr": "Orta",
+    "angle": 0
+   },
+   {
+    "id": "up",
+    "label_tr": "Yukarı",
+    "angle": 25
+   }
+  ],
+  "default": "mid",
+  "range": [
+   -25,
+   25
+  ],
+  "continuous": true,
+  "circuits": []
+ },
+ {
+  "id": "vent_center_right_wheel",
+  "mesh": "ctl_vent_center_right_wheel",
+  "name_tr": "Havalandırma aç/kapa tekerleği (center_right)",
+  "type": "rotary",
+  "axis": [
+   1,
+   0,
+   0
+  ],
+  "states": [
+   {
+    "id": "closed",
+    "label_tr": "Kapalı",
+    "angle": -60
+   },
+   {
+    "id": "open",
+    "label_tr": "Açık",
+    "angle": 0
+   }
+  ],
+  "default": "open",
+  "circuits": []
+ },
+ {
+  "id": "hazard_switch",
+  "mesh": "ctl_hazard_switch",
+  "name_tr": "Dörtlü flaşör düğmesi",
+  "type": "toggle",
+  "axis": [
+   0,
+   0,
+   -1
+  ],
+  "states": [
+   {
+    "id": "off",
+    "label_tr": "Kapalı",
+    "travel": 0.0
+   },
+   {
+    "id": "on",
+    "label_tr": "Açık (dörtlü flaşör)",
+    "travel": 0.003
+   }
+  ],
+  "default": "off",
+  "latching": true,
+  "source": "Foto 4599; opelbook vyklyuchateli-i-knopki",
+  "note_tr": "Kontak açıkken düğmedeki kırmızı nokta yanar; flaşörde sinyalle senkron yanıp söner.",
+  "circuits": [
+   "hazard"
+  ],
+  "circuits_by_state": {
+   "on": [
+    "hazard"
+   ]
+  },
+  "circuits_proposed_C": [
+   "hazard"
+  ]
+ },
+ {
+  "id": "radio_band",
+  "mesh": "ctl_radio_band",
+  "name_tr": "UML — dalga bandı (FM/MW/LW) değiştir",
+  "type": "push",
+  "axis": [
+   0,
+   0,
+   -1
+  ],
+  "states": [
+   {
+    "id": "released",
+    "label_tr": "Bırakıldı",
+    "travel": 0.0
+   },
+   {
+    "id": "pressed",
+    "label_tr": "Basılı",
+    "travel": 0.0015
+   }
+  ],
+  "default": "released",
+  "momentary": true,
+  "requires_tr": "Radyo açık",
+  "source": "Foto 4599 (CAR 300 ön paneli)",
+  "circuits": [
+   "radio"
+  ]
+ },
+ {
+  "id": "radio_autostore",
+  "mesh": "ctl_radio_autostore",
+  "name_tr": "AS — Travelstore / otomatik istasyon kaydı",
+  "type": "push",
+  "axis": [
+   0,
+   0,
+   -1
+  ],
+  "states": [
+   {
+    "id": "released",
+    "label_tr": "Bırakıldı",
+    "travel": 0.0
+   },
+   {
+    "id": "pressed",
+    "label_tr": "Basılı",
+    "travel": 0.0015
+   }
+  ],
+  "default": "released",
+  "momentary": true,
+  "requires_tr": "Radyo açık",
+  "source": "Foto 4599 (CAR 300 ön paneli)",
+  "circuits": [
+   "radio"
+  ]
+ },
+ {
+  "id": "radio_seek_down",
+  "mesh": "ctl_radio_seek_down",
+  "name_tr": "◄ — aşağı istasyon arama",
+  "type": "push",
+  "axis": [
+   0,
+   0,
+   -1
+  ],
+  "states": [
+   {
+    "id": "released",
+    "label_tr": "Bırakıldı",
+    "travel": 0.0
+   },
+   {
+    "id": "pressed",
+    "label_tr": "Basılı",
+    "travel": 0.0015
+   }
+  ],
+  "default": "released",
+  "momentary": true,
+  "requires_tr": "Radyo açık",
+  "source": "Foto 4599 (CAR 300 ön paneli)",
+  "circuits": [
+   "radio"
+  ]
+ },
+ {
+  "id": "radio_seek_up",
+  "mesh": "ctl_radio_seek_up",
+  "name_tr": "► — yukarı istasyon arama",
+  "type": "push",
+  "axis": [
+   0,
+   0,
+   -1
+  ],
+  "states": [
+   {
+    "id": "released",
+    "label_tr": "Bırakıldı",
+    "travel": 0.0
+   },
+   {
+    "id": "pressed",
+    "label_tr": "Basılı",
+    "travel": 0.0015
+   }
+  ],
+  "default": "released",
+  "momentary": true,
+  "requires_tr": "Radyo açık",
+  "source": "Foto 4599 (CAR 300 ön paneli)",
+  "circuits": [
+   "radio"
+  ]
+ },
+ {
+  "id": "radio_tp",
+  "mesh": "ctl_radio_tp",
+  "name_tr": "TP — trafik programı",
+  "type": "push",
+  "axis": [
+   0,
+   0,
+   -1
+  ],
+  "states": [
+   {
+    "id": "released",
+    "label_tr": "Bırakıldı",
+    "travel": 0.0
+   },
+   {
+    "id": "pressed",
+    "label_tr": "Basılı",
+    "travel": 0.0015
+   }
+  ],
+  "default": "released",
+  "momentary": true,
+  "requires_tr": "Radyo açık",
+  "source": "Foto 4599 (CAR 300 ön paneli)",
+  "circuits": [
+   "radio"
+  ]
+ },
+ {
+  "id": "radio_rds",
+  "mesh": "ctl_radio_rds",
+  "name_tr": "RDS — RDS aç/kapa",
+  "type": "push",
+  "axis": [
+   0,
+   0,
+   -1
+  ],
+  "states": [
+   {
+    "id": "released",
+    "label_tr": "Bırakıldı",
+    "travel": 0.0
+   },
+   {
+    "id": "pressed",
+    "label_tr": "Basılı",
+    "travel": 0.0015
+   }
+  ],
+  "default": "released",
+  "momentary": true,
+  "requires_tr": "Radyo açık",
+  "source": "Foto 4599 (CAR 300 ön paneli)",
+  "circuits": [
+   "radio"
+  ]
+ },
+ {
+  "id": "radio_preset_1",
+  "mesh": "ctl_radio_preset_1",
+  "name_tr": "Hafıza tuşu 1",
+  "type": "push",
+  "axis": [
+   0,
+   0,
+   -1
+  ],
+  "states": [
+   {
+    "id": "released",
+    "label_tr": "Bırakıldı",
+    "travel": 0.0
+   },
+   {
+    "id": "pressed",
+    "label_tr": "Basılı",
+    "travel": 0.0015
+   }
+  ],
+  "default": "released",
+  "momentary": true,
+  "requires_tr": "Radyo açık",
+  "source": "Foto 4599 (CAR 300 ön paneli)",
+  "circuits": [
+   "radio"
+  ]
+ },
+ {
+  "id": "radio_preset_2",
+  "mesh": "ctl_radio_preset_2",
+  "name_tr": "Hafıza tuşu 2",
+  "type": "push",
+  "axis": [
+   0,
+   0,
+   -1
+  ],
+  "states": [
+   {
+    "id": "released",
+    "label_tr": "Bırakıldı",
+    "travel": 0.0
+   },
+   {
+    "id": "pressed",
+    "label_tr": "Basılı",
+    "travel": 0.0015
+   }
+  ],
+  "default": "released",
+  "momentary": true,
+  "requires_tr": "Radyo açık",
+  "source": "Foto 4599 (CAR 300 ön paneli)",
+  "circuits": [
+   "radio"
+  ]
+ },
+ {
+  "id": "radio_preset_3",
+  "mesh": "ctl_radio_preset_3",
+  "name_tr": "Hafıza tuşu 3",
+  "type": "push",
+  "axis": [
+   0,
+   0,
+   -1
+  ],
+  "states": [
+   {
+    "id": "released",
+    "label_tr": "Bırakıldı",
+    "travel": 0.0
+   },
+   {
+    "id": "pressed",
+    "label_tr": "Basılı",
+    "travel": 0.0015
+   }
+  ],
+  "default": "released",
+  "momentary": true,
+  "requires_tr": "Radyo açık",
+  "source": "Foto 4599 (CAR 300 ön paneli)",
+  "circuits": [
+   "radio"
+  ]
+ },
+ {
+  "id": "radio_preset_4",
+  "mesh": "ctl_radio_preset_4",
+  "name_tr": "Hafıza tuşu 4",
+  "type": "push",
+  "axis": [
+   0,
+   0,
+   -1
+  ],
+  "states": [
+   {
+    "id": "released",
+    "label_tr": "Bırakıldı",
+    "travel": 0.0
+   },
+   {
+    "id": "pressed",
+    "label_tr": "Basılı",
+    "travel": 0.0015
+   }
+  ],
+  "default": "released",
+  "momentary": true,
+  "requires_tr": "Radyo açık",
+  "source": "Foto 4599 (CAR 300 ön paneli)",
+  "circuits": [
+   "radio"
+  ]
+ },
+ {
+  "id": "radio_preset_5",
+  "mesh": "ctl_radio_preset_5",
+  "name_tr": "Hafıza tuşu 5",
+  "type": "push",
+  "axis": [
+   0,
+   0,
+   -1
+  ],
+  "states": [
+   {
+    "id": "released",
+    "label_tr": "Bırakıldı",
+    "travel": 0.0
+   },
+   {
+    "id": "pressed",
+    "label_tr": "Basılı",
+    "travel": 0.0015
+   }
+  ],
+  "default": "released",
+  "momentary": true,
+  "requires_tr": "Radyo açık",
+  "source": "Foto 4599 (CAR 300 ön paneli)",
+  "circuits": [
+   "radio"
+  ]
+ },
+ {
+  "id": "radio_preset_6",
+  "mesh": "ctl_radio_preset_6",
+  "name_tr": "Hafıza tuşu 6",
+  "type": "push",
+  "axis": [
+   0,
+   0,
+   -1
+  ],
+  "states": [
+   {
+    "id": "released",
+    "label_tr": "Bırakıldı",
+    "travel": 0.0
+   },
+   {
+    "id": "pressed",
+    "label_tr": "Basılı",
+    "travel": 0.0015
+   }
+  ],
+  "default": "released",
+  "momentary": true,
+  "requires_tr": "Radyo açık",
+  "source": "Foto 4599 (CAR 300 ön paneli)",
+  "circuits": [
+   "radio"
+  ]
+ },
+ {
+  "id": "radio_cassette_flap",
+  "mesh": "ctl_radio_cassette_flap",
+  "name_tr": "Kaset yuvası kapağı",
+  "type": "push",
+  "axis": [
+   0,
+   0,
+   -1
+  ],
+  "states": [
+   {
+    "id": "closed",
+    "label_tr": "Kapalı",
+    "travel": 0.0
+   },
+   {
+    "id": "cassette_in",
+    "label_tr": "Kaset takılı (kapak içeride)",
+    "travel": 0.006
+   }
+  ],
+  "default": "closed",
+  "circuits": [
+   "radio"
+  ]
+ },
+ {
+  "id": "radio_cassette_rew",
+  "mesh": "ctl_radio_cassette_rew",
+  "name_tr": "<< — kaset geri sar (ikisi birden: çıkar)",
+  "type": "push",
+  "axis": [
+   0,
+   0,
+   -1
+  ],
+  "states": [
+   {
+    "id": "released",
+    "label_tr": "Bırakıldı",
+    "travel": 0.0
+   },
+   {
+    "id": "pressed",
+    "label_tr": "Basılı",
+    "travel": 0.002
+   }
+  ],
+  "default": "released",
+  "momentary": true,
+  "circuits": [
+   "radio"
+  ]
+ },
+ {
+  "id": "radio_cassette_ff",
+  "mesh": "ctl_radio_cassette_ff",
+  "name_tr": ">> — kaset ileri sar (ikisi birden: çıkar)",
+  "type": "push",
+  "axis": [
+   0,
+   0,
+   -1
+  ],
+  "states": [
+   {
+    "id": "released",
+    "label_tr": "Bırakıldı",
+    "travel": 0.0
+   },
+   {
+    "id": "pressed",
+    "label_tr": "Basılı",
+    "travel": 0.002
+   }
+  ],
+  "default": "released",
+  "momentary": true,
+  "circuits": [
+   "radio"
+  ]
+ },
+ {
+  "id": "radio_power",
+  "mesh": "ctl_radio_power",
+  "name_tr": "Radyo aç/kapa (ses düğmesine bas)",
+  "type": "toggle",
+  "axis": [
+   0,
+   0,
+   -1
+  ],
+  "states": [
+   {
+    "id": "off",
+    "label_tr": "Kapalı",
+    "travel": 0.0
+   },
+   {
+    "id": "on",
+    "label_tr": "Açık",
+    "travel": 0.002
+   }
+  ],
+  "default": "off",
+  "latching": false,
+  "momentary_mechanical": true,
+  "requires_tr": "Radyo kontak kapalıyken de açılır (sürekli + F34; docs/06).",
+  "circuits": [
+   "radio"
+  ],
+  "circuits_by_state": {
+   "on": [
+    "radio"
+   ]
+  },
+  "circuits_proposed_C": [
+   "radio_power"
+  ]
+ },
+ {
+  "id": "radio_volume",
+  "mesh": "ctl_radio_volume",
+  "name_tr": "Ses seviyesi",
+  "type": "rotary",
+  "axis": [
+   0,
+   0,
+   -1
+  ],
+  "states": [
+   {
+    "id": "min",
+    "label_tr": "Kısık",
+    "angle": -150
+   },
+   {
+    "id": "mid",
+    "label_tr": "Orta",
+    "angle": 0
+   },
+   {
+    "id": "max",
+    "label_tr": "Yüksek",
+    "angle": 150
+   }
+  ],
+  "default": "mid",
+  "range": [
+   -150,
+   150
+  ],
+  "continuous": true,
+  "endless": true,
+  "circuits": [
+   "radio"
+  ]
+ },
+ {
+  "id": "radio_balance_pull",
+  "mesh": "ctl_radio_balance_pull",
+  "name_tr": "Balans / fader (çekip çevir) — çekme",
+  "type": "toggle",
+  "axis": [
+   0,
+   0,
+   1
+  ],
+  "states": [
+   {
+    "id": "in",
+    "label_tr": "İçeride",
+    "travel": 0.0
+   },
+   {
+    "id": "out",
+    "label_tr": "Dışarı çekili",
+    "travel": 0.005
+   }
+  ],
+  "default": "in",
+  "circuits": []
+ },
+ {
+  "id": "radio_balance",
+  "mesh": "ctl_radio_balance",
+  "name_tr": "Balans / fader (çekip çevir)",
+  "type": "rotary",
+  "axis": [
+   0,
+   0,
+   -1
+  ],
+  "states": [
+   {
+    "id": "left",
+    "label_tr": "Sol/bas",
+    "angle": -120
+   },
+   {
+    "id": "center",
+    "label_tr": "Orta",
+    "angle": 0
+   },
+   {
+    "id": "right",
+    "label_tr": "Sağ/tiz",
+    "angle": 120
+   }
+  ],
+  "default": "center",
+  "range": [
+   -120,
+   120
+  ],
+  "continuous": true,
+  "circuits": []
+ },
+ {
+  "id": "radio_tone_pull",
+  "mesh": "ctl_radio_tone_pull",
+  "name_tr": "Bas / tiz (çekip çevir) — çekme",
+  "type": "toggle",
+  "axis": [
+   0,
+   0,
+   1
+  ],
+  "states": [
+   {
+    "id": "in",
+    "label_tr": "İçeride",
+    "travel": 0.0
+   },
+   {
+    "id": "out",
+    "label_tr": "Dışarı çekili",
+    "travel": 0.005
+   }
+  ],
+  "default": "in",
+  "circuits": []
+ },
+ {
+  "id": "radio_tone",
+  "mesh": "ctl_radio_tone",
+  "name_tr": "Bas / tiz (çekip çevir)",
+  "type": "rotary",
+  "axis": [
+   0,
+   0,
+   -1
+  ],
+  "states": [
+   {
+    "id": "left",
+    "label_tr": "Sol/bas",
+    "angle": -120
+   },
+   {
+    "id": "center",
+    "label_tr": "Orta",
+    "angle": 0
+   },
+   {
+    "id": "right",
+    "label_tr": "Sağ/tiz",
+    "angle": 120
+   }
+  ],
+  "default": "center",
+  "range": [
+   -120,
+   120
+  ],
+  "continuous": true,
+  "circuits": []
+ },
+ {
+  "id": "hvac_temp",
+  "mesh": "ctl_hvac_temp",
+  "name_tr": "Sıcaklık ayar düğmesi",
+  "type": "rotary",
+  "axis": [
+   0,
+   0,
+   -1
+  ],
+  "states": [
+   {
+    "id": "cold",
+    "label_tr": "En soğuk (mavi)",
+    "angle": -135
+   },
+   {
+    "id": "mid",
+    "label_tr": "Ilık",
+    "angle": 0
+   },
+   {
+    "id": "hot",
+    "label_tr": "En sıcak (kırmızı)",
+    "angle": 105
+   }
+  ],
+  "default": "mid",
+  "source": "Foto 4599 (manuel klima paneli, RPO C60)",
+  "range": [
+   -135,
+   105
+  ],
+  "continuous": true,
+  "note_tr": "Foto 4599: mavi alt bölge, kırmızı sol-üst; rest = saat 9 yönü Manuel kalorifer: sıcaklık klapesi Bowden kablosuyla (elektrik devresi yok). Üflenen havanın sıcaklığı motor suyuna bağlı.",
+  "circuits": [],
+  "mechanical": "heater_flap_cable"
+ },
+ {
+  "id": "fan_knob",
+  "mesh": "ctl_fan_knob",
+  "name_tr": "Fan hız düğmesi (0-4)",
+  "type": "rotary",
+  "axis": [
+   0,
+   0,
+   -1
+  ],
+  "states": [
+   {
+    "id": "0",
+    "label_tr": "0 — Fan kapalı",
+    "angle": 0
+   },
+   {
+    "id": "1",
+    "label_tr": "1",
+    "angle": 29
+   },
+   {
+    "id": "2",
+    "label_tr": "2",
+    "angle": 62
+   },
+   {
+    "id": "3",
+    "label_tr": "3",
+    "angle": 95
+   },
+   {
+    "id": "4",
+    "label_tr": "4",
+    "angle": 127
+   }
+  ],
+  "default": "0",
+  "source": "Foto 4599 (manuel klima paneli, RPO C60)",
+  "requires_tr": "Kontak II",
+  "circuits": [
+   "heater_blower"
+  ],
+  "circuits_by_state": {
+   "1": [
+    "heater_blower"
+   ],
+   "2": [
+    "heater_blower"
+   ],
+   "3": [
+    "heater_blower"
+   ],
+   "4": [
+    "heater_blower"
+   ]
+  },
+  "circuits_proposed_C": [
+   "fan_speed_1",
+   "fan_speed_2",
+   "fan_speed_3",
+   "fan_speed_4"
+  ]
+ },
+ {
+  "id": "hvac_distribution",
+  "mesh": "ctl_hvac_distribution",
+  "name_tr": "Hava dağıtım düğmesi",
+  "type": "rotary",
+  "axis": [
+   0,
+   0,
+   -1
+  ],
+  "states": [
+   {
+    "id": "face",
+    "label_tr": "Yüz (orta+yan menfezler)",
+    "angle": 0
+   },
+   {
+    "id": "face_feet",
+    "label_tr": "Yüz + ayak",
+    "angle": -73
+   },
+   {
+    "id": "feet",
+    "label_tr": "Ayak",
+    "angle": -139
+   },
+   {
+    "id": "feet_defrost",
+    "label_tr": "Ayak + ön cam",
+    "angle": -218
+   },
+   {
+    "id": "defrost",
+    "label_tr": "Ön cam buz çözme",
+    "angle": -286
+   }
+  ],
+  "default": "face",
+  "source": "Foto 4599 (manuel klima paneli, RPO C60)",
+  "note_tr": "Simge açıları foto 4599'dan ölçüldü (±10°) Dağıtım klapeleri kabloyla (elektrik devresi yok).",
+  "circuits": [],
+  "mechanical": "air_distribution_cable"
+ },
+ {
+  "id": "hvac_recirc",
+  "mesh": "ctl_hvac_recirc",
+  "name_tr": "Devirdaim (MAX)",
+  "type": "toggle",
+  "axis": [
+   0,
+   0,
+   -1
+  ],
+  "states": [
+   {
+    "id": "off",
+    "label_tr": "Kapalı",
+    "travel": 0.0
+   },
+   {
+    "id": "on",
+    "label_tr": "Açık (LED yanar)",
+    "travel": 0.0015
+   }
+  ],
+  "default": "off",
+  "latching": true,
+  "source": "Foto 4599",
+  "requires_tr": "Kontak II",
+  "circuits": [
+   "recirculation"
+  ]
+ },
+ {
+  "id": "ac_button",
+  "mesh": "ctl_ac_button",
+  "name_tr": "Klima (A/C) düğmesi",
+  "type": "toggle",
+  "axis": [
+   0,
+   0,
+   -1
+  ],
+  "states": [
+   {
+    "id": "off",
+    "label_tr": "Kapalı",
+    "travel": 0.0
+   },
+   {
+    "id": "on",
+    "label_tr": "Açık (LED yanar)",
+    "travel": 0.0015
+   }
+  ],
+  "default": "off",
+  "latching": true,
+  "source": "Foto 4599",
+  "requires_tr": "Kontak II; fan ≥1",
+  "circuits": [
+   "ac_compressor_clutch"
+  ],
+  "circuits_by_state": {
+   "on": [
+    "ac_compressor_clutch"
+   ]
+  },
+  "circuits_proposed_C": [
+   "ac_compressor"
+  ]
+ },
+ {
+  "id": "rear_window_heat",
+  "mesh": "ctl_rear_window_heat",
+  "name_tr": "Arka cam ısıtma düğmesi",
+  "type": "toggle",
+  "axis": [
+   0,
+   0,
+   -1
+  ],
+  "states": [
+   {
+    "id": "off",
+    "label_tr": "Kapalı",
+    "travel": 0.0
+   },
+   {
+    "id": "on",
+    "label_tr": "Açık (LED yanar)",
+    "travel": 0.0015
+   }
+  ],
+  "default": "off",
+  "latching": true,
+  "source": "Foto 4599",
+  "requires_tr": "Kontak II",
+  "note_tr": "Arka cam ısıtma 15 dk sonra kendiliğinden kapanır (kılavuz 'Heated rear window'); kontak kapanınca da kapanır.",
+  "circuits": [
+   "rear_window_heat"
+  ],
+  "circuits_by_state": {
+   "on": [
+    "rear_window_heat"
+   ]
+  },
+  "circuits_proposed_C": [
+   "rear_window_heater"
+  ]
+ },
+ {
+  "id": "ashtray",
+  "mesh": "ctl_ashtray",
+  "name_tr": "Küllük (çekmece)",
+  "type": "slider",
+  "axis": [
+   0,
+   0,
+   1
+  ],
+  "states": [
+   {
+    "id": "closed",
+    "label_tr": "Kapalı",
+    "travel": 0.0
+   },
+   {
+    "id": "open",
+    "label_tr": "Açık",
+    "travel": 0.06
+   }
+  ],
+  "default": "closed",
+  "circuits": []
+ },
+ {
+  "id": "cigarette_lighter",
+  "mesh": "ctl_cigarette_lighter",
+  "name_tr": "Çakmak / 12 V priz",
+  "type": "push",
+  "axis": [
+   0,
+   0,
+   -1
+  ],
+  "states": [
+   {
+    "id": "released",
+    "label_tr": "Normal",
+    "travel": 0.0
+   },
+   {
+    "id": "pressed",
+    "label_tr": "Bastırıldı (ısıtılıyor, kendiliğinden çıkar)",
+    "travel": 0.008
+   }
+  ],
+  "default": "released",
+  "momentary": false,
+  "source": "El kitabı 4551 no.17; foto 4599",
+  "circuits": [
+   "cigarette_lighter"
+  ],
+  "circuits_by_state": {
+   "pressed": [
+    "cigarette_lighter"
+   ]
+  },
+  "circuits_proposed_C": [
+   "cigarette_lighter"
+  ],
+  "note_tr": "Kontak II'de bastırılınca ısınır, ~12 s sonra kendiliğinden dışarı çıkar (süre doğrulanmadı)."
+ },
+ {
+  "id": "glovebox",
+  "mesh": "glovebox",
+  "name_tr": "Torpido gözü kapağı",
+  "type": "lever",
+  "axis": [
+   1,
+   0,
+   0
+  ],
+  "states": [
+   {
+    "id": "closed",
+    "label_tr": "Kapalı",
+    "angle": 0
+   },
+   {
+    "id": "open",
+    "label_tr": "Açık",
+    "angle": 80
+   }
+  ],
+  "default": "closed",
+  "circuit_map": {
+   "open": [
+    "glovebox_light"
+   ]
+  },
+  "open_deg": 80,
+  "source": "Foto 4598 (tutamak üst ortada); el kitabı 4551 no.13",
+  "circuits": [
+   "glovebox_light"
+  ],
+  "openable": "glovebox",
+  "note_tr": "Hareketi Openables (glovebox) yapar; kumanda durumu açılır parçayla eşlenir."
+ },
+ {
+  "id": "glovebox_handle",
+  "mesh": "ctl_glovebox_handle",
+  "name_tr": "Torpido gözü açma kolu",
+  "type": "lever",
+  "axis": [
+   1,
+   0,
+   0
+  ],
+  "states": [
+   {
+    "id": "rest",
+    "label_tr": "Serbest",
+    "angle": 0
+   },
+   {
+    "id": "pulled",
+    "label_tr": "Çekildi (kilit açılır)",
+    "angle": 20,
+    "momentary": true,
+    "hold_s": 0.6
+   }
+  ],
+  "default": "rest",
+  "circuits": [],
+  "note_tr": "Çekince torpido gözü açılır."
+ },
+ {
+  "id": "brake_pedal",
+  "mesh": "ctl_brake_pedal",
+  "name_tr": "Fren pedalı (otomatikte geniş)",
+  "type": "lever",
+  "axis": [
+   1,
+   0,
+   0
+  ],
+  "states": [
+   {
+    "id": "released",
+    "label_tr": "Serbest",
+    "angle": 0
+   },
+   {
+    "id": "pressed",
+    "label_tr": "Basılı",
+    "angle": 14
+   }
+  ],
+  "default": "released",
+  "note_tr": "Vites kolunu P'den çıkarmak için fren basılı olmalı (shift lock).",
+  "continuous": true,
+  "range": [
+   0,
+   14
+  ],
+  "circuits": [
+   "brake_lights"
+  ],
+  "circuits_by_state": {
+   "pressed": [
+    "brake_lights"
+   ]
+  },
+  "circuits_proposed_C": [
+   "brake_lights"
+  ]
+ },
+ {
+  "id": "accelerator",
+  "mesh": "ctl_accelerator",
+  "name_tr": "Gaz pedalı (asılı tip, elektronik pedal sensörlü)",
+  "type": "lever",
+  "axis": [
+   1,
+   0,
+   0
+  ],
+  "states": [
+   {
+    "id": "idle",
+    "label_tr": "Rölanti",
+    "angle": 0
+   },
+   {
+    "id": "full",
+    "label_tr": "Tam gaz (kickdown)",
+    "angle": 12
+   }
+  ],
+  "default": "idle",
+  "continuous": true,
+  "range": [
+   0,
+   12
+  ],
+  "note_tr": "Z16XE elektronik gaz (E-Gas): pedal sensörü -> ECU -> kelebek motoru (docs/06). Tam basışta kickdown (el kitabı 4591). Sim: gaz girdisi sürüş modülünden (W tuşu, sim/drive.js); pedal kumandası yalnız pozu gösterir.",
+  "circuits": []
+ },
+ {
+  "id": "winter_button",
+  "mesh": "ctl_winter_button",
+  "name_tr": "Kış programı düğmesi (❄)",
+  "type": "push",
+  "axis": [
+   0,
+   0,
+   -1
+  ],
+  "states": [
+   {
+    "id": "released",
+    "label_tr": "Bırakıldı",
+    "travel": 0.0
+   },
+   {
+    "id": "pressed",
+    "label_tr": "Basılı",
+    "travel": 0.002
+   }
+  ],
+  "default": "released",
+  "momentary": true,
+  "toggles_mode": "winter",
+  "source": "Foto 4599; el kitabı 4591 (Winterprogramm: P,R,N,D,3'te seçilebilir, 3. viteste kalkış)",
+  "circuits": [],
+  "note_tr": "Program değişimi ve gösterge lambası sim/drive.js'de (toggles_mode); kontak II'de lamba yanar."
+ },
+ {
+  "id": "gear_selector",
+  "mesh": "ctl_gear_selector",
+  "name_tr": "Otomatik şanzıman vites seçici kolu (AF13)",
+  "type": "lever",
+  "axis": [
+   1,
+   0,
+   0
+  ],
+  "states": [
+   {
+    "id": "P",
+    "label_tr": "P — Park",
+    "angle": 0.0
+   },
+   {
+    "id": "R",
+    "label_tr": "R — Geri",
+    "angle": 5.73
+   },
+   {
+    "id": "N",
+    "label_tr": "N — Boş",
+    "angle": 11.46
+   },
+   {
+    "id": "D",
+    "label_tr": "D — 1-4 vites",
+    "angle": 17.19
+   },
+   {
+    "id": "3",
+    "label_tr": "3 — 1-3 vites",
+    "angle": 22.92
+   },
+   {
+    "id": "2",
+    "label_tr": "2 — 1-2 vites",
+    "angle": 28.650000000000002
+   },
+   {
+    "id": "1",
+    "label_tr": "1 — yalnız 1. vites",
+    "angle": 34.38
+   }
+  ],
+  "default": "P",
+  "pivot_note": "Dinlenme pozu = P (D dikey). Açı + = kol geriye.",
+  "shift_lock_tr": "P'den çıkış: kontak II + fren basılı + düğmeye bas. P/R ve 3→2→1 yönünde düğme gerekir (el kitabı 4590, opelbook)",
+  "needs_button_from_to": [
+   [
+    "P",
+    "*"
+   ],
+   [
+    "*",
+    "P"
+   ],
+   [
+    "N",
+    "R"
+   ],
+   [
+    "D",
+    "3"
+   ],
+   [
+    "3",
+    "2"
+   ],
+   [
+    "2",
+    "1"
+   ]
+  ],
+  "source": "Foto 4599 (P R N D 3 2 1), el kitabı 4590-4592, opelbook avtomaticheskaya-korobka",
+  "circuits": [
+   "reversing_lights"
+  ],
+  "circuits_by_state": {
+   "R": [
+    "reversing_lights"
+   ]
+  },
+  "circuits_proposed_C": [
+   "reverse_lights",
+   "starter_inhibit",
+   "shift_lock_solenoid",
+   "selector_position_sensor"
+  ]
+ },
+ {
+  "id": "sport_button",
+  "mesh": "ctl_sport_button",
+  "name_tr": "Sport programı düğmesi (S)",
+  "type": "push",
+  "axis": [
+   0,
+   0,
+   -1
+  ],
+  "states": [
+   {
+    "id": "released",
+    "label_tr": "Bırakıldı",
+    "travel": 0.0
+   },
+   {
+    "id": "pressed",
+    "label_tr": "Basılı",
+    "travel": 0.002
+   }
+  ],
+  "default": "released",
+  "momentary": true,
+  "toggles_mode": "sport",
+  "source": "Foto 4599; el kitabı 4591 (Taste S tippen)",
+  "circuits": [],
+  "note_tr": "Program değişimi ve gösterge lambası sim/drive.js'de (toggles_mode); kontak II'de lamba yanar."
+ },
+ {
+  "id": "shift_lock_button",
+  "mesh": "ctl_shift_lock_button",
+  "name_tr": "Vites kolu kilit düğmesi (topuz solunda)",
+  "type": "push",
+  "axis": [
+   0,
+   0,
+   -1
+  ],
+  "states": [
+   {
+    "id": "released",
+    "label_tr": "Bırakıldı",
+    "travel": 0.0
+   },
+   {
+    "id": "pressed",
+    "label_tr": "Basılı",
+    "travel": 0.005
+   }
+  ],
+  "default": "released",
+  "momentary": true,
+  "source": "Foto 4599 (topuzun solunda çıkıntı), el kitabı 4590",
+  "circuits": []
+ },
+ {
+  "id": "handbrake",
+  "mesh": "ctl_handbrake",
+  "name_tr": "El freni kolu",
+  "type": "lever",
+  "axis": [
+   1,
+   0,
+   0
+  ],
+  "states": [
+   {
+    "id": "released",
+    "label_tr": "İndirilmiş",
+    "angle": 0
+   },
+   {
+    "id": "applied",
+    "label_tr": "Çekili",
+    "angle": -24
+   }
+  ],
+  "default": "released",
+  "circuit_map": {
+   "applied": [
+    "brake_warning"
+   ]
+  },
+  "note_tr": "Çekiliyken gösterge paneli fren lambası yanar (el kitabı 4560).",
+  "circuits": [
+   "brake_warning"
+  ]
+ },
+ {
+  "id": "handbrake_button",
+  "mesh": "ctl_handbrake_button",
+  "name_tr": "El freni bırakma düğmesi",
+  "type": "push",
+  "axis": [
+   0,
+   1,
+   0
+  ],
+  "states": [
+   {
+    "id": "released",
+    "label_tr": "Bırakıldı",
+    "travel": 0.0
+   },
+   {
+    "id": "pressed",
+    "label_tr": "Basılı (mandal açık)",
+    "travel": 0.006
+   }
+  ],
+  "default": "released",
+  "momentary": true,
+  "circuits": []
+ },
+ {
+  "id": "seat_slide_fl",
+  "mesh": "ctl_seat_slide_fl",
+  "name_tr": "Ön koltuk (sürücü) ileri-geri",
+  "type": "slider",
+  "axis": [
+   0,
+   1,
+   0
+  ],
+  "states": [
+   {
+    "id": "front",
+    "label_tr": "En önde",
+    "travel": 0.1
+   },
+   {
+    "id": "mid",
+    "label_tr": "Orta (fotoğraftaki)",
+    "travel": 0.0
+   },
+   {
+    "id": "rear",
+    "label_tr": "En arkada",
+    "travel": -0.12
+   }
+  ],
+  "default": "mid",
+  "continuous": true,
+  "range": [
+   -0.12,
+   0.1
+  ],
+  "note_tr": "Ön çubuk kaldırılınca kayar (ctl tüm koltuğu taşır). Mesafe doğrulanmadı.",
+  "circuits": []
+ },
+ {
+  "id": "seat_back_fl",
+  "mesh": "ctl_seat_back_fl",
+  "name_tr": "Ön koltuk sırtlığı (sürücü) eğim",
+  "type": "lever",
+  "axis": [
+   1,
+   0,
+   0
+  ],
+  "states": [
+   {
+    "id": "forward",
+    "label_tr": "Öne katlı",
+    "angle": -40
+   },
+   {
+    "id": "upright",
+    "label_tr": "Normal",
+    "angle": 0
+   },
+   {
+    "id": "reclined",
+    "label_tr": "Yatık",
+    "angle": 25
+   }
+  ],
+  "default": "upright",
+  "continuous": true,
+  "range": [
+   -40,
+   60
+  ],
+  "circuits": []
+ },
+ {
+  "id": "headrest_fl",
+  "mesh": "ctl_headrest_fl",
+  "name_tr": "Koltuk başlığı yükseklik",
+  "type": "slider",
+  "axis": [
+   0,
+   1,
+   0
+  ],
+  "states": [
+   {
+    "id": "low",
+    "label_tr": "Alt",
+    "travel": 0.0
+   },
+   {
+    "id": "high",
+    "label_tr": "Üst",
+    "travel": 0.07
+   }
+  ],
+  "default": "low",
+  "circuits": []
+ },
+ {
+  "id": "seat_recline_lever_fl",
+  "mesh": "ctl_seat_recline_lever_fl",
+  "name_tr": "Sırtlık eğim kolu",
+  "type": "lever",
+  "axis": [
+   1,
+   0,
+   0
+  ],
+  "states": [
+   {
+    "id": "rest",
+    "label_tr": "Serbest",
+    "angle": 0
+   },
+   {
+    "id": "pulled",
+    "label_tr": "Çekili (sırtlık serbest)",
+    "angle": -25,
+    "momentary": true,
+    "hold_s": 0.6
+   }
+  ],
+  "default": "rest",
+  "circuits": []
+ },
+ {
+  "id": "seat_slide_fr",
+  "mesh": "ctl_seat_slide_fr",
+  "name_tr": "Ön koltuk (yolcu) ileri-geri",
+  "type": "slider",
+  "axis": [
+   0,
+   1,
+   0
+  ],
+  "states": [
+   {
+    "id": "front",
+    "label_tr": "En önde",
+    "travel": 0.1
+   },
+   {
+    "id": "mid",
+    "label_tr": "Orta (fotoğraftaki)",
+    "travel": 0.0
+   },
+   {
+    "id": "rear",
+    "label_tr": "En arkada",
+    "travel": -0.12
+   }
+  ],
+  "default": "mid",
+  "continuous": true,
+  "range": [
+   -0.12,
+   0.1
+  ],
+  "note_tr": "Ön çubuk kaldırılınca kayar (ctl tüm koltuğu taşır). Mesafe doğrulanmadı.",
+  "circuits": []
+ },
+ {
+  "id": "seat_back_fr",
+  "mesh": "ctl_seat_back_fr",
+  "name_tr": "Ön koltuk sırtlığı (yolcu) eğim",
+  "type": "lever",
+  "axis": [
+   1,
+   0,
+   0
+  ],
+  "states": [
+   {
+    "id": "forward",
+    "label_tr": "Öne katlı",
+    "angle": -40
+   },
+   {
+    "id": "upright",
+    "label_tr": "Normal",
+    "angle": 0
+   },
+   {
+    "id": "reclined",
+    "label_tr": "Yatık",
+    "angle": 25
+   }
+  ],
+  "default": "upright",
+  "continuous": true,
+  "range": [
+   -40,
+   60
+  ],
+  "circuits": []
+ },
+ {
+  "id": "headrest_fr",
+  "mesh": "ctl_headrest_fr",
+  "name_tr": "Koltuk başlığı yükseklik",
+  "type": "slider",
+  "axis": [
+   0,
+   1,
+   0
+  ],
+  "states": [
+   {
+    "id": "low",
+    "label_tr": "Alt",
+    "travel": 0.0
+   },
+   {
+    "id": "high",
+    "label_tr": "Üst",
+    "travel": 0.07
+   }
+  ],
+  "default": "low",
+  "circuits": []
+ },
+ {
+  "id": "seat_recline_lever_fr",
+  "mesh": "ctl_seat_recline_lever_fr",
+  "name_tr": "Sırtlık eğim kolu",
+  "type": "lever",
+  "axis": [
+   1,
+   0,
+   0
+  ],
+  "states": [
+   {
+    "id": "rest",
+    "label_tr": "Serbest",
+    "angle": 0
+   },
+   {
+    "id": "pulled",
+    "label_tr": "Çekili (sırtlık serbest)",
+    "angle": -25,
+    "momentary": true,
+    "hold_s": 0.6
+   }
+  ],
+  "default": "rest",
+  "circuits": []
+ },
+ {
+  "id": "rear_seat_cushion",
+  "mesh": "ctl_rear_seat_cushion",
+  "name_tr": "Arka koltuk minderi (öne kaldırılır)",
+  "type": "lever",
+  "axis": [
+   1,
+   0,
+   0
+  ],
+  "states": [
+   {
+    "id": "down",
+    "label_tr": "Normal",
+    "angle": 0
+   },
+   {
+    "id": "up",
+    "label_tr": "Öne kaldırılmış",
+    "angle": -95
+   }
+  ],
+  "default": "down",
+  "note_tr": "Caravan: minder öne kalkar, sırtlık katlanır (doğrulanmadı)",
+  "circuits": []
+ },
+ {
+  "id": "rear_backrest_left",
+  "mesh": "ctl_rear_backrest_left",
+  "name_tr": "Arka koltuk sırtlığı sol (2/3)",
+  "type": "lever",
+  "axis": [
+   1,
+   0,
+   0
+  ],
+  "states": [
+   {
+    "id": "upright",
+    "label_tr": "Dik",
+    "angle": 0
+   },
+   {
+    "id": "folded",
+    "label_tr": "Öne katlı (yük alanı)",
+    "angle": -88
+   }
+  ],
+  "default": "upright",
+  "circuits": []
+ },
+ {
+  "id": "rear_backrest_release_left",
+  "mesh": "ctl_rear_backrest_release_left",
+  "name_tr": "Arka sırtlık kilit açma düğmesi (left)",
+  "type": "push",
+  "axis": [
+   0,
+   1,
+   0
+  ],
+  "states": [
+   {
+    "id": "released",
+    "label_tr": "Bırakıldı",
+    "travel": 0.0
+   },
+   {
+    "id": "pressed",
+    "label_tr": "Basılı (kilit açık)",
+    "travel": -0.006
+   }
+  ],
+  "default": "released",
+  "momentary": true,
+  "circuits": []
+ },
+ {
+  "id": "rear_backrest_right",
+  "mesh": "ctl_rear_backrest_right",
+  "name_tr": "Arka koltuk sırtlığı sağ (1/3)",
+  "type": "lever",
+  "axis": [
+   1,
+   0,
+   0
+  ],
+  "states": [
+   {
+    "id": "upright",
+    "label_tr": "Dik",
+    "angle": 0
+   },
+   {
+    "id": "folded",
+    "label_tr": "Öne katlı (yük alanı)",
+    "angle": -88
+   }
+  ],
+  "default": "upright",
+  "circuits": []
+ },
+ {
+  "id": "rear_backrest_release_right",
+  "mesh": "ctl_rear_backrest_release_right",
+  "name_tr": "Arka sırtlık kilit açma düğmesi (right)",
+  "type": "push",
+  "axis": [
+   0,
+   1,
+   0
+  ],
+  "states": [
+   {
+    "id": "released",
+    "label_tr": "Bırakıldı",
+    "travel": 0.0
+   },
+   {
+    "id": "pressed",
+    "label_tr": "Basılı (kilit açık)",
+    "travel": -0.006
+   }
+  ],
+  "default": "released",
+  "momentary": true,
+  "circuits": []
+ },
+ {
+  "id": "mirror_adjust_fl",
+  "mesh": "ctl_mirror_adjust_fl",
+  "name_tr": "Dış ayna ayar kolu (sol, manuel kablolu)",
+  "type": "lever",
+  "axis": [
+   1,
+   0,
+   0
+  ],
+  "states": [
+   {
+    "id": "up",
+    "label_tr": "Yukarı",
+    "angle": -12
+   },
+   {
+    "id": "center",
+    "label_tr": "Orta",
+    "angle": 0
+   },
+   {
+    "id": "down",
+    "label_tr": "Aşağı",
+    "angle": 12
+   }
+  ],
+  "default": "center",
+  "mechanical": "mirror_cable",
+  "note_tr": "İki eksenli joystick; ikinci eksen [0,1,0] ±12° (sol/sağ) Sim: ayna camı ±4° eğilir (yukarı/aşağı ekseni).",
+  "second_axis": [
+   0,
+   1,
+   0
+  ],
+  "source": "Foto 4601",
+  "circuits": []
+ },
+ {
+  "id": "door_handle_fl",
+  "mesh": "ctl_door_handle_fl",
+  "name_tr": "Kapı iç açma kolu (fl)",
+  "type": "lever",
+  "axis": [
+   0,
+   1,
+   0
+  ],
+  "states": [
+   {
+    "id": "rest",
+    "label_tr": "Serbest",
+    "angle": 0
+   },
+   {
+    "id": "pulled",
+    "label_tr": "Çekildi (kapı açılır)",
+    "angle": 28,
+    "momentary": true,
+    "hold_s": 0.6
+   }
+  ],
+  "default": "rest",
+  "mechanical": "door_latch_fl",
+  "circuits": [],
+  "note_tr": "Çekince kapı açılır; kapı kilitliyse açılmaz (önce kilit pimi kaldırılır, kılavuz 'Unlocking the door')."
+ },
+ {
+  "id": "door_lock_fl",
+  "mesh": "ctl_door_lock_fl",
+  "name_tr": "Kapı kilit pimi (fl)",
+  "type": "slider",
+  "axis": [
+   0,
+   0,
+   1
+  ],
+  "states": [
+   {
+    "id": "unlocked",
+    "label_tr": "Açık (yukarı)",
+    "travel": 0.0
+   },
+   {
+    "id": "locked",
+    "label_tr": "Kilitli (aşağı)",
+    "travel": -0.012
+   }
+  ],
+  "default": "unlocked",
+  "note_tr": "Sürücü pimi merkezi kilidi sürer: tüm pimler birlikte iner/kalkar (doğrulanmadı). Kilitli kapı içten/dıştan açılmaz.",
+  "circuits": [
+   "central_locking"
+  ]
+ },
+ {
+  "id": "window_switch_fl",
+  "mesh": "ctl_window_switch_fl",
+  "name_tr": "Elektrikli cam düğmesi (fl)",
+  "type": "toggle",
+  "axis": [
+   1,
+   0,
+   0
+  ],
+  "states": [
+   {
+    "id": "down",
+    "label_tr": "Aşağı (alt yarıya bas)",
+    "angle": -9,
+    "momentary": true,
+    "hold_s": 1.0
+   },
+   {
+    "id": "off",
+    "label_tr": "Nötr",
+    "angle": 0
+   },
+   {
+    "id": "up",
+    "label_tr": "Yukarı (üst yarıyı çek)",
+    "angle": 9,
+    "momentary": true,
+    "hold_s": 1.0
+   }
+  ],
+  "default": "off",
+  "requires_tr": "Kontak II",
+  "source": "Foto 4601",
+  "verified": true,
+  "circuits": [
+   "window_fl"
+  ],
+  "circuits_by_state": {
+   "up": [
+    "window_fl"
+   ],
+   "down": [
+    "window_fl"
+   ]
+  },
+  "circuits_proposed_C": [
+   "window_fl"
+  ]
+ },
+ {
+  "id": "mirror_adjust_fr",
+  "mesh": "ctl_mirror_adjust_fr",
+  "name_tr": "Dış ayna ayar kolu (sağ, manuel kablolu)",
+  "type": "lever",
+  "axis": [
+   1,
+   0,
+   0
+  ],
+  "states": [
+   {
+    "id": "up",
+    "label_tr": "Yukarı",
+    "angle": -12
+   },
+   {
+    "id": "center",
+    "label_tr": "Orta",
+    "angle": 0
+   },
+   {
+    "id": "down",
+    "label_tr": "Aşağı",
+    "angle": 12
+   }
+  ],
+  "default": "center",
+  "mechanical": "mirror_cable",
+  "note_tr": "İki eksenli joystick; ikinci eksen [0,1,0] ±12° (sol/sağ) Sim: ayna camı ±4° eğilir (yukarı/aşağı ekseni).",
+  "second_axis": [
+   0,
+   1,
+   0
+  ],
+  "source": "Foto 4601",
+  "circuits": []
+ },
+ {
+  "id": "door_handle_fr",
+  "mesh": "ctl_door_handle_fr",
+  "name_tr": "Kapı iç açma kolu (fr)",
+  "type": "lever",
+  "axis": [
+   0,
+   1,
+   0
+  ],
+  "states": [
+   {
+    "id": "rest",
+    "label_tr": "Serbest",
+    "angle": 0
+   },
+   {
+    "id": "pulled",
+    "label_tr": "Çekildi (kapı açılır)",
+    "angle": -28,
+    "momentary": true,
+    "hold_s": 0.6
+   }
+  ],
+  "default": "rest",
+  "mechanical": "door_latch_fr",
+  "circuits": [],
+  "note_tr": "Çekince kapı açılır; kapı kilitliyse açılmaz (önce kilit pimi kaldırılır, kılavuz 'Unlocking the door')."
+ },
+ {
+  "id": "door_lock_fr",
+  "mesh": "ctl_door_lock_fr",
+  "name_tr": "Kapı kilit pimi (fr)",
+  "type": "slider",
+  "axis": [
+   0,
+   0,
+   1
+  ],
+  "states": [
+   {
+    "id": "unlocked",
+    "label_tr": "Açık (yukarı)",
+    "travel": 0.0
+   },
+   {
+    "id": "locked",
+    "label_tr": "Kilitli (aşağı)",
+    "travel": -0.012
+   }
+  ],
+  "default": "unlocked",
+  "note_tr": "Yalnız kendi kapısını kilitler; sürücü pimiyle merkezi kilit hepsini birlikte sürer (doğrulanmadı).",
+  "circuits": []
+ },
+ {
+  "id": "window_switch_fr",
+  "mesh": "ctl_window_switch_fr",
+  "name_tr": "Elektrikli cam düğmesi (fr)",
+  "type": "toggle",
+  "axis": [
+   1,
+   0,
+   0
+  ],
+  "states": [
+   {
+    "id": "down",
+    "label_tr": "Aşağı (alt yarıya bas)",
+    "angle": -9,
+    "momentary": true,
+    "hold_s": 1.0
+   },
+   {
+    "id": "off",
+    "label_tr": "Nötr",
+    "angle": 0
+   },
+   {
+    "id": "up",
+    "label_tr": "Yukarı (üst yarıyı çek)",
+    "angle": 9,
+    "momentary": true,
+    "hold_s": 1.0
+   }
+  ],
+  "default": "off",
+  "requires_tr": "Kontak II",
+  "source": "Foto 4601",
+  "verified": true,
+  "circuits": [
+   "window_fr"
+  ],
+  "circuits_by_state": {
+   "up": [
+    "window_fr"
+   ],
+   "down": [
+    "window_fr"
+   ]
+  },
+  "circuits_proposed_C": [
+   "window_fr"
+  ]
+ },
+ {
+  "id": "door_handle_rl",
+  "mesh": "ctl_door_handle_rl",
+  "name_tr": "Kapı iç açma kolu (rl)",
+  "type": "lever",
+  "axis": [
+   0,
+   1,
+   0
+  ],
+  "states": [
+   {
+    "id": "rest",
+    "label_tr": "Serbest",
+    "angle": 0
+   },
+   {
+    "id": "pulled",
+    "label_tr": "Çekildi (kapı açılır)",
+    "angle": 28,
+    "momentary": true,
+    "hold_s": 0.6
+   }
+  ],
+  "default": "rest",
+  "mechanical": "door_latch_rl",
+  "circuits": [],
+  "note_tr": "Çekince kapı açılır; kapı kilitliyse açılmaz (önce kilit pimi kaldırılır, kılavuz 'Unlocking the door')."
+ },
+ {
+  "id": "door_lock_rl",
+  "mesh": "ctl_door_lock_rl",
+  "name_tr": "Kapı kilit pimi (rl)",
+  "type": "slider",
+  "axis": [
+   0,
+   0,
+   1
+  ],
+  "states": [
+   {
+    "id": "unlocked",
+    "label_tr": "Açık (yukarı)",
+    "travel": 0.0
+   },
+   {
+    "id": "locked",
+    "label_tr": "Kilitli (aşağı)",
+    "travel": -0.012
+   }
+  ],
+  "default": "unlocked",
+  "note_tr": "Yalnız kendi kapısını kilitler; sürücü pimiyle merkezi kilit hepsini birlikte sürer (doğrulanmadı).",
+  "circuits": []
+ },
+ {
+  "id": "window_crank_rl",
+  "mesh": "ctl_window_crank_rl",
+  "name_tr": "Cam kolu (rl, manuel)",
+  "type": "rotary",
+  "axis": [
+   0,
+   0,
+   1
+  ],
+  "states": [
+   {
+    "id": "closed",
+    "label_tr": "Cam kapalı",
+    "angle": 0
+   },
+   {
+    "id": "half",
+    "label_tr": "Yarı açık",
+    "angle": -1080
+   },
+   {
+    "id": "open",
+    "label_tr": "Cam açık",
+    "angle": -2160
+   }
+  ],
+  "default": "closed",
+  "mechanical": "window_regulator_rl",
+  "source": "Kullanıcı doğrulaması 09.10.2026",
+  "verified": true,
+  "note_tr": "Arka camlar elle (manivela) açılır; elektrik devresi yok. Tur sayısı ve kolun döşemedeki yeri doğrulanmadı.",
+  "circuits": []
+ },
+ {
+  "id": "door_handle_rr",
+  "mesh": "ctl_door_handle_rr",
+  "name_tr": "Kapı iç açma kolu (rr)",
+  "type": "lever",
+  "axis": [
+   0,
+   1,
+   0
+  ],
+  "states": [
+   {
+    "id": "rest",
+    "label_tr": "Serbest",
+    "angle": 0
+   },
+   {
+    "id": "pulled",
+    "label_tr": "Çekildi (kapı açılır)",
+    "angle": -28,
+    "momentary": true,
+    "hold_s": 0.6
+   }
+  ],
+  "default": "rest",
+  "mechanical": "door_latch_rr",
+  "circuits": [],
+  "note_tr": "Çekince kapı açılır; kapı kilitliyse açılmaz (önce kilit pimi kaldırılır, kılavuz 'Unlocking the door')."
+ },
+ {
+  "id": "door_lock_rr",
+  "mesh": "ctl_door_lock_rr",
+  "name_tr": "Kapı kilit pimi (rr)",
+  "type": "slider",
+  "axis": [
+   0,
+   0,
+   1
+  ],
+  "states": [
+   {
+    "id": "unlocked",
+    "label_tr": "Açık (yukarı)",
+    "travel": 0.0
+   },
+   {
+    "id": "locked",
+    "label_tr": "Kilitli (aşağı)",
+    "travel": -0.012
+   }
+  ],
+  "default": "unlocked",
+  "note_tr": "Yalnız kendi kapısını kilitler; sürücü pimiyle merkezi kilit hepsini birlikte sürer (doğrulanmadı).",
+  "circuits": []
+ },
+ {
+  "id": "window_crank_rr",
+  "mesh": "ctl_window_crank_rr",
+  "name_tr": "Cam kolu (rr, manuel)",
+  "type": "rotary",
+  "axis": [
+   0,
+   0,
+   1
+  ],
+  "states": [
+   {
+    "id": "closed",
+    "label_tr": "Cam kapalı",
+    "angle": 0
+   },
+   {
+    "id": "half",
+    "label_tr": "Yarı açık",
+    "angle": -1080
+   },
+   {
+    "id": "open",
+    "label_tr": "Cam açık",
+    "angle": -2160
+   }
+  ],
+  "default": "closed",
+  "mechanical": "window_regulator_rr",
+  "source": "Kullanıcı doğrulaması 09.10.2026",
+  "verified": true,
+  "note_tr": "Arka camlar elle (manivela) açılır; elektrik devresi yok. Tur sayısı ve kolun döşemedeki yeri doğrulanmadı.",
+  "circuits": []
+ },
+ {
+  "id": "door_contact_fl",
+  "mesh": "ctl_door_contact_fl",
+  "name_tr": "Kapı kontak düğmesi (fl)",
+  "type": "push",
+  "axis": [
+   0,
+   1,
+   0
+  ],
+  "states": [
+   {
+    "id": "open",
+    "label_tr": "Kapı açık (kontak kapalı devre)",
+    "travel": 0.0
+   },
+   {
+    "id": "closed",
+    "label_tr": "Kapı kapalı",
+    "travel": -0.006
+   }
+  ],
+  "default": "closed",
+  "driven_by": "door_fl",
+  "note_tr": "Kapı açılınca iç lamba (interior_light_switch 'door'). Konum yaklaşık.",
+  "circuits": [
+   "interior_light"
+  ]
+ },
+ {
+  "id": "door_contact_fr",
+  "mesh": "ctl_door_contact_fr",
+  "name_tr": "Kapı kontak düğmesi (fr)",
+  "type": "push",
+  "axis": [
+   0,
+   1,
+   0
+  ],
+  "states": [
+   {
+    "id": "open",
+    "label_tr": "Kapı açık (kontak kapalı devre)",
+    "travel": 0.0
+   },
+   {
+    "id": "closed",
+    "label_tr": "Kapı kapalı",
+    "travel": -0.006
+   }
+  ],
+  "default": "closed",
+  "driven_by": "door_fr",
+  "note_tr": "Kapı açılınca iç lamba (interior_light_switch 'door'). Konum yaklaşık.",
+  "circuits": [
+   "interior_light"
+  ]
+ },
+ {
+  "id": "door_contact_rl",
+  "mesh": "ctl_door_contact_rl",
+  "name_tr": "Kapı kontak düğmesi (rl)",
+  "type": "push",
+  "axis": [
+   0,
+   1,
+   0
+  ],
+  "states": [
+   {
+    "id": "open",
+    "label_tr": "Kapı açık (kontak kapalı devre)",
+    "travel": 0.0
+   },
+   {
+    "id": "closed",
+    "label_tr": "Kapı kapalı",
+    "travel": -0.006
+   }
+  ],
+  "default": "closed",
+  "driven_by": "door_rl",
+  "note_tr": "Kapı açılınca iç lamba (interior_light_switch 'door'). Konum yaklaşık.",
+  "circuits": [
+   "interior_light"
+  ]
+ },
+ {
+  "id": "door_contact_rr",
+  "mesh": "ctl_door_contact_rr",
+  "name_tr": "Kapı kontak düğmesi (rr)",
+  "type": "push",
+  "axis": [
+   0,
+   1,
+   0
+  ],
+  "states": [
+   {
+    "id": "open",
+    "label_tr": "Kapı açık (kontak kapalı devre)",
+    "travel": 0.0
+   },
+   {
+    "id": "closed",
+    "label_tr": "Kapı kapalı",
+    "travel": -0.006
+   }
+  ],
+  "default": "closed",
+  "driven_by": "door_rr",
+  "note_tr": "Kapı açılınca iç lamba (interior_light_switch 'door'). Konum yaklaşık.",
+  "circuits": [
+   "interior_light"
+  ]
+ },
+ {
+  "id": "interior_light_switch",
+  "mesh": "ctl_interior_light_switch",
+  "name_tr": "İç lamba anahtarı (3 konum)",
+  "type": "toggle",
+  "axis": [
+   1,
+   0,
+   0
+  ],
+  "states": [
+   {
+    "id": "on",
+    "label_tr": "Sürekli açık",
+    "angle": -10
+   },
+   {
+    "id": "door",
+    "label_tr": "Kapı kontağı",
+    "angle": 0
+   },
+   {
+    "id": "off",
+    "label_tr": "Kapalı",
+    "angle": 10
+   }
+  ],
+  "default": "door",
+  "note_tr": "Konum sırası doğrulanmadı",
+  "circuits": [
+   "interior_light"
+  ],
+  "circuits_by_state": {
+   "on": [
+    "interior_light"
+   ],
+   "door": [
+    "interior_light"
+   ]
+  },
+  "circuits_proposed_C": [
+   "interior_light"
+  ]
+ },
+ {
+  "id": "mirror_dip",
+  "mesh": "ctl_mirror_dip",
+  "name_tr": "İç ayna gece/gündüz tırnağı",
+  "type": "toggle",
+  "axis": [
+   1,
+   0,
+   0
+  ],
+  "states": [
+   {
+    "id": "day",
+    "label_tr": "Gündüz",
+    "angle": 0
+   },
+   {
+    "id": "night",
+    "label_tr": "Gece (karartma)",
+    "angle": -5
+   }
+  ],
+  "default": "day",
+  "circuits": []
+ },
+ {
+  "id": "sunvisor_left",
+  "mesh": "ctl_sunvisor_left",
+  "name_tr": "Güneşlik (sürücü)",
+  "type": "lever",
+  "axis": [
+   1,
+   0,
+   0
+  ],
+  "states": [
+   {
+    "id": "up",
+    "label_tr": "Yukarıda",
+    "angle": 0
+   },
+   {
+    "id": "down",
+    "label_tr": "İndirilmiş",
+    "angle": 80
+   }
+  ],
+  "default": "up",
+  "continuous": true,
+  "range": [
+   0,
+   90
+  ],
+  "circuits": []
+ },
+ {
+  "id": "sunvisor_right",
+  "mesh": "ctl_sunvisor_right",
+  "name_tr": "Güneşlik (yolcu)",
+  "type": "lever",
+  "axis": [
+   1,
+   0,
+   0
+  ],
+  "states": [
+   {
+    "id": "up",
+    "label_tr": "Yukarıda",
+    "angle": 0
+   },
+   {
+    "id": "down",
+    "label_tr": "İndirilmiş",
+    "angle": 80
+   }
+  ],
+  "default": "up",
+  "continuous": true,
+  "range": [
+   0,
+   90
+  ],
+  "circuits": []
+ },
+ {
+  "id": "boot_floor_cover",
+  "mesh": "ctl_boot_floor_cover",
+  "name_tr": "Bagaj taban kapağı (stepne yuvası)",
+  "type": "lever",
+  "axis": [
+   1,
+   0,
+   0
+  ],
+  "states": [
+   {
+    "id": "closed",
+    "label_tr": "Kapalı",
+    "angle": 0
+   },
+   {
+    "id": "open",
+    "label_tr": "Kaldırılmış (stepne yuvası)",
+    "angle": -70
+   }
+  ],
+  "default": "closed",
+  "circuits": []
+ },
+ {
+  "id": "cargo_cover",
+  "mesh": "ctl_cargo_cover",
+  "name_tr": "Bagaj örtüsü (sarmal perde)",
+  "type": "slider",
+  "axis": [
+   0,
+   -1,
+   0
+  ],
+  "states": [
+   {
+    "id": "retracted",
+    "label_tr": "Sarılı",
+    "travel": 0.0,
+    "scale_y": 0.02
+   },
+   {
+    "id": "extended",
+    "label_tr": "Çekili (yükü örter)",
+    "travel": 0.0,
+    "scale_y": 1.0
+   }
+  ],
+  "default": "extended",
+  "mode": "scale",
+  "note_tr": "Web: perde mesh'inin yerel Y ölçeği 1→0.02 (kaset tarafına sarılır).",
+  "circuits": []
+ },
+ {
+  "id": "tacho",
+  "mesh": "gauge_tacho_needle",
+  "type": "gauge",
+  "axis": [
+   0,
+   0,
+   -1
+  ],
+  "unit": "rpm",
+  "min": 0,
+  "max": 7000,
+  "sweep_deg": 270,
+  "dial_angle_min": -135,
+  "dial_angle_max": 135,
+  "rest": "min",
+  "verified": false,
+  "source": "El kitabı 4560 (13161 T) çizimi ve foto 4598; ölçek uçları fotoğraftan, açılar yaklaşık",
+  "note_tr": "Devir 0-7000 d/d, kırmızı bölge 6300'den (doğrulanmadı). Rölanti 828 d/d (docs/02) = 31.9°",
+  "circuits": [
+   "instrument_cluster"
+  ]
+ },
+ {
+  "id": "speedo",
+  "mesh": "gauge_speedo_needle",
+  "type": "gauge",
+  "axis": [
+   0,
+   0,
+   -1
+  ],
+  "unit": "km/h",
+  "min": 0,
+  "max": 220,
+  "sweep_deg": 270,
+  "dial_angle_min": -135,
+  "dial_angle_max": 135,
+  "rest": "min",
+  "verified": false,
+  "source": "El kitabı 4560 (13161 T) çizimi ve foto 4598; ölçek uçları fotoğraftan, açılar yaklaşık",
+  "circuits": [
+   "instrument_cluster"
+  ]
+ },
+ {
+  "id": "coolant",
+  "mesh": "gauge_coolant_needle",
+  "type": "gauge",
+  "axis": [
+   0,
+   0,
+   -1
+  ],
+  "unit": "°C",
+  "min": 50,
+  "max": 130,
+  "sweep_deg": 100,
+  "dial_angle_min": -50,
+  "dial_angle_max": 50,
+  "rest": "min",
+  "verified": false,
+  "source": "El kitabı 4560 (13161 T) çizimi ve foto 4598; ölçek uçları fotoğraftan, açılar yaklaşık",
+  "circuits": [
+   "instrument_cluster"
+  ]
+ },
+ {
+  "id": "fuel",
+  "mesh": "gauge_fuel_needle",
+  "type": "gauge",
+  "axis": [
+   0,
+   0,
+   -1
+  ],
+  "unit": "doluluk",
+  "min": 0,
+  "max": 1,
+  "sweep_deg": 100,
+  "dial_angle_min": -50,
+  "dial_angle_max": 50,
+  "rest": "min",
+  "verified": false,
+  "source": "El kitabı 4560 (13161 T) çizimi ve foto 4598; ölçek uçları fotoğraftan, açılar yaklaşık",
+  "circuits": [
+   "instrument_cluster"
+  ]
+ },
+ {
+  "id": "tid",
+  "mesh": "display_tid",
+  "type": "display",
+  "name_tr": "Triple-Info-Display (saat, dış sıcaklık, radyo)",
+  "size_m": [
+   0.075,
+   0.025
+  ],
+  "uv": "0..1",
+  "circuits": [
+   "tid_display"
+  ],
+  "note_tr": "Web canvas doku basar. CAR 300 radyo istasyon/frekans bilgisini burada gösterir."
+ },
+ {
+  "id": "odometer",
+  "mesh": "display_odometer",
+  "type": "display",
+  "name_tr": "Km sayacı / günlük km / saat LCD",
+  "size_m": [
+   0.028,
+   0.011
+  ],
+  "uv": "0..1",
+  "circuits": [
+   "cluster"
+  ],
+  "note_tr": "2024-02 muayenesinde 133 773 km (docs/02)."
+ }
+]

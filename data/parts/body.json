@@ -1,0 +1,1000 @@
+[
+ {
+  "id": "door_fl",
+  "mesh": "door_fl",
+  "name_tr": "Sol ön kapı (sürücü)",
+  "system": "body",
+  "location_tr": "sol ön yan",
+  "function_tr": "Yolcu girişini sağlar; cam, kilit ve elektrikli cam mekanizmasını taşır.",
+  "description_tr": "Çerçeveli çelik kapı, gövde renginde dış kol, siyah sürtünme bandı ve NJOY amblemi. Ön kenarındaki iki menteşeyle açılır.",
+  "specs": [
+   {
+    "label": "Menteşe ekseni (Blender)",
+    "value": "nokta [-0.7995, 0.8313, 0.45], eksen <bpy id property array [3]>",
+    "verified": false,
+    "source": "model ölçümü"
+   },
+   {
+    "label": "Açılma açısı",
+    "value": "68°",
+    "verified": false,
+    "source": "doğrulanmadı"
+   },
+   {
+    "label": "Cam",
+    "value": "Elektrikli",
+    "verified": true,
+    "source": "foto 4598-4601, kullanıcı"
+   }
+  ],
+  "part_numbers": [],
+  "symptoms_tr": [
+   "Kapı düşmüşse kapanırken alt kenar eşiğe sürtünür",
+   "Menteşe pimi aşınınca kapı sarkar",
+   "Fitil yıpranırsa rüzgâr sesi ve su sızıntısı"
+  ],
+  "history_tr": [
+   "Alt kenarında hafif çizik ve ezik var (foto 4607)"
+  ],
+  "related": [
+   "window_motor_fl",
+   "mirror_left"
+  ],
+  "sources": [
+   "foto 4606",
+   "foto 4607",
+   "Ajan A v2 gövde: the-blueprints.com Astra G Caravan çizimi (dingil mesafesi 2611 mm, genişlik 1709 mm ile ölçeklendi) ve kullanıcı fotoğrafları 4602-4612 üzerinden sıfırdan tasarlandı (blender/body_shape.py)"
+  ]
+ },
+ {
+  "id": "door_fr",
+  "mesh": "door_fr",
+  "name_tr": "Sağ ön kapı (yolcu)",
+  "system": "body",
+  "location_tr": "sağ ön yan",
+  "function_tr": "Yolcu girişini sağlar; cam, kilit ve elektrikli cam mekanizmasını taşır.",
+  "description_tr": "Çerçeveli çelik kapı, gövde renginde dış kol, siyah sürtünme bandı ve NJOY amblemi. Ön kenarındaki iki menteşeyle açılır.",
+  "specs": [
+   {
+    "label": "Menteşe ekseni (Blender)",
+    "value": "nokta [0.7995, 0.8313, 0.45], eksen <bpy id property array [3]>",
+    "verified": false,
+    "source": "model ölçümü"
+   },
+   {
+    "label": "Açılma açısı",
+    "value": "68°",
+    "verified": false,
+    "source": "doğrulanmadı"
+   },
+   {
+    "label": "Cam",
+    "value": "Elektrikli",
+    "verified": true,
+    "source": "foto 4598-4601, kullanıcı"
+   }
+  ],
+  "part_numbers": [],
+  "symptoms_tr": [
+   "Kapı düşmüşse kapanırken alt kenar eşiğe sürtünür",
+   "Menteşe pimi aşınınca kapı sarkar",
+   "Fitil yıpranırsa rüzgâr sesi ve su sızıntısı"
+  ],
+  "history_tr": [],
+  "related": [
+   "window_motor_fr",
+   "mirror_right"
+  ],
+  "sources": [
+   "foto 4606",
+   "foto 4607",
+   "Ajan A v2 gövde: the-blueprints.com Astra G Caravan çizimi (dingil mesafesi 2611 mm, genişlik 1709 mm ile ölçeklendi) ve kullanıcı fotoğrafları 4602-4612 üzerinden sıfırdan tasarlandı (blender/body_shape.py)"
+  ]
+ },
+ {
+  "id": "door_rl",
+  "mesh": "door_rl",
+  "name_tr": "Sol arka kapı",
+  "system": "body",
+  "location_tr": "sol arka yan",
+  "function_tr": "Yolcu girişini sağlar; cam, kilit ve elektrikli cam mekanizmasını taşır.",
+  "description_tr": "Çerçeveli çelik kapı, gövde renginde dış kol, siyah sürtünme bandı. Ön kenarındaki iki menteşeyle açılır.",
+  "specs": [
+   {
+    "label": "Menteşe ekseni (Blender)",
+    "value": "nokta [-0.7826, -0.211, 0.45], eksen <bpy id property array [3]>",
+    "verified": false,
+    "source": "model ölçümü"
+   },
+   {
+    "label": "Açılma açısı",
+    "value": "70°",
+    "verified": false,
+    "source": "doğrulanmadı"
+   },
+   {
+    "label": "Cam",
+    "value": "Manuel (kollu)",
+    "verified": true,
+    "source": "foto 4598-4601, kullanıcı"
+   }
+  ],
+  "part_numbers": [],
+  "symptoms_tr": [
+   "Kapı düşmüşse kapanırken alt kenar eşiğe sürtünür",
+   "Menteşe pimi aşınınca kapı sarkar",
+   "Fitil yıpranırsa rüzgâr sesi ve su sızıntısı"
+  ],
+  "history_tr": [],
+  "related": [],
+  "sources": [
+   "foto 4606",
+   "foto 4607",
+   "Ajan A v2 gövde: the-blueprints.com Astra G Caravan çizimi (dingil mesafesi 2611 mm, genişlik 1709 mm ile ölçeklendi) ve kullanıcı fotoğrafları 4602-4612 üzerinden sıfırdan tasarlandı (blender/body_shape.py)"
+  ]
+ },
+ {
+  "id": "door_rr",
+  "mesh": "door_rr",
+  "name_tr": "Sağ arka kapı",
+  "system": "body",
+  "location_tr": "sağ arka yan",
+  "function_tr": "Yolcu girişini sağlar; cam, kilit ve elektrikli cam mekanizmasını taşır.",
+  "description_tr": "Çerçeveli çelik kapı, gövde renginde dış kol, siyah sürtünme bandı. Ön kenarındaki iki menteşeyle açılır.",
+  "specs": [
+   {
+    "label": "Menteşe ekseni (Blender)",
+    "value": "nokta [0.7826, -0.211, 0.45], eksen <bpy id property array [3]>",
+    "verified": false,
+    "source": "model ölçümü"
+   },
+   {
+    "label": "Açılma açısı",
+    "value": "70°",
+    "verified": false,
+    "source": "doğrulanmadı"
+   },
+   {
+    "label": "Cam",
+    "value": "Manuel (kollu)",
+    "verified": true,
+    "source": "foto 4598-4601, kullanıcı"
+   }
+  ],
+  "part_numbers": [],
+  "symptoms_tr": [
+   "Kapı düşmüşse kapanırken alt kenar eşiğe sürtünür",
+   "Menteşe pimi aşınınca kapı sarkar",
+   "Fitil yıpranırsa rüzgâr sesi ve su sızıntısı"
+  ],
+  "history_tr": [],
+  "related": [],
+  "sources": [
+   "foto 4606",
+   "foto 4607",
+   "Ajan A v2 gövde: the-blueprints.com Astra G Caravan çizimi (dingil mesafesi 2611 mm, genişlik 1709 mm ile ölçeklendi) ve kullanıcı fotoğrafları 4602-4612 üzerinden sıfırdan tasarlandı (blender/body_shape.py)"
+  ]
+ },
+ {
+  "id": "tailgate",
+  "mesh": "tailgate",
+  "name_tr": "Bagaj kapağı",
+  "system": "body",
+  "location_tr": "Arka",
+  "function_tr": "Bagaj bölümüne erişim; arka cam, arka silecek, plaka ve plaka lambalarını taşır.",
+  "description_tr": "Caravan bagaj kapağı tavanın arka kenarındaki menteşelerden yukarı açılır, gazlı amortisörlerle tutulur. Plakanın üstünde gövde renginde tutamak şeridi ve ortasında kilit göbeği; solda ASTRA yazısı ve altında bayi etiketi, sağda 1.6 (foto 4609-4611).",
+  "specs": [
+   {
+    "label": "Menteşe ekseni (Blender)",
+    "value": "nokta [0.0, -1.855, 1.4149], eksen <bpy id property array [3]>",
+    "verified": false,
+    "source": "model ölçümü"
+   },
+   {
+    "label": "Açılma açısı",
+    "value": "85°",
+    "verified": false,
+    "source": "doğrulanmadı"
+   },
+   {
+    "label": "Arka cam",
+    "value": "Isıtmalı, silecekli (foto 4609)",
+    "verified": true,
+    "source": "foto 4609"
+   }
+  ],
+  "part_numbers": [],
+  "symptoms_tr": [
+   "Gazlı amortisörler zayıflayınca kapı açık durmaz",
+   "Kilit/mikro şalter arızasında bagaj lambası yanık kalır"
+  ],
+  "history_tr": [
+   "ASTRA yazısının sağında boya kabarması ve pas var (foto 4610)",
+   "Üzerinde ilk satıcı bayinin (Gieraths, Bensberg) amblemi var (foto 4609)"
+  ],
+  "related": [
+   "lamp_plate_left",
+   "lamp_plate_right",
+   "lamp_brake_high",
+   "wiper_rear"
+  ],
+  "sources": [
+   "foto 4609",
+   "foto 4610"
+  ]
+ },
+ {
+  "id": "hood",
+  "mesh": "hood",
+  "name_tr": "Motor kaputu",
+  "system": "body",
+  "location_tr": "Ön, motor bölmesinin üstü",
+  "function_tr": "Motor bölmesini örter; ızgara kaputa bağlıdır.",
+  "description_tr": "Arka kenarındaki menteşelerle açılır, sağ taraftaki çubukla açık tutulur (foto 4602, 4603).",
+  "specs": [
+   {
+    "label": "Menteşe ekseni (Blender)",
+    "value": "nokta [0.0, 1.0, 0.945], eksen <bpy id property array [3]>",
+    "verified": false,
+    "source": "model ölçümü"
+   },
+   {
+    "label": "Açılma açısı",
+    "value": "75°",
+    "verified": false,
+    "source": "doğrulanmadı"
+   }
+  ],
+  "part_numbers": [],
+  "symptoms_tr": [
+   "Kaput kilidi paslanırsa açma kolu çekilse de açılmaz"
+  ],
+  "history_tr": [],
+  "related": [
+   "grille",
+   "bumper_front"
+  ],
+  "sources": [
+   "foto 4602",
+   "foto 4603",
+   "docs/04"
+  ]
+ },
+ {
+  "id": "fuel_flap",
+  "mesh": "fuel_flap",
+  "name_tr": "Yakıt depo kapağı",
+  "system": "fuel",
+  "location_tr": "Sağ arka çamurluk",
+  "function_tr": "Yakıt dolum ağzını örter.",
+  "description_tr": "Yuvarlak, gövde renginde; ön kenarındaki menteşeyle dışa açılır; tutma girintisi arka kenarda (foto 4612).",
+  "specs": [
+   {
+    "label": "Menteşe ekseni (Blender)",
+    "value": "nokta [0.7913, -1.591, 0.815], eksen <bpy id property array [3]>",
+    "verified": false,
+    "source": "model ölçümü"
+   },
+   {
+    "label": "Açılma açısı",
+    "value": "85°",
+    "verified": false,
+    "source": "doğrulanmadı"
+   }
+  ],
+  "part_numbers": [],
+  "symptoms_tr": [],
+  "history_tr": [],
+  "related": [
+   "fuel_tank"
+  ],
+  "sources": [
+   "foto 4612"
+  ]
+ },
+ {
+  "id": "mirror_left",
+  "mesh": "part_mirror_left",
+  "name_tr": "Dış dikiz aynası (sol)",
+  "system": "body",
+  "location_tr": "Sol ön kapı, ayna üçgeni",
+  "function_tr": "Arka ve yan görüş.",
+  "description_tr": "Ayna kapağı gövde renginde (4AU); alt gövde, kol ve kapı üçgenindeki taban siyah, dokulu plastik. Baş yatık damla biçimli, ~20×12 cm (foto 4606, 4607). Ön kapıyla birlikte hareket eder.",
+  "specs": [
+   {
+    "label": "Ayar",
+    "value": "elektrikli/manuel bilinmiyor",
+    "verified": false,
+    "source": "doğrulanmadı"
+   }
+  ],
+  "part_numbers": [],
+  "symptoms_tr": [
+   "Ayna camı titrer ya da ayar motoru çalışmaz"
+  ],
+  "history_tr": [],
+  "related": [
+   "door_fl"
+  ],
+  "sources": [
+   "foto 4606",
+   "foto 4607",
+   "Ajan A v2 gövde: the-blueprints.com Astra G Caravan çizimi (dingil mesafesi 2611 mm, genişlik 1709 mm ile ölçeklendi) ve kullanıcı fotoğrafları 4602-4612 üzerinden sıfırdan tasarlandı (blender/body_shape.py)"
+  ]
+ },
+ {
+  "id": "mirror_right",
+  "mesh": "part_mirror_right",
+  "name_tr": "Dış dikiz aynası (sağ)",
+  "system": "body",
+  "location_tr": "Sağ ön kapı, ayna üçgeni",
+  "function_tr": "Arka ve yan görüş.",
+  "description_tr": "Ayna kapağı gövde renginde (4AU); alt gövde, kol ve kapı üçgenindeki taban siyah, dokulu plastik. Baş yatık damla biçimli, ~20×12 cm (foto 4606, 4607). Ön kapıyla birlikte hareket eder.",
+  "specs": [
+   {
+    "label": "Ayar",
+    "value": "elektrikli/manuel bilinmiyor",
+    "verified": false,
+    "source": "doğrulanmadı"
+   }
+  ],
+  "part_numbers": [],
+  "symptoms_tr": [
+   "Ayna camı titrer ya da ayar motoru çalışmaz"
+  ],
+  "history_tr": [],
+  "related": [
+   "door_fr"
+  ],
+  "sources": [
+   "foto 4606",
+   "foto 4607",
+   "Ajan A v2 gövde: the-blueprints.com Astra G Caravan çizimi (dingil mesafesi 2611 mm, genişlik 1709 mm ile ölçeklendi) ve kullanıcı fotoğrafları 4602-4612 üzerinden sıfırdan tasarlandı (blender/body_shape.py)"
+  ]
+ },
+ {
+  "id": "bumper_front",
+  "mesh": "part_bumper_front",
+  "name_tr": "Ön tampon",
+  "system": "body",
+  "location_tr": "Ön",
+  "function_tr": "Hafif çarpmaları karşılar; plaka ve hava girişlerini taşır.",
+  "description_tr": "Gövde renginde boyalı plastik tampon.",
+  "specs": [],
+  "part_numbers": [],
+  "symptoms_tr": [
+   "Tampon bağlantı klipsleri kırılırsa kenarda boşluk oluşur"
+  ],
+  "history_tr": [],
+  "related": [
+   "hood",
+   "headlamp_left",
+   "headlamp_right"
+  ],
+  "sources": [
+   "Ajan A v2 gövde: the-blueprints.com Astra G Caravan çizimi (dingil mesafesi 2611 mm, genişlik 1709 mm ile ölçeklendi) ve kullanıcı fotoğrafları 4602-4612 üzerinden sıfırdan tasarlandı (blender/body_shape.py)"
+  ]
+ },
+ {
+  "id": "bumper_rear",
+  "mesh": "part_bumper_rear",
+  "name_tr": "Arka tampon",
+  "system": "body",
+  "location_tr": "Arka",
+  "function_tr": "Hafif çarpmaları karşılar.",
+  "description_tr": "Gövde renginde boyalı plastik tampon (foto 4609).",
+  "specs": [],
+  "part_numbers": [],
+  "symptoms_tr": [],
+  "history_tr": [
+   "Sol arka tamponun üstünde koyu leke ve kabarma var (foto 4609)"
+  ],
+  "related": [
+   "tailgate"
+  ],
+  "sources": [
+   "foto 4609"
+  ]
+ },
+ {
+  "id": "headlamp_lens_left",
+  "mesh": "lens_headlamp_left",
+  "name_tr": "Far camı (sol)",
+  "system": "lighting",
+  "location_tr": "Ön, sol köşe",
+  "function_tr": "Far grubunun dış camı; içte kısa/uzun far, park ve sinyal ampulleri (Ajan B2) bulunur.",
+  "description_tr": "Şeffaf plastik dış cam. İç gövde ve ampuller bay.glb içinde.",
+  "specs": [
+   {
+    "label": "Ampuller",
+    "value": "H7 kısa, H1 uzun (docs/05 §5)",
+    "verified": false,
+    "source": "docs/05"
+   }
+  ],
+  "part_numbers": [],
+  "symptoms_tr": [
+   "Cam matlaşınca ışık dağılır, karşıdan gelenler kamaşır",
+   "Nem girerse içte buğu"
+  ],
+  "history_tr": [],
+  "related": [
+   "bulb_low_left",
+   "bulb_high_left"
+  ],
+  "sources": [
+   "foto 4604",
+   "foto 4511"
+  ]
+ },
+ {
+  "id": "tail_lamp_left",
+  "mesh": "part_tail_lamp_left",
+  "name_tr": "Stop lambası grubu (sol)",
+  "system": "lighting",
+  "location_tr": "Arka sol köşe (gövdede sabit)",
+  "function_tr": "Park, fren, sinyal, geri vites ve arka sis ışıkları.",
+  "description_tr": "Dikey lamba: üstten alta kırmızı fren, turuncu sinyal, beyaz geri vites, kırmızı park + arka sis (foto 4609).",
+  "specs": [
+   {
+    "label": "Bölümler",
+    "value": "lamp_brake_*, lamp_indicator_rear_*, lamp_reverse_*, lamp_tail_*, lamp_fog_rear_left",
+    "verified": false,
+    "source": "foto 4609 + model"
+   }
+  ],
+  "part_numbers": [],
+  "symptoms_tr": [
+   "Ampul yanarsa gösterge uyarmaz; fren lambası kontrolü gerekir",
+   "Duy oksitlenmesi"
+  ],
+  "history_tr": [],
+  "related": [
+   "lamp_brake_left",
+   "lamp_tail_left"
+  ],
+  "sources": [
+   "foto 4609"
+  ]
+ },
+ {
+  "id": "indicator_side_left",
+  "mesh": "lamp_indicator_side_left",
+  "name_tr": "Yan sinyal tekrarlayıcı (sol)",
+  "system": "lighting",
+  "location_tr": "Sol ön çamurluk",
+  "function_tr": "Sinyal yanıp sönmesini yandan gösterir.",
+  "description_tr": "Şeffaf/beyaz oval cam; içindeki ampul turuncu yanar (foto 4606).",
+  "specs": [],
+  "part_numbers": [],
+  "symptoms_tr": [],
+  "history_tr": [],
+  "related": [
+   "indicator_front_left"
+  ],
+  "sources": [
+   "foto 4606",
+   "foto 4607 (kısmen)"
+  ]
+ },
+ {
+  "id": "plate_lamp_left",
+  "mesh": "lamp_plate_left",
+  "name_tr": "Plaka lambası (sol)",
+  "system": "lighting",
+  "location_tr": "Bagaj kapağı kolu altında",
+  "function_tr": "Arka plakayı aydınlatır.",
+  "description_tr": "Bagaj kapağı tutamak şeridinin altında.",
+  "specs": [],
+  "part_numbers": [],
+  "symptoms_tr": [],
+  "history_tr": [],
+  "related": [
+   "tailgate"
+  ],
+  "sources": [
+   "foto 4609"
+  ]
+ },
+ {
+  "id": "headlamp_lens_right",
+  "mesh": "lens_headlamp_right",
+  "name_tr": "Far camı (sağ)",
+  "system": "lighting",
+  "location_tr": "Ön, sağ köşe",
+  "function_tr": "Far grubunun dış camı; içte kısa/uzun far, park ve sinyal ampulleri (Ajan B2) bulunur.",
+  "description_tr": "Şeffaf plastik dış cam. İç gövde ve ampuller bay.glb içinde.",
+  "specs": [
+   {
+    "label": "Ampuller",
+    "value": "H7 kısa, H1 uzun (docs/05 §5)",
+    "verified": false,
+    "source": "docs/05"
+   }
+  ],
+  "part_numbers": [],
+  "symptoms_tr": [
+   "Cam matlaşınca ışık dağılır, karşıdan gelenler kamaşır",
+   "Nem girerse içte buğu"
+  ],
+  "history_tr": [
+   "TÜV muayene raporu 22.01.2024, 133 462 km (foto 4511): sağ kısa far camı matlaşmış (ciddi kusur)",
+   "TÜV muayene raporu 22.01.2024, 133 462 km (foto 4511): sağ far yükseklik ayarı (manuel) düzgün çalışmıyor (ciddi kusur)",
+   "Tekrar muayene 15.02.2024: kusur yok (foto 4512): far camı ya da far grubu o arada onarılmış/değişmiş olmalı (docs/02 §G.5)"
+  ],
+  "related": [
+   "bulb_low_right",
+   "bulb_high_right"
+  ],
+  "sources": [
+   "foto 4604",
+   "foto 4511"
+  ]
+ },
+ {
+  "id": "tail_lamp_right",
+  "mesh": "part_tail_lamp_right",
+  "name_tr": "Stop lambası grubu (sağ)",
+  "system": "lighting",
+  "location_tr": "Arka sağ köşe (gövdede sabit)",
+  "function_tr": "Park, fren, sinyal, geri vites ışıkları.",
+  "description_tr": "Dikey lamba: üstten alta kırmızı fren, turuncu sinyal, beyaz geri vites, kırmızı park (foto 4609).",
+  "specs": [
+   {
+    "label": "Bölümler",
+    "value": "lamp_brake_*, lamp_indicator_rear_*, lamp_reverse_*, lamp_tail_*",
+    "verified": false,
+    "source": "foto 4609 + model"
+   }
+  ],
+  "part_numbers": [],
+  "symptoms_tr": [
+   "Ampul yanarsa gösterge uyarmaz; fren lambası kontrolü gerekir",
+   "Duy oksitlenmesi"
+  ],
+  "history_tr": [],
+  "related": [
+   "lamp_brake_right",
+   "lamp_tail_right"
+  ],
+  "sources": [
+   "foto 4609"
+  ]
+ },
+ {
+  "id": "indicator_side_right",
+  "mesh": "lamp_indicator_side_right",
+  "name_tr": "Yan sinyal tekrarlayıcı (sağ)",
+  "system": "lighting",
+  "location_tr": "Sağ ön çamurluk",
+  "function_tr": "Sinyal yanıp sönmesini yandan gösterir.",
+  "description_tr": "Şeffaf/beyaz oval cam; içindeki ampul turuncu yanar (foto 4606).",
+  "specs": [],
+  "part_numbers": [],
+  "symptoms_tr": [],
+  "history_tr": [],
+  "related": [
+   "indicator_front_right"
+  ],
+  "sources": [
+   "foto 4606",
+   "foto 4607 (kısmen)"
+  ]
+ },
+ {
+  "id": "plate_lamp_right",
+  "mesh": "lamp_plate_right",
+  "name_tr": "Plaka lambası (sağ)",
+  "system": "lighting",
+  "location_tr": "Bagaj kapağı kolu altında",
+  "function_tr": "Arka plakayı aydınlatır.",
+  "description_tr": "Bagaj kapağı tutamak şeridinin altında.",
+  "specs": [],
+  "part_numbers": [],
+  "symptoms_tr": [],
+  "history_tr": [],
+  "related": [
+   "tailgate"
+  ],
+  "sources": [
+   "foto 4609"
+  ]
+ },
+ {
+  "id": "brake_lamp_high",
+  "mesh": "lamp_brake_high",
+  "name_tr": "Üçüncü stop lambası",
+  "system": "lighting",
+  "location_tr": "Arka camın üst kenarı, içte",
+  "function_tr": "Yüksekte fren ışığı.",
+  "description_tr": "Arka camın üstünde iç tarafta yatay şerit (foto 4609).",
+  "specs": [],
+  "part_numbers": [],
+  "symptoms_tr": [],
+  "history_tr": [],
+  "related": [
+   "tailgate"
+  ],
+  "sources": [
+   "foto 4609"
+  ]
+ },
+ {
+  "id": "wiper_front_left",
+  "mesh": "part_wiper_front_left",
+  "name_tr": "Ön silecek (sürücü)",
+  "system": "body",
+  "location_tr": "Ön cam alt kenarı",
+  "function_tr": "Camı temizler.",
+  "description_tr": "Siyah kol ve lastik süpürgelik. Pivot = mil ekseni (empty 'axis', 'sweep_deg').",
+  "specs": [
+   {
+    "label": "Süpürme açısı",
+    "value": "~85°",
+    "verified": false,
+    "source": "doğrulanmadı"
+   }
+  ],
+  "part_numbers": [],
+  "symptoms_tr": [
+   "Süpürgelik sertleşince iz bırakır ve öter"
+  ],
+  "history_tr": [],
+  "related": [
+   "wiper_motor_front"
+  ],
+  "sources": [
+   "foto 4602",
+   "foto 4609"
+  ]
+ },
+ {
+  "id": "wiper_front_right",
+  "mesh": "part_wiper_front_right",
+  "name_tr": "Ön silecek (yolcu)",
+  "system": "body",
+  "location_tr": "Ön cam alt kenarı",
+  "function_tr": "Camı temizler.",
+  "description_tr": "Siyah kol ve lastik süpürgelik. Pivot = mil ekseni (empty 'axis', 'sweep_deg').",
+  "specs": [
+   {
+    "label": "Süpürme açısı",
+    "value": "~95°",
+    "verified": false,
+    "source": "doğrulanmadı"
+   }
+  ],
+  "part_numbers": [],
+  "symptoms_tr": [
+   "Süpürgelik sertleşince iz bırakır ve öter"
+  ],
+  "history_tr": [],
+  "related": [
+   "wiper_motor_front"
+  ],
+  "sources": [
+   "foto 4602",
+   "foto 4609"
+  ]
+ },
+ {
+  "id": "wiper_rear",
+  "mesh": "part_wiper_rear",
+  "name_tr": "Arka silecek",
+  "system": "body",
+  "location_tr": "Arka cam alt ortası",
+  "function_tr": "Camı temizler.",
+  "description_tr": "Siyah kol ve lastik süpürgelik. Pivot = mil ekseni (empty 'axis', 'sweep_deg').",
+  "specs": [
+   {
+    "label": "Süpürme açısı",
+    "value": "~150°",
+    "verified": false,
+    "source": "doğrulanmadı"
+   }
+  ],
+  "part_numbers": [],
+  "symptoms_tr": [
+   "Süpürgelik sertleşince iz bırakır ve öter"
+  ],
+  "history_tr": [],
+  "related": [
+   "wiper_motor_rear"
+  ],
+  "sources": [
+   "foto 4602",
+   "foto 4609"
+  ]
+ },
+ {
+  "id": "wheel_fl",
+  "mesh": "part_wheel_fl",
+  "name_tr": "Tekerlek (sol ön)",
+  "system": "suspension",
+  "location_tr": "sol ön",
+  "function_tr": "Aracı taşır; jant + lastik + fren diski.",
+  "description_tr": "15\" 7 kollu alüminyum jant: geniş, düz yüzlü kollar, kol uçlarında V çentik, sığ çanak; göbekte Opel kapağı ve 4 bijon (foto 4606, 4612). 195/60R15 lastik. Pivot X ekseninde döner (empty 'spin_axis').",
+  "specs": [
+   {
+    "label": "Lastik",
+    "value": "195/60R15",
+    "verified": true,
+    "source": "docs/03"
+   },
+   {
+    "label": "Bijon düzeni",
+    "value": "4x100",
+    "verified": false,
+    "source": "doğrulanmadı"
+   },
+   {
+    "label": "Fren",
+    "value": "ön havalandırmalı disk",
+    "verified": false,
+    "source": "doğrulanmadı"
+   }
+  ],
+  "part_numbers": [],
+  "symptoms_tr": [
+   "Balans bozuksa 90-110 km/s'de direksiyon titrer"
+  ],
+  "history_tr": [
+   "23.01.2020: sol ön fren borusu yeniden döşendi (foto 4546)"
+  ],
+  "related": [
+   "brake_fl"
+  ],
+  "sources": [
+   "foto 4606",
+   "foto 4612",
+   "foto 4511"
+  ]
+ },
+ {
+  "id": "wheel_fr",
+  "mesh": "part_wheel_fr",
+  "name_tr": "Tekerlek (sağ ön)",
+  "system": "suspension",
+  "location_tr": "sağ ön",
+  "function_tr": "Aracı taşır; jant + lastik + fren diski.",
+  "description_tr": "15\" 7 kollu alüminyum jant: geniş, düz yüzlü kollar, kol uçlarında V çentik, sığ çanak; göbekte Opel kapağı ve 4 bijon (foto 4606, 4612). 195/60R15 lastik. Pivot X ekseninde döner (empty 'spin_axis').",
+  "specs": [
+   {
+    "label": "Lastik",
+    "value": "195/60R15",
+    "verified": true,
+    "source": "docs/03"
+   },
+   {
+    "label": "Bijon düzeni",
+    "value": "4x100",
+    "verified": false,
+    "source": "doğrulanmadı"
+   },
+   {
+    "label": "Fren",
+    "value": "ön havalandırmalı disk",
+    "verified": false,
+    "source": "doğrulanmadı"
+   }
+  ],
+  "part_numbers": [],
+  "symptoms_tr": [
+   "Balans bozuksa 90-110 km/s'de direksiyon titrer"
+  ],
+  "history_tr": [],
+  "related": [
+   "brake_fr"
+  ],
+  "sources": [
+   "foto 4606",
+   "foto 4612",
+   "foto 4511"
+  ]
+ },
+ {
+  "id": "wheel_rl",
+  "mesh": "part_wheel_rl",
+  "name_tr": "Tekerlek (sol arka)",
+  "system": "suspension",
+  "location_tr": "sol arka",
+  "function_tr": "Aracı taşır; jant + lastik + fren kampanası.",
+  "description_tr": "15\" 7 kollu alüminyum jant: geniş, düz yüzlü kollar, kol uçlarında V çentik, sığ çanak; göbekte Opel kapağı ve 4 bijon (foto 4606, 4612). 195/60R15 lastik. Pivot X ekseninde döner (empty 'spin_axis').",
+  "specs": [
+   {
+    "label": "Lastik",
+    "value": "195/60R15",
+    "verified": true,
+    "source": "docs/03"
+   },
+   {
+    "label": "Bijon düzeni",
+    "value": "4x100",
+    "verified": false,
+    "source": "doğrulanmadı"
+   },
+   {
+    "label": "Fren",
+    "value": "arka kampana",
+    "verified": false,
+    "source": "doğrulanmadı"
+   }
+  ],
+  "part_numbers": [],
+  "symptoms_tr": [
+   "Balans bozuksa 90-110 km/s'de direksiyon titrer"
+  ],
+  "history_tr": [
+   "TÜV muayene raporu 22.01.2024, 133 462 km (foto 4511): arka sol fren borusu korozyonla zayıflamış (ciddi kusur)"
+  ],
+  "related": [
+   "brake_rl"
+  ],
+  "sources": [
+   "foto 4606",
+   "foto 4612",
+   "foto 4511"
+  ]
+ },
+ {
+  "id": "wheel_rr",
+  "mesh": "part_wheel_rr",
+  "name_tr": "Tekerlek (sağ arka)",
+  "system": "suspension",
+  "location_tr": "sağ arka",
+  "function_tr": "Aracı taşır; jant + lastik + fren kampanası.",
+  "description_tr": "15\" 7 kollu alüminyum jant: geniş, düz yüzlü kollar, kol uçlarında V çentik, sığ çanak; göbekte Opel kapağı ve 4 bijon (foto 4606, 4612). 195/60R15 lastik. Pivot X ekseninde döner (empty 'spin_axis').",
+  "specs": [
+   {
+    "label": "Lastik",
+    "value": "195/60R15",
+    "verified": true,
+    "source": "docs/03"
+   },
+   {
+    "label": "Bijon düzeni",
+    "value": "4x100",
+    "verified": false,
+    "source": "doğrulanmadı"
+   },
+   {
+    "label": "Fren",
+    "value": "arka kampana",
+    "verified": false,
+    "source": "doğrulanmadı"
+   }
+  ],
+  "part_numbers": [],
+  "symptoms_tr": [
+   "Balans bozuksa 90-110 km/s'de direksiyon titrer"
+  ],
+  "history_tr": [
+   "TÜV muayene raporu 22.01.2024, 133 462 km (foto 4511): arka sağ amortisör kaçırıyor (ciddi kusur); Tekrar muayene 15.02.2024: kusur yok (foto 4512) — değiştirilmiş olmalı",
+   "TÜV muayene raporu 22.01.2024, 133 462 km (foto 4511): arka aks fren dengesizliği sol 192 / sağ 145 daN"
+  ],
+  "related": [
+   "brake_rr"
+  ],
+  "sources": [
+   "foto 4606",
+   "foto 4612",
+   "foto 4511"
+  ]
+ },
+ {
+  "id": "roof_rails",
+  "mesh": "part_roof_rail_left",
+  "name_tr": "Tavan rayları",
+  "system": "body",
+  "location_tr": "Tavan, iki yan",
+  "function_tr": "Yük taşıma barları için bağlantı.",
+  "description_tr": "Koyu antrasit, mat ray ve ayaklar (foto 4606, 4609). Sağ ray: part_roof_rail_right.",
+  "specs": [],
+  "part_numbers": [],
+  "symptoms_tr": [],
+  "history_tr": [],
+  "related": [],
+  "sources": [
+   "foto 4606",
+   "foto 4609"
+  ]
+ },
+ {
+  "id": "exhaust_tail_pipe",
+  "mesh": "part_exhaust_tail_pipe",
+  "name_tr": "Egzoz çıkış borusu (uç)",
+  "system": "exhaust",
+  "location_tr": "Arka sol, tampon altı",
+  "function_tr": "Egzoz gazını aracın arkasından dışarı verir.",
+  "description_tr": "Düz kesimli çelik boru ucu, arka tamponun sol altından görünür (foto 4609). Arka susturucu ve ara boru modelde yok; engine.glb egzozu katalizörde bitiyor.",
+  "specs": [
+   {
+    "label": "Konum",
+    "value": "x≈-0,40, z≈0,27 (foto 4609, çözülmüş kamera)",
+    "verified": false,
+    "source": "foto 4609"
+   }
+  ],
+  "part_numbers": [],
+  "symptoms_tr": [
+   "Uçta yoğun is: zengin karışım ya da yağ yakma",
+   "Boru delinirse egzoz sesi artar"
+  ],
+  "history_tr": [],
+  "related": [
+   "catalytic_converter"
+  ],
+  "sources": [
+   "foto 4609"
+  ]
+ },
+ {
+  "id": "windscreen",
+  "mesh": "part_windscreen",
+  "name_tr": "Ön cam",
+  "system": "body",
+  "location_tr": "Ön",
+  "function_tr": "Görüş ve gövde rijitliği.",
+  "description_tr": "Lamine cam, Saint-Gobain Sekurit (foto 4608).",
+  "specs": [
+   {
+    "label": "Cam markası",
+    "value": "Saint-Gobain Sekurit, DOT 32 M13 AS2, E6 43R-00021",
+    "verified": true,
+    "source": "foto 4608"
+   }
+  ],
+  "part_numbers": [],
+  "symptoms_tr": [
+   "Taş çatlağı büyürse muayeneden kalır"
+  ],
+  "history_tr": [],
+  "related": [
+   "wiper_front_left",
+   "wiper_front_right"
+  ],
+  "sources": [
+   "foto 4608"
+  ]
+ },
+ {
+  "id": "body_shell",
+  "mesh": "body",
+  "name_tr": "Gövde (kaporta)",
+  "system": "body",
+  "location_tr": "Tüm araç",
+  "function_tr": "Taşıyıcı gövde; renk 4AU gümüş-mavi metalik.",
+  "description_tr": "Astra G Caravan (T98 Kombi) çelik gövde. Kapı/kaput/bagaj açıklıkları gövde renginde, kauçuk fitilli.",
+  "specs": [
+   {
+    "label": "Renk kodu",
+    "value": "4AU (gümüş-mavi metalik)",
+    "verified": true,
+    "source": "foto 4514, VIN plakası"
+   },
+   {
+    "label": "Ölçüler",
+    "value": "4288 x 1709 x 1465 mm, dingil 2611 mm",
+    "verified": true,
+    "source": "docs/03"
+   }
+  ],
+  "part_numbers": [],
+  "symptoms_tr": [
+   "Alt takım ve fren borusu korozyonu (2020 ve 2024 kayıtları)"
+  ],
+  "history_tr": [
+   "TÜV muayene raporu 22.01.2024, 133 462 km (foto 4511): orta fren borusu korozyonla zayıflamış (ciddi kusur)",
+   "TÜV muayene raporu 22.01.2024, 133 462 km (foto 4511): şanzıman ve karter yağ terlemesi (hafif kusur)",
+   "Arka kapıda pas başlangıcı (foto 4610), sol arka tamponda kabarma (foto 4609)"
+  ],
+  "related": [
+   "tailgate",
+   "hood"
+  ],
+  "sources": [
+   "docs/02",
+   "Ajan A v2 gövde: the-blueprints.com Astra G Caravan çizimi (dingil mesafesi 2611 mm, genişlik 1709 mm ile ölçeklendi) ve kullanıcı fotoğrafları 4602-4612 üzerinden sıfırdan tasarlandı (blender/body_shape.py)"
+  ]
+ }
+]

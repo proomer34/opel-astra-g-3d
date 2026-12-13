@@ -1,0 +1,744 @@
+{
+ "_meta": {
+  "owner": "Ajan E (sistem verisi)",
+  "car": "Opel Astra G Caravan NJOY 2003, Z16XE 1.6 16V, AF13 otomatik, LHD, manuel klima (C60)",
+  "coords": "Blender metre: +X sağ, +Y ileri, +Z yukarı; orijin dingil ortası zeminde (docs/05 §1)",
+  "generated": "2026-10-09"
+ },
+ "engine": {
+  "code": "Z16XE",
+  "displacement_cc": 1598,
+  "layout": "Sıra 4 silindir, enine, DOHC 16 supap, alüminyum blok (opelbook DOHC açıklaması)",
+  "ecu": {
+   "value": "Delphi HSFI-2.1 (Multec-S ailesi)",
+   "source": "web araması (ebay/forum): Astra G 2002 Z16XE ECU = Delphi HSFI 2.1 (Multec-S ailesi)",
+   "verified": false
+  },
+  "throttle": {
+   "value": "Elektronik gaz kelebeği (drive-by-wire), ayrı rölanti valfi yok",
+   "source": "forum (vauxhallownersnetwork / astraownersnetwork özetleri, web araması 2026-10): Z16XE elektronik gaz kelebeği (drive-by-wire), ayrı rölanti valfi yok",
+   "verified": false
+  },
+  "fuel_system": {
+   "value": "Çok noktalı sıralı püskürtme, dönüşsüz (regülatör depo tarafında), pompa depo içinde",
+   "source": "TIS Astra G 'Check fuel pressure (X14XE, Z14XE, X16XEL, Z16XE, Z16YNG)': vakum hortumu sökme adımı yalnızca X14XE/X16XEL için (work/web/tis/); TIS Vectra B 'Fuel pressure regulator remove/install (Y16XE, X18XE1, Z16XE, Z18XE…)' başlığı 'Electric fuel pump' bölümünde (regülatör pompa/depo tarafında → dönüşsüz sistem); opelbook power/fuel 'Yakıt pompası sökme': pompa depoda, arka koltuk altındaki kapaktan erişilir",
+   "verified": false
+  },
+  "fuel_pressure_bar": {
+   "value": 3.8,
+   "source": "Z18XE (aynı aile, dönüşsüz) için bildirilen değer, web araması; opelbook X16XEL: 3,0-3,5 bar",
+   "verified": false
+  },
+  "ignition": {
+   "value": "Distribütörsüz DIS kaseti doğrudan bujilerin üstünde; ECU kumandalı",
+   "source": "opelbook power/ignition teknik veriler, img/astra_1318.jpg (distribütörsüz, ateşleme sırası 1-3-4-2, 1. silindir triger kayışı tarafında); opelbook power/ignition genel bilgi (1.4/1.6/1.8: tek gövdede 4 bobin, doğrudan bujilerin üstünde)",
+   "verified": true
+  },
+  "firing_order": {
+   "value": [
+    1,
+    3,
+    4,
+    2
+   ],
+   "source": "opelbook power/ignition teknik veriler, img/astra_1318.jpg (distribütörsüz, ateşleme sırası 1-3-4-2, 1. silindir triger kayışı tarafında)",
+   "verified": true
+  },
+  "cylinder_1_side_tr": {
+   "value": "Triger kayışı tarafı (sağ, +X)",
+   "source": "opelbook power/ignition teknik veriler, img/astra_1318.jpg (distribütörsüz, ateşleme sırası 1-3-4-2, 1. silindir triger kayışı tarafında)",
+   "verified": true
+  },
+  "injection_mode": {
+   "value": "sequential",
+   "source": "opelbook Multec-S yapısında kam mili sensörü var (power/fuel injection genel bilgi); Z16XE için doğrulanmadı",
+   "verified": false
+  },
+  "cam_to_crank_ratio": {
+   "value": 0.5,
+   "source": "4 zamanlı motor: kam mili krankın yarı hızında döner (genel mühendislik)",
+   "verified": true
+  },
+  "timing_drive_tr": "Dişli kayış: krank → iki kam mili + devirdaim pompası (docs/02: triger seti + devirdaim 2015)",
+  "idle_rpm": {
+   "value": 828,
+   "source": "docs/02-foto-analiz-raporu.md §B: 11.01.2016 AU ölçümü 828 dev/dk, lambda 1,002",
+   "verified": true
+  },
+  "idle_rpm_book": {
+   "value": 750,
+   "source": "opelbook power/fuel teknik veriler, img/astra_1197.jpg (Multec-S çok noktalı, pompa depoda, 1.6 rölanti teşhis değerleri) (X16XEL)",
+   "verified": true,
+   "note_tr": "Kitap değeri başka motor içindir; simülasyon 828 kullanır."
+  },
+  "idle_injection_ms": {
+   "value": 3.2,
+   "source": "opelbook power/fuel teknik veriler, img/astra_1197.jpg (Multec-S çok noktalı, pompa depoda, 1.6 rölanti teşhis değerleri) (1.6 Multec-S, rölanti)",
+   "verified": true
+  },
+  "idle_spark_advance_deg_btdc": {
+   "value": [
+    5,
+    8
+   ],
+   "source": "opelbook power/fuel teknik veriler, img/astra_1197.jpg (Multec-S çok noktalı, pompa depoda, 1.6 rölanti teşhis değerleri)",
+   "verified": true
+  },
+  "battery_voltage_running_v": {
+   "value": 14.2,
+   "source": "opelbook power/fuel teknik veriler, img/astra_1197.jpg (Multec-S çok noktalı, pompa depoda, 1.6 rölanti teşhis değerleri) (rölantide 14,2 V)",
+   "verified": true
+  },
+  "thermostat_open_c": {
+   "value": 92,
+   "source": "opelbook power/cooling teknik veriler, img/astra_1149.jpg (termostat 92°C açılma, 107°C tam açık; 1.6 DOHC otomatik+klima 6,5 L); Gates TH15092G1 / termostat 25192231 katalog: Astra G 1.6 için 92°C",
+   "verified": true
+  },
+  "thermostat_full_open_c": {
+   "value": 107,
+   "source": "opelbook power/cooling teknik veriler, img/astra_1149.jpg (termostat 92°C açılma, 107°C tam açık; 1.6 DOHC otomatik+klima 6,5 L)",
+   "verified": true
+  },
+  "coolant_capacity_l": {
+   "value": 6.5,
+   "source": "opelbook power/cooling teknik veriler, img/astra_1149.jpg (termostat 92°C açılma, 107°C tam açık; 1.6 DOHC otomatik+klima 6,5 L) (1.4/1.6 DOHC, otomatik, klimalı)",
+   "verified": true
+  },
+  "oil_capacity_l": {
+   "value": 3.5,
+   "source": "docs/02-foto-analiz-raporu.md (servis kayıtları, filtreyle)",
+   "verified": false,
+   "note_tr": "Kesin spesifikasyon değil"
+  },
+  "fan_low_on_c": {
+   "value": 100,
+   "source": "tipik Opel değeri",
+   "verified": false
+  },
+  "fan_low_off_c": {
+   "value": 96,
+   "source": "tipik",
+   "verified": false
+  },
+  "fan_high_on_c": {
+   "value": 105,
+   "source": "tipik",
+   "verified": false
+  },
+  "fan_high_off_c": {
+   "value": 101,
+   "source": "tipik",
+   "verified": false
+  },
+  "fan_ac_rule_tr": {
+   "value": "Klima açıkken fan en az düşük hızda; yüksek basınçta yüksek hız",
+   "source": "opelbook Astra G elektrik şeması 10 (Motor soğutma (fan) + bilgi ekranı), https://www.opelbook.ru/img/astra/1854.jpg (basınç sensörü 80 fan kontrol ünitesine bağlı)",
+   "verified": false
+  },
+  "transmission": {
+   "value": "AF13, 4 ileri otomatik, economy/sport/winter, P-R-N-D-3-2-1",
+   "source": "opelbook transmission/automatic teknik veriler img/astra_1350.jpg: 1.4/1.6 = AF13, 4 ileri, economy/sport/winter; opelbook transmission/automatic genel bilgi: tork konvertörü, 4 elektromanyetik valf, P-R-N-D-3-2-1, kick-down; docs/02-foto-analiz-raporu.md",
+   "verified": true
+  }
+ },
+ "ignition_states": {
+  "0": {
+   "label_tr": "0 · Kapalı (anahtar çıkarılabilir)",
+   "powered": [
+    "kl.30 sürekli: far anahtarı, korna, dörtlü flaşör, tavan lambası, radyo hafızası, saat/km, merkezi kilit, ECU hafızası"
+   ],
+   "telltales": [],
+   "active_circuits": [
+    "hazard",
+    "horn",
+    "interior_light",
+    "luggage_light",
+    "dipped_beam_left",
+    "dipped_beam_right",
+    "parking_lights_left",
+    "parking_lights_right",
+    "plate_lights",
+    "main_beam_left",
+    "main_beam_right",
+    "radio"
+   ],
+   "active_flows": [],
+   "events": [
+    {
+     "t_s": 0,
+     "tr": "Direksiyon kilitli; kontak hatları (15, 15A, 50) enerjisiz."
+    }
+   ]
+  },
+  "I": {
+   "label_tr": "I · Direksiyon kilidi açık / aksesuar",
+   "powered": [
+    "Sözleşmeye göre aksesuar (radyo)"
+   ],
+   "telltales": [],
+   "active_circuits": [
+    "radio"
+   ],
+   "active_flows": [],
+   "conditions": [
+    "accessory"
+   ],
+   "events": [
+    {
+     "t_s": 0,
+     "tr": "Direksiyon kilidi açılır."
+    }
+   ],
+   "notes_tr": [
+    "Opel Astra G kontak anahtarının I konumu genelde yalnız direksiyon kilidini açar; radyo kl.30 (F34) ile kontaksız da açılabilir. Doğrulanmadı."
+   ]
+  },
+  "II": {
+   "label_tr": "II · Kontak açık",
+   "conditions": [
+    "ignition_on"
+   ],
+   "powered": [
+    "kl.15: ECU, gösterge (F13), ateşleme kaseti, pompa rölesi bobini, sinyaller (F29), fren lambaları (F38), silecek (F14), AF13 beyni (F35)",
+    "kl.15A: kalorifer fanı (F2)"
+   ],
+   "telltales": [
+    {
+     "lamp": "lamp_charge",
+     "until": "engine_running"
+    },
+    {
+     "lamp": "lamp_oil_pressure",
+     "until": "engine_running"
+    },
+    {
+     "lamp": "lamp_engine",
+     "until": "engine_running"
+    },
+    {
+     "lamp": "lamp_abs",
+     "off_after_s": 3,
+     "verified": false
+    },
+    {
+     "lamp": "lamp_airbag",
+     "off_after_s": 4,
+     "verified": false
+    },
+    {
+     "lamp": "lamp_brake",
+     "verified": false,
+     "off_after_s": 3,
+     "note_tr": "Kılavuz: kontak açılınca yanar (ampul testi); el freni çekiliyken brake_warning devresi yakar. Süre doğrulanmadı."
+    },
+    {
+     "lamp": "lamp_gearbox",
+     "verified": false,
+     "until": "engine_running",
+     "note_tr": "Kılavuz ('Control lights'): kontak açılınca yanar, motor çalışınca söner."
+    }
+   ],
+   "active_circuits": [
+    "ecu_power",
+    "instrument_cluster",
+    "charge_telltale",
+    "fuel_pump",
+    "throttle_actuator",
+    "tcm_power"
+   ],
+   "active_flows": [
+    "fuel_feed",
+    "fuel_return"
+   ],
+   "events": [
+    {
+     "t_s": 0.0,
+     "tr": "Gösterge açılır, ibreler kısa test yapar, ikaz lambaları yanar.",
+     "verified": false
+    },
+    {
+     "t_s": 0.05,
+     "tr": "ECU uyanır, immobilizer anahtar kodunu okur.",
+     "verified": false
+    },
+    {
+     "t_s": 0.1,
+     "tr": "Yakıt pompası rölesi çeker: pompa vızıltısı, rampa basınçlanır.",
+     "condition_on": "fuel_pump_running"
+    },
+    {
+     "t_s": 0.3,
+     "tr": "Elektronik gaz kelebeği kendini test eder (kısa açılıp kapanma).",
+     "verified": false
+    },
+    {
+     "t_s": 2.1,
+     "tr": "Krank dönmüyorsa ECU pompa rölesini bırakır (ön basınç bitti).",
+     "condition_off": "fuel_pump_running"
+    },
+    {
+     "t_s": 3.0,
+     "tr": "ABS lambası söner.",
+     "verified": false
+    },
+    {
+     "t_s": 4.0,
+     "tr": "Hava yastığı lambası söner.",
+     "verified": false
+    }
+   ],
+   "fuel_pump_prime_s": {
+    "value": 2.0,
+    "source": "tipik Opel Multec-S davranışı",
+    "verified": false
+   }
+  },
+  "III": {
+   "label_tr": "III · Marş",
+   "conditions": [
+    "ignition_on",
+    "cranking"
+   ],
+   "requires": {
+    "gear_selector": [
+     "P",
+     "N"
+    ]
+   },
+   "spring_return_to": "II",
+   "powered": [
+    "kl.50 → seçici konum anahtarı (yalnız P/N) → marş otomatiği",
+    "kl.15A hatları (kalorifer fanı) marş süresince kesilir"
+   ],
+   "telltales": [
+    {
+     "lamp": "lamp_charge",
+     "until": "engine_running"
+    },
+    {
+     "lamp": "lamp_oil_pressure",
+     "until": "engine_running"
+    }
+   ],
+   "active_circuits": [
+    "starting_control",
+    "starter_motor_main",
+    "fuel_pump",
+    "injectors",
+    "ignition",
+    "ecu_power",
+    "instrument_cluster"
+   ],
+   "active_flows": [
+    "fuel_feed",
+    "intake_air",
+    "engine_oil"
+   ],
+   "events": [
+    {
+     "t_s": 0.0,
+     "tr": "Otomatik çeker (klik), pinyon volana geçer.",
+     "verified": true
+    },
+    {
+     "t_s": 0.05,
+     "tr": "Marş motoru krankı ~250 dev/dk çevirir; akü voltajı ~10 V'a düşer.",
+     "verified": false
+    },
+    {
+     "t_s": 0.1,
+     "tr": "Pompa rölesi yeniden çeker (krank sinyali var).",
+     "verified": false
+    },
+    {
+     "t_s": 0.3,
+     "tr": "ECU krank (ve kam) sinyaliyle senkronlanır; 1-2 tur sonra sıralı püskürtme ve ateşleme başlar.",
+     "verified": false
+    },
+    {
+     "t_s": 0.7,
+     "tr": "İlk ateşlemeler; motor kendi gücüyle dönmeye başlar.",
+     "verified": false
+    },
+    {
+     "t_s": 1.0,
+     "tr": "Devir ~1300-1500'e fırlar; anahtar bırakılınca II'ye döner, marş ayrılır.",
+     "verified": false
+    },
+    {
+     "t_s": 1.2,
+     "tr": "Yağ basıncı oluşur, yağ lambası söner; alternatör uyarılır, şarj lambası söner.",
+     "verified": false
+    }
+   ],
+   "cranking_rpm": {
+    "value": 250,
+    "source": "tipik benzinli motor marş devri",
+    "verified": false
+   },
+   "catch_time_s": {
+    "value": 0.7,
+    "source": "tipik",
+    "verified": false
+   }
+  },
+  "running": {
+   "label_tr": "Motor çalışıyor (anahtar II'de)",
+   "conditions": [
+    "ignition_on",
+    "engine_running",
+    "fuel_pump_running"
+   ],
+   "telltales": [],
+   "active_circuits": [
+    "ecu_power",
+    "fuel_pump",
+    "injectors",
+    "ignition",
+    "charging",
+    "throttle_actuator",
+    "instrument_cluster",
+    "power_steering_pump",
+    "tcm_power"
+   ],
+   "active_flows": [
+    "fuel_feed",
+    "fuel_return",
+    "intake_air",
+    "exhaust",
+    "coolant_small",
+    "coolant_expansion",
+    "engine_oil",
+    "atf_cooler",
+    "crankcase_ventilation",
+    "evap_purge"
+   ],
+   "conditional_flows": {
+    "coolant_big": "thermostat_open",
+    "ac_refrigerant": "ac_on",
+    "brake_fluid": "brake_pedal_pressed",
+    "washer_front": "washer_front",
+    "washer_rear": "washer_rear"
+   },
+   "rpm_profile": [
+    {
+     "t_s": 0.0,
+     "rpm": 250
+    },
+    {
+     "t_s": 0.7,
+     "rpm": 700
+    },
+    {
+     "t_s": 1.0,
+     "rpm": 1400
+    },
+    {
+     "t_s": 2.0,
+     "rpm": 1200
+    },
+    {
+     "t_s": 4.0,
+     "rpm": 1000
+    },
+    {
+     "t_s": 8.0,
+     "rpm": 950
+    }
+   ],
+   "rpm_profile_verified": false
+  }
+ },
+ "key_off": {
+  "label_tr": "Kontak kapatma (II → 0)",
+  "events": [
+   {
+    "t_s": 0.0,
+    "tr": "kl.15 kesilir: ECU enjeksiyon ve ateşlemeyi hemen keser, pompa rölesi bırakır.",
+    "verified": true
+   },
+   {
+    "t_s": 0.0,
+    "tr": "Motor sıkıştırma direnciyle 0,5-1 saniyede durur.",
+    "verified": false
+   },
+   {
+    "t_s": 0.5,
+    "tr": "Yakıt hattında basınç bir süre kalır (çek valf).",
+    "verified": true,
+    "source": "opelbook power/fuel 'Yakıt sistemi basıncını boşaltma': kontak kapandıktan sonra basınç bir süre kalır; pompa rölesi (macenta) sol dodik yanındaki blokta"
+   },
+   {
+    "t_s": 1.0,
+    "tr": "Şarj ve yağ lambaları yanmaz (gösterge kapalı).",
+    "verified": true
+   },
+   {
+    "t_s": 2.0,
+    "tr": "Fan, sıcak motorda kısa süre çalışmaya devam edebilir (son çalışma).",
+    "verified": false
+   }
+  ],
+  "notes_tr": [
+   "Otomatik şanzımanda anahtar ancak kol P'deyken çıkarılabilir (şema 18: 155 manyetik anahtar kilidi)."
+  ]
+ },
+ "cycle": {
+  "degrees_per_cycle": 720,
+  "cam_rotation_per_cycle_deg": 360,
+  "per_cylinder": [
+   {
+    "cylinder": 1,
+    "x": 0.2,
+    "tdc_compression_deg": 0,
+    "spark_deg": 714,
+    "injection_start_deg": 320,
+    "injection_note_tr": "Kapalı supaba püskürtme: egzoz zamanının sonunda, emme supabı açılmadan önce (tahmini açı)",
+    "intake_stroke_deg": [
+     360,
+     540
+    ],
+    "compression_stroke_deg": [
+     540,
+     0
+    ],
+    "power_stroke_deg": [
+     0,
+     180
+    ],
+    "exhaust_stroke_deg": [
+     180,
+     360
+    ],
+    "spark_plug_anchor": "anchor__spark_plug_1__tip",
+    "injector_anchor": "anchor__injector_1__tip"
+   },
+   {
+    "cylinder": 3,
+    "x": 0.028,
+    "tdc_compression_deg": 180,
+    "spark_deg": 174,
+    "injection_start_deg": 500,
+    "injection_note_tr": "Kapalı supaba püskürtme: egzoz zamanının sonunda, emme supabı açılmadan önce (tahmini açı)",
+    "intake_stroke_deg": [
+     540,
+     0
+    ],
+    "compression_stroke_deg": [
+     0,
+     180
+    ],
+    "power_stroke_deg": [
+     180,
+     360
+    ],
+    "exhaust_stroke_deg": [
+     360,
+     540
+    ],
+    "spark_plug_anchor": "anchor__spark_plug_3__tip",
+    "injector_anchor": "anchor__injector_3__tip"
+   },
+   {
+    "cylinder": 4,
+    "x": -0.058,
+    "tdc_compression_deg": 360,
+    "spark_deg": 354,
+    "injection_start_deg": 680,
+    "injection_note_tr": "Kapalı supaba püskürtme: egzoz zamanının sonunda, emme supabı açılmadan önce (tahmini açı)",
+    "intake_stroke_deg": [
+     0,
+     180
+    ],
+    "compression_stroke_deg": [
+     180,
+     360
+    ],
+    "power_stroke_deg": [
+     360,
+     540
+    ],
+    "exhaust_stroke_deg": [
+     540,
+     0
+    ],
+    "spark_plug_anchor": "anchor__spark_plug_4__tip",
+    "injector_anchor": "anchor__injector_4__tip"
+   },
+   {
+    "cylinder": 2,
+    "x": 0.114,
+    "tdc_compression_deg": 540,
+    "spark_deg": 534,
+    "injection_start_deg": 140,
+    "injection_note_tr": "Kapalı supaba püskürtme: egzoz zamanının sonunda, emme supabı açılmadan önce (tahmini açı)",
+    "intake_stroke_deg": [
+     180,
+     360
+    ],
+    "compression_stroke_deg": [
+     360,
+     540
+    ],
+    "power_stroke_deg": [
+     540,
+     0
+    ],
+    "exhaust_stroke_deg": [
+     0,
+     180
+    ],
+    "spark_plug_anchor": "anchor__spark_plug_2__tip",
+    "injector_anchor": "anchor__injector_2__tip"
+   }
+  ],
+  "notes_tr": [
+   "Açılar 1. silindir sıkıştırma ÜÖN = 0° alınarak hesaplandı; kıvılcım rölantide ~6° avans (opelbook 5-8°).",
+   "Supap zamanlaması (açılma/kapanma açıları) Z16XE için doğrulanmadı; stroklar ideal 180° pencerelerdir."
+  ]
+ },
+ "warmup_curve": {
+  "verified": false,
+  "ambient_c": 20,
+  "note_tr": "Rölantide ısınma önerisi (simülasyon için). Gerçek süreler sürüşte çok daha kısadır.",
+  "points": [
+   {
+    "t_min": 0,
+    "coolant_c": 20,
+    "idle_rpm": 1150,
+    "thermostat": "closed"
+   },
+   {
+    "t_min": 2,
+    "coolant_c": 40,
+    "idle_rpm": 1050,
+    "thermostat": "closed"
+   },
+   {
+    "t_min": 5,
+    "coolant_c": 65,
+    "idle_rpm": 920,
+    "thermostat": "closed"
+   },
+   {
+    "t_min": 8,
+    "coolant_c": 85,
+    "idle_rpm": 840,
+    "thermostat": "closed"
+   },
+   {
+    "t_min": 10,
+    "coolant_c": 92,
+    "idle_rpm": 828,
+    "thermostat": "opening"
+   },
+   {
+    "t_min": 14,
+    "coolant_c": 98,
+    "idle_rpm": 828,
+    "thermostat": "open"
+   },
+   {
+    "t_min": 18,
+    "coolant_c": 100,
+    "idle_rpm": 828,
+    "thermostat": "open",
+    "fan": "low_on"
+   },
+   {
+    "t_min": 19,
+    "coolant_c": 96,
+    "idle_rpm": 828,
+    "thermostat": "open",
+    "fan": "low_off"
+   }
+  ],
+  "coolant_color_scale": [
+   {
+    "c": 20,
+    "color": "#3a8ee6"
+   },
+   {
+    "c": 60,
+    "color": "#9a7ad0"
+   },
+   {
+    "c": 90,
+    "color": "#ff7a1a"
+   },
+   {
+    "c": 105,
+    "color": "#ff2a1a"
+   }
+  ]
+ },
+ "gear_selector": {
+  "positions": [
+   "P",
+   "R",
+   "N",
+   "D",
+   "3",
+   "2",
+   "1"
+  ],
+  "start_allowed": [
+   "P",
+   "N"
+  ],
+  "reverse_lamp": [
+   "R"
+  ],
+  "shift_from_P_requires": "brake_pedal pressed (kol kilidi)",
+  "verified": true,
+  "sources": [
+   "opelbook transmission/automatic 'Şanzıman kumanda anahtarları': marş/geri vites kilit anahtarı şanzıman gövdesinde, marşa yalnız P/N'de izin verir, R'de geri vites lambasını yakar",
+   "opelbook transmission/automatic genel bilgi: tork konvertörü, 4 elektromanyetik valf, P-R-N-D-3-2-1, kick-down",
+   "opelbook Astra G elektrik şeması 17 (Klima + otomatik şanzıman), https://www.opelbook.ru/img/astra/1861.jpg",
+   "opelbook Astra G elektrik şeması 18 (Otomatik şanzıman devamı), https://www.opelbook.ru/img/astra/1862.jpg",
+   "docs/02-foto-analiz-raporu.md"
+  ]
+ },
+ "anchor_fallbacks": {
+  "anchor__injector_1__tip": [
+   0.2,
+   1.235,
+   0.615
+  ],
+  "anchor__injector_2__tip": [
+   0.114,
+   1.235,
+   0.615
+  ],
+  "anchor__injector_3__tip": [
+   0.028,
+   1.235,
+   0.615
+  ],
+  "anchor__injector_4__tip": [
+   -0.058,
+   1.235,
+   0.615
+  ],
+  "anchor__spark_plug_1__tip": [
+   0.2,
+   1.38,
+   0.68
+  ],
+  "anchor__spark_plug_2__tip": [
+   0.114,
+   1.38,
+   0.68
+  ],
+  "anchor__spark_plug_3__tip": [
+   0.028,
+   1.38,
+   0.68
+  ],
+  "anchor__spark_plug_4__tip": [
+   -0.058,
+   1.38,
+   0.68
+  ]
+ }
+}

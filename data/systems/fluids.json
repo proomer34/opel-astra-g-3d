@@ -1,0 +1,1564 @@
+{
+ "_meta": {
+  "owner": "Ajan E (sistem verisi)",
+  "car": "Opel Astra G Caravan NJOY 2003, Z16XE 1.6 16V, AF13 otomatik, LHD, manuel klima (C60)",
+  "coords": "Blender metre: +X sağ, +Y ileri, +Z yukarı; orijin dingil ortası zeminde (docs/05 §1)",
+  "generated": "2026-10-09",
+  "schema_notes_tr": {
+   "condition": "fuel_pump_running, engine_running, cranking, ignition_on, thermostat_open, fan_on + (yeni) brake_pedal_pressed, ac_on, washer_front, washer_rear, tailgate_open. conditions_all varsa hepsi gerekir.",
+   "branches": "{from, to:[...], via_points?, label_tr}. 'to' anchor ya da [x,y,z].",
+   "color_by": "coolant_temp ise renk engine_cycle.warmup_curve.coolant_color_scale'den.",
+   "speed_hint": "slow / medium / fast (görsel parçacık hızı)."
+  },
+  "medium_colors": {
+   "fuel": "#e8c440",
+   "fuel_vapour": "#b9d97a",
+   "air": "#f2f2f2",
+   "exhaust": "#7a7a7a",
+   "coolant_cold": "#3a8ee6",
+   "coolant_hot": "#ff7a1a",
+   "oil": "#c8901e",
+   "brake_fluid": "#d6c27a",
+   "atf": "#c0202a",
+   "washer": "#4fc3f7",
+   "refrigerant": "#9be7ff"
+  }
+ },
+ "flows": [
+  {
+   "id": "fuel_feed",
+   "name_tr": "Yakıt besleme (depo → filtre → rampa → enjektörler)",
+   "medium": "fuel",
+   "color": "#e8c440",
+   "condition": "fuel_pump_running",
+   "path": [
+    "anchor__fuel_tank__pump_out",
+    [
+     0.25,
+     -0.85,
+     0.3
+    ],
+    [
+     0.35,
+     -0.7,
+     0.22
+    ],
+    "anchor__fuel_filter__in",
+    "anchor__fuel_filter__out",
+    [
+     0.33,
+     -0.3,
+     0.18
+    ],
+    [
+     0.3,
+     0.3,
+     0.17
+    ],
+    [
+     0.28,
+     0.75,
+     0.2
+    ],
+    [
+     0.2,
+     0.9,
+     0.4
+    ],
+    [
+     0.0,
+     1.0,
+     0.62
+    ],
+    [
+     -0.1,
+     1.08,
+     0.7
+    ],
+    "anchor__fuel_rail__in"
+   ],
+   "branches": [
+    {
+     "from": "anchor__fuel_rail__in",
+     "to": [
+      "anchor__injector_1__tip",
+      "anchor__injector_2__tip",
+      "anchor__injector_3__tip",
+      "anchor__injector_4__tip"
+     ],
+     "via": [
+      "anchor__injector_1__conn",
+      "anchor__injector_2__conn",
+      "anchor__injector_3__conn",
+      "anchor__injector_4__conn"
+     ],
+     "label_tr": "Rampa → 4 enjektör (yalnız püskürtme anında enjektörden geçer)"
+    },
+    {
+     "from": "anchor__injector_1__tip",
+     "to": [
+      "anchor__intake_port_1__valve"
+     ],
+     "label_tr": "Püskürtme → emme supabının arkası"
+    },
+    {
+     "from": "anchor__injector_2__tip",
+     "to": [
+      "anchor__intake_port_2__valve"
+     ]
+    },
+    {
+     "from": "anchor__injector_3__tip",
+     "to": [
+      "anchor__intake_port_3__valve"
+     ]
+    },
+    {
+     "from": "anchor__injector_4__tip",
+     "to": [
+      "anchor__intake_port_4__valve"
+     ]
+    }
+   ],
+   "speed_hint": "fast",
+   "aciklama_tr": "Elektrikli pompa arka koltuğun altındaki depodan benzini çeker, depo kayışına bağlı filtreden geçirir ve aracın altındaki metal boru ile öne, torpido duvarının arkasından emme manifoldunun üstündeki yakıt rampasına basar. Rampa dört enjektörü sürekli basınç altında tutar; ECU enjektörü açtığı anda benzin emme kanalına, kapalı emme supabının arkasına püskürür.",
+   "sources": [
+    "opelbook power/fuel 'Yakıt pompası sökme': pompa depoda, arka koltuk altındaki kapaktan erişilir",
+    "opelbook power/fuel 'Yakıt deposu sökme' foto 9.11: yakıt filtresi depo bağlama kayışı üzerinde",
+    "TIS Astra G 'Check fuel pressure (X14XE, Z14XE, X16XEL, Z16XE, Z16YNG)': vakum hortumu sökme adımı yalnızca X14XE/X16XEL için (work/web/tis/)",
+    "TIS Vectra B 'Fuel pressure regulator remove/install (Y16XE, X18XE1, Z16XE, Z18XE…)' başlığı 'Electric fuel pump' bölümünde (regülatör pompa/depo tarafında → dönüşsüz sistem)",
+    "opelbook power/fuel teknik veriler, img/astra_1197.jpg (Multec-S çok noktalı, pompa depoda, 1.6 rölanti teşhis değerleri)"
+   ],
+   "verified": false,
+   "notes_tr": [
+    "Borunun gövde altında sağdan mı ortadan mı geçtiği doğrulanmadı (yakıt kapağı sağ arkada).",
+    "Rampa giriş ucunun yeri doğrulanmadı."
+   ],
+   "pressure": {
+    "bar": 3.8,
+    "verified": false,
+    "note_tr": "Z16XE dönüşsüz sistem; 3,8 bar Z18XE (aynı aile, dönüşsüz) için bildirilmiş. opelbook X16XEL (vakumlu regülatör, dönüşlü): 3,0-3,5 bar."
+   }
+  },
+  {
+   "id": "fuel_return",
+   "name_tr": "Yakıt dönüşü (Z16XE: yalnız depo içinde)",
+   "medium": "fuel",
+   "color": "#c9a530",
+   "condition": "fuel_pump_running",
+   "path": [
+    "anchor__fuel_tank__pump_out",
+    [
+     0.22,
+     -0.88,
+     0.3
+    ],
+    [
+     0.25,
+     -0.9,
+     0.26
+    ]
+   ],
+   "branches": [],
+   "speed_hint": "slow",
+   "aciklama_tr": "Z16XE'de motordan depoya dönen ikinci bir boru yoktur (dönüşsüz sistem). Basınç regülatörü depo içindeki pompa ünitesinde/filtrede durur; fazla benzin depo içinde geri boşaltılır. Rampa üzerindeki 'return' anchor'ı bu araçta kullanılmaz (X16XEL'de rampa üzerinde vakumlu regülatör ve dönüş borusu vardı).",
+   "sources": [
+    "TIS Astra G 'Check fuel pressure (X14XE, Z14XE, X16XEL, Z16XE, Z16YNG)': vakum hortumu sökme adımı yalnızca X14XE/X16XEL için (work/web/tis/)",
+    "TIS Vectra B 'Fuel pressure regulator remove/install (Y16XE, X18XE1, Z16XE, Z18XE…)' başlığı 'Electric fuel pump' bölümünde (regülatör pompa/depo tarafında → dönüşsüz sistem)"
+   ],
+   "verified": false,
+   "notes_tr": [
+    "TIS başlıklarından çıkarım; araçta depo/filtre üzerindeki boru sayısı ile doğrulanmalı."
+   ],
+   "applicable": {
+    "engine_return_line": false,
+    "verified": false
+   }
+  },
+  {
+   "id": "evap_purge",
+   "name_tr": "Yakıt buharı (EVAP): depo → kanister → temizleme valfi → emme",
+   "medium": "fuel_vapour",
+   "color": "#b9d97a",
+   "condition": "engine_running",
+   "path": [
+    "anchor__fuel_tank__vent_out",
+    [
+     0.2,
+     -0.4,
+     0.2
+    ],
+    [
+     0.3,
+     0.5,
+     0.18
+    ],
+    [
+     0.5,
+     1.4,
+     0.3
+    ],
+    "anchor__evap_canister__in",
+    "anchor__evap_canister__out",
+    [
+     0.4,
+     1.5,
+     0.7
+    ],
+    [
+     0.15,
+     1.15,
+     0.8
+    ],
+    "anchor__purge_valve__in",
+    "anchor__purge_valve__out",
+    "anchor__intake_manifold__plenum"
+   ],
+   "branches": [],
+   "speed_hint": "slow",
+   "aciklama_tr": "Depoda oluşan benzin buharı dışarı atılmaz; aktif kömürlü kanisterde tutulur. Motor ısınıp çalışırken ECU temizleme (kanister) valfini darbelerle açar, emme manifoldundaki vakum buharı emer ve motor yakar.",
+   "sources": [
+    "opelbook Astra G elektrik şeması 3 (Motor yönetimi X14XE/X16XEL (Multec-S)), https://www.opelbook.ru/img/astra/1847_1.jpg (40: kanister valfi, Ro/Bl beslemeli)",
+    "opelbook power/fuel Multec-S yapısı (7: kanister valfi)"
+   ],
+   "verified": false,
+   "notes_tr": [
+    "Kanisterin konumu (sağ ön varsayıldı) ve boru güzergâhı doğrulanmadı."
+   ]
+  },
+  {
+   "id": "intake_air",
+   "name_tr": "Emme havası",
+   "medium": "air",
+   "color": "#f2f2f2",
+   "condition": "engine_running",
+   "path": [
+    "anchor__air_intake__snorkel",
+    "anchor__air_filter_box__in",
+    [
+     0.48,
+     1.58,
+     0.7
+    ],
+    "anchor__air_filter_box__out",
+    [
+     0.3,
+     1.25,
+     0.86
+    ],
+    "anchor__resonator__in",
+    "anchor__intake_duct__to_throttle",
+    "anchor__throttle_body__in",
+    "anchor__throttle_body__out",
+    "anchor__intake_manifold__plenum"
+   ],
+   "branches": [
+    {
+     "from": "anchor__intake_manifold__plenum",
+     "to": [
+      "anchor__intake_manifold__runner_1",
+      "anchor__intake_manifold__runner_2",
+      "anchor__intake_manifold__runner_3",
+      "anchor__intake_manifold__runner_4"
+     ],
+     "label_tr": "Plenum → 4 emme borusu"
+    },
+    {
+     "from": "anchor__intake_manifold__runner_1",
+     "to": [
+      "anchor__intake_port_1__valve"
+     ]
+    },
+    {
+     "from": "anchor__intake_manifold__runner_2",
+     "to": [
+      "anchor__intake_port_2__valve"
+     ]
+    },
+    {
+     "from": "anchor__intake_manifold__runner_3",
+     "to": [
+      "anchor__intake_port_3__valve"
+     ]
+    },
+    {
+     "from": "anchor__intake_manifold__runner_4",
+     "to": [
+      "anchor__intake_port_4__valve"
+     ]
+    }
+   ],
+   "speed_hint": "fast",
+   "aciklama_tr": "Hava sağ ön köşedeki emiş ağzından hava filtresi kutusuna girer, kâğıt filtreden süzülür, körüklü hortumla motorun arka-sağ üstündeki rezonatör kutusuna ve oradan elektronik gaz kelebeğine gelir. Kelebekten sonra emme manifoldunun plenum odasına, oradan dört ayrı boruyla silindir kafasındaki emme kanallarına dağılır; emme supabı açıkken silindire dolar.",
+   "sources": [
+    "docs/02-foto-analiz-raporu.md (hava filtresi sağ ön, körüklü hortum rezonatöre ve kelebeğe)"
+   ],
+   "verified": true,
+   "notes_tr": [
+    "Kelebek ve plenumun kesin konumu doğrulanmadı (motorun arkasında, görünmüyor)."
+   ],
+   "pulse": {
+    "per_cylinder_order": [
+     1,
+     3,
+     4,
+     2
+    ],
+    "note_tr": "Her silindir emme zamanında (180° krank) emer"
+   }
+  },
+  {
+   "id": "exhaust",
+   "name_tr": "Egzoz gazı",
+   "medium": "exhaust",
+   "color": "#7a7a7a",
+   "condition": "engine_running",
+   "path": [
+    "anchor__exhaust_manifold__out",
+    [
+     0.05,
+     1.62,
+     0.3
+    ],
+    [
+     0.02,
+     1.45,
+     0.2
+    ],
+    "anchor__catalytic_converter__in",
+    "anchor__catalytic_converter__out",
+    [
+     0.0,
+     0.3,
+     0.2
+    ],
+    "anchor__silencer_middle__in",
+    "anchor__silencer_middle__out",
+    [
+     0.05,
+     -1.0,
+     0.24
+    ],
+    [
+     0.2,
+     -1.45,
+     0.28
+    ],
+    "anchor__silencer_rear__in",
+    "anchor__silencer_rear__out",
+    "anchor__exhaust__tailpipe"
+   ],
+   "branches": [
+    {
+     "from": "anchor__exhaust_port_1__valve",
+     "to": [
+      "anchor__exhaust_manifold__in_1"
+     ]
+    },
+    {
+     "from": "anchor__exhaust_port_2__valve",
+     "to": [
+      "anchor__exhaust_manifold__in_2"
+     ]
+    },
+    {
+     "from": "anchor__exhaust_port_3__valve",
+     "to": [
+      "anchor__exhaust_manifold__in_3"
+     ]
+    },
+    {
+     "from": "anchor__exhaust_port_4__valve",
+     "to": [
+      "anchor__exhaust_manifold__in_4"
+     ]
+    },
+    {
+     "from": "anchor__exhaust_manifold__in_1",
+     "to": [
+      "anchor__exhaust_manifold__out"
+     ],
+     "label_tr": "Manifold kolektörü (lambda sondası burada)"
+    }
+   ],
+   "speed_hint": "fast",
+   "aciklama_tr": "Yanmış gaz egzoz supabı açılınca motorun önündeki (radyatör tarafı) egzoz manifolduna çıkar; lambda sondası oksijeni ölçer. Ön boru motorun altından geriye döner, katalitik konvertörde zararlı gazlar temizlenir, orta susturucu ve arka tampon altındaki arka susturucudan geçip egzoz ucundan çıkar.",
+   "sources": [
+    "docs/02-foto-analiz-raporu.md (egzoz manifoldu önde, lambda görünüyor)",
+    "opelbook power/fuel 'Egzoz parçaları' (ön boru, ara boru, son boru)",
+    "docs/02 §B: 2016 AU lambda 1,002, CO 0,00"
+   ],
+   "verified": false,
+   "notes_tr": [
+    "Katalizör ve susturucu konumları ile egzoz çıkış tarafı doğrulanmadı."
+   ],
+   "color_hot": "#ff6a2a",
+   "pulse": {
+    "per_cylinder_order": [
+     1,
+     3,
+     4,
+     2
+    ]
+   }
+  },
+  {
+   "id": "coolant_small",
+   "name_tr": "Soğutma suyu küçük devre (termostat kapalı) + kalorifer",
+   "medium": "coolant",
+   "color": "#3a8ee6",
+   "condition": "engine_running",
+   "path": [
+    "anchor__water_pump__out",
+    [
+     0.25,
+     1.38,
+     0.4
+    ],
+    [
+     0.05,
+     1.4,
+     0.42
+    ],
+    [
+     -0.08,
+     1.38,
+     0.55
+    ],
+    [
+     -0.12,
+     1.33,
+     0.66
+    ],
+    "anchor__thermostat_housing__in",
+    "anchor__thermostat_housing__bypass",
+    [
+     0.1,
+     1.32,
+     0.35
+    ],
+    "anchor__water_pump__in"
+   ],
+   "branches": [
+    {
+     "from": "anchor__thermostat_housing__in",
+     "to": [
+      "anchor__heater_core__in"
+     ],
+     "via_points": [
+      "anchor__thermostat_housing__to_heater",
+      [
+       -0.1,
+       0.95,
+       0.65
+      ],
+      [
+       0.05,
+       0.8,
+       0.62
+      ]
+     ],
+     "label_tr": "Kalorifer peteğine gidiş"
+    },
+    {
+     "from": "anchor__heater_core__out",
+     "to": [
+      "anchor__water_pump__in"
+     ],
+     "via_points": [
+      [
+       -0.05,
+       0.8,
+       0.58
+      ],
+      [
+       0.2,
+       1.05,
+       0.4
+      ],
+      [
+       0.34,
+       1.35,
+       0.36
+      ]
+     ],
+     "label_tr": "Kalorifer peteğinden pompaya dönüş"
+    }
+   ],
+   "speed_hint": "medium",
+   "aciklama_tr": "Devirdaim pompası triger kayışıyla döner ve motor çalıştığı sürece suyu bloktaki ceketlere basar. Su bloktan silindir kafasına çıkar ve kafanın şanzıman tarafındaki termostat gövdesine gelir. Motor soğukken termostat kapalıdır: su radyatöre gitmez, bypass ve kalorifer peteği üzerinden doğrudan pompaya döner. Böylece motor hızla ısınır ve kalorifer sıcak hava verir.",
+   "sources": [
+    "opelbook power/cooling genel bilgi (pompa triger kayışından)",
+    "opelbook power/cooling termostat (1.4/1.6 DOHC: termostat gövdesi kafaya bağlı)",
+    "TIS Vectra B coolant flange Z16XE",
+    "opelbook power/cooling teknik veriler, img/astra_1149.jpg (termostat 92°C açılma, 107°C tam açık; 1.6 DOHC otomatik+klima 6,5 L)"
+   ],
+   "verified": false,
+   "notes_tr": [
+    "Kalorifer hortumlarının çıkış noktası (termostat gövdesi) doğrulanmadı."
+   ],
+   "color_hot": "#ff7a1a",
+   "color_by": "coolant_temp"
+  },
+  {
+   "id": "coolant_big",
+   "name_tr": "Soğutma suyu büyük devre (termostat açık → radyatör)",
+   "medium": "coolant",
+   "color": "#ff7a1a",
+   "condition": "thermostat_open",
+   "path": [
+    "anchor__thermostat_housing__in",
+    "anchor__thermostat_housing__to_radiator",
+    [
+     -0.25,
+     1.55,
+     0.8
+    ],
+    [
+     -0.38,
+     1.85,
+     0.68
+    ],
+    "anchor__radiator__in",
+    [
+     -0.2,
+     1.92,
+     0.55
+    ],
+    [
+     0.2,
+     1.92,
+     0.4
+    ],
+    "anchor__radiator__out",
+    [
+     0.42,
+     1.7,
+     0.3
+    ],
+    "anchor__water_pump__in",
+    "anchor__water_pump__out"
+   ],
+   "branches": [],
+   "speed_hint": "medium",
+   "aciklama_tr": "Su 92 °C'yi geçince termostat açılmaya başlar (107 °C'de tam açık). Sıcak su üst hortumla radyatörün sol üst girişine gider, radyatörde yatay akarken havayla soğur ve sağ alt çıkıştan alt hortumla pompaya döner. Fan, araç dururken radyatörden hava çeker.",
+   "sources": [
+    "opelbook power/cooling teknik veriler, img/astra_1149.jpg (termostat 92°C açılma, 107°C tam açık; 1.6 DOHC otomatik+klima 6,5 L)",
+    "Gates TH15092G1 / termostat 25192231 katalog: Astra G 1.6 için 92°C",
+    "opelbook power/cooling genel bilgi (çapraz akışlı radyatör)"
+   ],
+   "verified": false,
+   "notes_tr": [
+    "Radyatör giriş/çıkış tarafları doğrulanmadı (çapraz akış: giriş bir yanda, çıkış diğer yanda)."
+   ],
+   "color_by": "coolant_temp",
+   "temperature_c": {
+    "opens": 92,
+    "fully_open": 107,
+    "verified": true
+   },
+   "conditions_all": [
+    "engine_running",
+    "thermostat_open"
+   ]
+  },
+  {
+   "id": "coolant_expansion",
+   "name_tr": "Genleşme kabı hatları (hava alma ve dolum)",
+   "medium": "coolant",
+   "color": "#5fa8ff",
+   "condition": "engine_running",
+   "path": [
+    [
+     -0.38,
+     1.9,
+     0.66
+    ],
+    [
+     -0.55,
+     1.75,
+     0.8
+    ],
+    "anchor__expansion_tank__vent_in"
+   ],
+   "branches": [
+    {
+     "from": "anchor__thermostat_housing__in",
+     "to": [
+      "anchor__expansion_tank__vent_in"
+     ],
+     "via_points": [
+      [
+       -0.35,
+       1.4,
+       0.82
+      ]
+     ],
+     "label_tr": "Silindir kafası/termostat hava alma hortumu"
+    },
+    {
+     "from": "anchor__expansion_tank__out",
+     "to": [
+      "anchor__water_pump__in"
+     ],
+     "via_points": [
+      [
+       -0.55,
+       1.45,
+       0.45
+      ],
+      [
+       0.0,
+       1.55,
+       0.25
+      ]
+     ],
+     "label_tr": "Dolum (statik) hortumu → pompa emiş tarafı"
+    }
+   ],
+   "speed_hint": "slow",
+   "aciklama_tr": "Sol öndeki sarı kapaklı genleşme kabı devredeki havayı toplar ve ısınan suyun genleşmesini karşılar. İnce hortumlar radyatör ve motorun en yüksek noktalarından kaba gider; kalın alt hortum kaptan pompa emişine su takviye eder. Kapak sistemi basınç altında tutar.",
+   "sources": [
+    "docs/02-foto-analiz-raporu.md (genleşme kabı sol ön)"
+   ],
+   "verified": false,
+   "notes_tr": [
+    "Hortum güzergâhları doğrulanmadı."
+   ]
+  },
+  {
+   "id": "engine_oil",
+   "name_tr": "Motor yağı basınçlı yağlama",
+   "medium": "oil",
+   "color": "#c8901e",
+   "condition": "engine_running",
+   "path": [
+    "anchor__oil_sump__pickup",
+    [
+     0.2,
+     1.4,
+     0.18
+    ],
+    "anchor__oil_pump__in",
+    "anchor__oil_pump__out",
+    "anchor__oil_filter__in",
+    "anchor__oil_filter__out",
+    [
+     0.25,
+     1.4,
+     0.3
+    ],
+    "anchor__engine_block__main_gallery"
+   ],
+   "branches": [
+    {
+     "from": "anchor__engine_block__main_gallery",
+     "to": [
+      [
+       0.24,
+       1.4,
+       0.3
+      ],
+      [
+       0.157,
+       1.4,
+       0.3
+      ],
+      [
+       0.071,
+       1.4,
+       0.3
+      ],
+      [
+       -0.015,
+       1.4,
+       0.3
+      ],
+      [
+       -0.1,
+       1.4,
+       0.3
+      ]
+     ],
+     "label_tr": "5 ana yatak → krank içinden biyel yataklarına"
+    },
+    {
+     "from": "anchor__engine_block__main_gallery",
+     "to": [
+      "anchor__cylinder_head__oil_feed"
+     ],
+     "via_points": [
+      [
+       -0.09,
+       1.36,
+       0.45
+      ]
+     ],
+     "label_tr": "Silindir kafasına yükselen kanal"
+    },
+    {
+     "from": "anchor__cylinder_head__oil_feed",
+     "to": [
+      "anchor__camshaft_intake__oil",
+      "anchor__camshaft_exhaust__oil"
+     ],
+     "label_tr": "İki eksantrik mili yatakları ve hidrolik itecekler"
+    },
+    {
+     "from": "anchor__camshaft_intake__oil",
+     "to": [
+      "anchor__oil_sump__pickup"
+     ],
+     "via_points": [
+      [
+       0.38,
+       1.38,
+       0.7
+      ],
+      [
+       0.35,
+       1.4,
+       0.25
+      ]
+     ],
+     "label_tr": "Dönüş: kafadan dönüş kanallarıyla karter"
+    }
+   ],
+   "speed_hint": "medium",
+   "aciklama_tr": "Krank milinin ucuna (triger tarafı) oturan dişli yağ pompası karterdeki yağı süzgeçten emer, basınç ayar valfinden geçirip motorun önündeki yağ filtresine basar. Süzülen yağ bloktaki ana kanala gider; buradan ana ve biyel yataklarını, yükselen kanalla silindir kafasındaki iki eksantrik milini ve hidrolik itecekleri yağlar, sonra yerçekimiyle kartere döner. Pompa gövdesindeki müşir basınç yeterliyse göstergedeki yağ lambasını söndürür.",
+   "sources": [
+    "opelbook power/engine-2 'Yağ pompası' (pompa krank mili ucunda)",
+    "opelbook power/starter 'Yağ basınç müşiri pompa gövdesinde'",
+    "docs/02-foto-analiz-raporu.md (Mann W 712/75 filtre, 3,5 L 5W-30)"
+   ],
+   "verified": false,
+   "notes_tr": [
+    "Yağ filtresinin konumu doğrulanmadı."
+   ],
+   "pressure": {
+    "warning_lamp_off_bar": null,
+    "verified": false
+   }
+  },
+  {
+   "id": "brake_fluid",
+   "name_tr": "Fren hidroliği (pedala basınca)",
+   "medium": "brake_fluid",
+   "color": "#d6c27a",
+   "condition": "brake_pedal_pressed",
+   "path": [
+    "anchor__brake_reservoir__out",
+    "anchor__brake_master_cylinder__out",
+    [
+     -0.35,
+     1.05,
+     0.7
+    ],
+    [
+     -0.5,
+     1.15,
+     0.55
+    ],
+    "anchor__abs_unit__in",
+    "anchor__abs_unit__out"
+   ],
+   "branches": [
+    {
+     "from": "anchor__abs_unit__out",
+     "to": [
+      "anchor__brake_fl__caliper"
+     ],
+     "via_points": [
+      [
+       -0.62,
+       1.22,
+       0.4
+      ]
+     ],
+     "label_tr": "Sol ön"
+    },
+    {
+     "from": "anchor__abs_unit__out",
+     "to": [
+      "anchor__brake_fr__caliper"
+     ],
+     "via_points": [
+      [
+       -0.2,
+       1.1,
+       0.25
+      ],
+      [
+       0.5,
+       1.15,
+       0.28
+      ]
+     ],
+     "label_tr": "Sağ ön"
+    },
+    {
+     "from": "anchor__abs_unit__out",
+     "to": [
+      "anchor__brake_rl__caliper"
+     ],
+     "via_points": [
+      [
+       -0.2,
+       0.8,
+       0.2
+      ],
+      [
+       -0.1,
+       -0.6,
+       0.2
+      ],
+      [
+       -0.55,
+       -1.2,
+       0.3
+      ]
+     ],
+     "label_tr": "Sol arka (gövde altı boru)"
+    },
+    {
+     "from": "anchor__abs_unit__out",
+     "to": [
+      "anchor__brake_rr__caliper"
+     ],
+     "via_points": [
+      [
+       -0.15,
+       0.8,
+       0.2
+      ],
+      [
+       -0.05,
+       -0.6,
+       0.2
+      ],
+      [
+       0.55,
+       -1.2,
+       0.3
+      ]
+     ],
+     "label_tr": "Sağ arka"
+    }
+   ],
+   "speed_hint": "fast",
+   "aciklama_tr": "Pedal servo (vakum) desteğiyle ana merkezin pistonlarını iter. Ana merkez üstündeki Lucas kabından beslenen hidroliği ABS hidrolik ünitesine, oradan dört boruyla tekerleklerdeki kaliper/silindirlere basar. Kilitlenme olursa ABS valfleri basıncı saniyede birçok kez düşürüp artırır.",
+   "sources": [
+    "docs/02-foto-analiz-raporu.md (Lucas kabı, 2020 ve 2024'te fren boruları yenilendi)"
+   ],
+   "verified": false,
+   "notes_tr": [
+    "ABS ünitesinin yeri, devre bölünmesi (çapraz/ön-arka) ve arkada disk mi kampana mı olduğu doğrulanmadı."
+   ]
+  },
+  {
+   "id": "atf_cooler",
+   "name_tr": "Otomatik şanzıman yağı (ATF) soğutma devresi",
+   "medium": "atf",
+   "color": "#c0202a",
+   "condition": "engine_running",
+   "path": [
+    "anchor__transmission__atf_pump",
+    "anchor__transmission__atf_cooler_out",
+    [
+     -0.35,
+     1.75,
+     0.3
+    ],
+    "anchor__radiator__atf_in",
+    [
+     -0.42,
+     1.92,
+     0.36
+    ],
+    "anchor__radiator__atf_out",
+    [
+     -0.33,
+     1.7,
+     0.27
+    ],
+    "anchor__transmission__atf_cooler_in"
+   ],
+   "branches": [],
+   "speed_hint": "slow",
+   "aciklama_tr": "AF13'ün içindeki pompa (motorla birlikte tork konvertöründen döner) ATF'yi valf gövdesine ve kavramalara basar; ısınan yağın bir kısmı iki hortumla radyatörün içindeki yağ soğutucusuna gider, motor soğutma suyuyla soğuyup şanzımana döner.",
+   "sources": [
+    "opelbook power/cooling 'Radyatör sökme' adım 8: yağ soğutucu hortumları radyatörden sökülür (ATF soğutucu radyatörde)",
+    "opelbook transmission/automatic sökme adım 11 (şanzıman yağ soğutucu hortumları)",
+    "docs/02-foto-analiz-raporu.md (traversin altında 'GM 24 413 975' hortum, muhtemelen ATF soğutucu)"
+   ],
+   "verified": true,
+   "notes_tr": [
+    "Soğutucunun radyatörün hangi tankında olduğu (sol varsayıldı) doğrulanmadı."
+   ]
+  },
+  {
+   "id": "washer_front",
+   "name_tr": "Ön cam yıkama suyu",
+   "medium": "washer",
+   "color": "#4fc3f7",
+   "condition": "washer_front",
+   "path": [
+    "anchor__washer_reservoir__neck",
+    "anchor__washer_reservoir__pump_out",
+    [
+     -0.6,
+     1.7,
+     0.6
+    ],
+    [
+     -0.45,
+     1.2,
+     0.85
+    ],
+    [
+     -0.3,
+     1.05,
+     0.93
+    ]
+   ],
+   "branches": [
+    {
+     "from": [
+      -0.3,
+      1.05,
+      0.93
+     ],
+     "to": [
+      "anchor__washer_jet_left__nozzle",
+      "anchor__washer_jet_right__nozzle"
+     ],
+     "label_tr": "Kaput üstü fıskiyeler"
+    }
+   ],
+   "speed_hint": "fast",
+   "aciklama_tr": "Sol ön köşedeki depodan pompa suyu çeker, kaputun altındaki hortumla iki fıskiyeye basar.",
+   "sources": [
+    "docs/02-foto-analiz-raporu.md",
+    "opelbook Astra G elektrik şeması 9 (X20XEV devamı + silecek/yıkayıcı), https://www.opelbook.ru/img/astra/1853.jpg"
+   ],
+   "verified": false,
+   "notes_tr": []
+  },
+  {
+   "id": "washer_rear",
+   "name_tr": "Arka cam yıkama suyu",
+   "medium": "washer",
+   "color": "#4fc3f7",
+   "condition": "washer_rear",
+   "path": [
+    "anchor__washer_reservoir__pump_out",
+    [
+     -0.72,
+     1.35,
+     0.55
+    ],
+    [
+     -0.68,
+     0.8,
+     1.1
+    ],
+    [
+     -0.55,
+     0.0,
+     1.38
+    ],
+    [
+     -0.4,
+     -1.6,
+     1.4
+    ],
+    [
+     -0.1,
+     -2.0,
+     1.38
+    ],
+    "anchor__washer_jet_rear__nozzle"
+   ],
+   "branches": [],
+   "speed_hint": "fast",
+   "aciklama_tr": "Aynı depodan gelen su, A sütunu ve tavan boyunca bagaj kapağının üstündeki fıskiyeye gider.",
+   "sources": [
+    "docs/02-foto-analiz-raporu.md"
+   ],
+   "verified": false,
+   "notes_tr": [
+    "Hortum güzergâhı tipik Caravan düzenine göre tahmin."
+   ]
+  },
+  {
+   "id": "ac_refrigerant",
+   "name_tr": "Klima gazı R134a (kompresör çalışırken)",
+   "medium": "refrigerant",
+   "color": "#9be7ff",
+   "condition": "ac_on",
+   "path": [
+    "anchor__ac_compressor__discharge",
+    [
+     0.3,
+     1.85,
+     0.35
+    ],
+    "anchor__ac_condenser__in",
+    [
+     0.4,
+     1.99,
+     0.47
+    ],
+    "anchor__ac_condenser__out",
+    "anchor__ac_receiver_drier__out",
+    [
+     0.6,
+     1.4,
+     0.8
+    ],
+    [
+     0.45,
+     1.0,
+     0.85
+    ],
+    "anchor__ac_expansion_valve__in",
+    "anchor__ac_evaporator__out",
+    [
+     0.4,
+     1.05,
+     0.82
+    ],
+    [
+     0.4,
+     1.5,
+     0.5
+    ],
+    "anchor__ac_compressor__suction"
+   ],
+   "branches": [],
+   "speed_hint": "medium",
+   "aciklama_tr": "Kompresör gaz hâlindeki R134a'yı sıkıştırıp ısıtır; gaz radyatörün önündeki kondenserde soğuyup sıvılaşır, kurutucudan geçer, sağ dodik yanındaki alüminyum boruyla torpido duvarına gelir. Genleşme valfinde basıncı düşüp buharlaşırken kabindeki evaporatörü soğutur; gaz düşük basınç borusuyla kompresöre döner.",
+   "sources": [
+    "opelbook power/cooling klima genel bilgi (R134a, şema 11.1)",
+    "docs/02-foto-analiz-raporu.md (C60 klima, R134a 600 g, sağ dodik yanında boru)"
+   ],
+   "verified": false,
+   "notes_tr": [],
+   "conditions_all": [
+    "engine_running",
+    "ac_on"
+   ]
+  },
+  {
+   "id": "crankcase_ventilation",
+   "name_tr": "Karter havalandırması (blow-by)",
+   "medium": "air",
+   "color": "#d8d0b0",
+   "condition": "engine_running",
+   "path": [
+    "anchor__cylinder_head_cover__breather",
+    [
+     0.35,
+     1.35,
+     0.9
+    ],
+    [
+     0.4,
+     1.4,
+     0.85
+    ],
+    "anchor__air_filter_box__out"
+   ],
+   "branches": [],
+   "speed_hint": "slow",
+   "aciklama_tr": "Pistonların yanından kartere kaçan gazlar kam kapağındaki havalandırma hortumuyla hava filtresi ile kelebek arasındaki emme hattına alınır ve motorda yakılır.",
+   "sources": [
+    "TIS Vectra B coolant flange Z16XE: 'Detach engine vent hose from cylinder head cover', üst filtre kutusu ile emme hortumu birlikte sökülür"
+   ],
+   "verified": false,
+   "notes_tr": []
+  }
+ ],
+ "anchor_fallbacks": {
+  "anchor__abs_unit__in": [
+   -0.55,
+   1.2,
+   0.45
+  ],
+  "anchor__abs_unit__out": [
+   -0.53,
+   1.22,
+   0.42
+  ],
+  "anchor__ac_compressor__discharge": [
+   0.17,
+   1.66,
+   0.32
+  ],
+  "anchor__ac_compressor__suction": [
+   0.13,
+   1.66,
+   0.32
+  ],
+  "anchor__ac_condenser__in": [
+   0.4,
+   1.99,
+   0.62
+  ],
+  "anchor__ac_condenser__out": [
+   0.4,
+   1.99,
+   0.32
+  ],
+  "anchor__ac_evaporator__out": [
+   0.22,
+   0.8,
+   0.74
+  ],
+  "anchor__ac_expansion_valve__in": [
+   0.25,
+   0.8,
+   0.78
+  ],
+  "anchor__ac_receiver_drier__out": [
+   0.55,
+   1.95,
+   0.4
+  ],
+  "anchor__air_filter_box__in": [
+   0.48,
+   1.76,
+   0.72
+  ],
+  "anchor__air_filter_box__out": [
+   0.4,
+   1.45,
+   0.82
+  ],
+  "anchor__air_intake__snorkel": [
+   0.52,
+   2.02,
+   0.74
+  ],
+  "anchor__brake_fl__caliper": [
+   -0.7,
+   1.22,
+   0.33
+  ],
+  "anchor__brake_fr__caliper": [
+   0.7,
+   1.22,
+   0.33
+  ],
+  "anchor__brake_master_cylinder__out": [
+   -0.2,
+   1.0,
+   0.78
+  ],
+  "anchor__brake_reservoir__out": [
+   -0.2,
+   0.98,
+   0.86
+  ],
+  "anchor__brake_rl__caliper": [
+   -0.66,
+   -1.24,
+   0.33
+  ],
+  "anchor__brake_rr__caliper": [
+   0.66,
+   -1.24,
+   0.33
+  ],
+  "anchor__camshaft_exhaust__oil": [
+   0.07,
+   1.45,
+   0.8
+  ],
+  "anchor__camshaft_intake__oil": [
+   0.07,
+   1.33,
+   0.8
+  ],
+  "anchor__catalytic_converter__in": [
+   0.0,
+   1.15,
+   0.2
+  ],
+  "anchor__catalytic_converter__out": [
+   0.0,
+   0.7,
+   0.2
+  ],
+  "anchor__cylinder_head__oil_feed": [
+   -0.08,
+   1.38,
+   0.62
+  ],
+  "anchor__cylinder_head_cover__breather": [
+   0.3,
+   1.3,
+   0.88
+  ],
+  "anchor__engine_block__main_gallery": [
+   0.1,
+   1.32,
+   0.3
+  ],
+  "anchor__evap_canister__in": [
+   0.55,
+   1.86,
+   0.42
+  ],
+  "anchor__evap_canister__out": [
+   0.52,
+   1.86,
+   0.46
+  ],
+  "anchor__exhaust__tailpipe": [
+   -0.45,
+   -2.12,
+   0.27
+  ],
+  "anchor__exhaust_manifold__in_1": [
+   0.2,
+   1.52,
+   0.58
+  ],
+  "anchor__exhaust_manifold__in_2": [
+   0.114,
+   1.52,
+   0.58
+  ],
+  "anchor__exhaust_manifold__in_3": [
+   0.028,
+   1.52,
+   0.58
+  ],
+  "anchor__exhaust_manifold__in_4": [
+   -0.058,
+   1.52,
+   0.58
+  ],
+  "anchor__exhaust_manifold__out": [
+   0.05,
+   1.62,
+   0.4
+  ],
+  "anchor__exhaust_port_1__valve": [
+   0.2,
+   1.46,
+   0.62
+  ],
+  "anchor__exhaust_port_2__valve": [
+   0.114,
+   1.46,
+   0.62
+  ],
+  "anchor__exhaust_port_3__valve": [
+   0.028,
+   1.46,
+   0.62
+  ],
+  "anchor__exhaust_port_4__valve": [
+   -0.058,
+   1.46,
+   0.62
+  ],
+  "anchor__expansion_tank__out": [
+   -0.64,
+   1.62,
+   0.625
+  ],
+  "anchor__expansion_tank__vent_in": [
+   -0.545,
+   1.41,
+   0.785
+  ],
+  "anchor__fuel_filter__in": [
+   0.35,
+   -0.55,
+   0.22
+  ],
+  "anchor__fuel_filter__out": [
+   0.35,
+   -0.45,
+   0.22
+  ],
+  "anchor__fuel_rail__in": [
+   -0.12,
+   1.14,
+   0.71
+  ],
+  "anchor__fuel_tank__pump_out": [
+   0.25,
+   -0.85,
+   0.36
+  ],
+  "anchor__fuel_tank__vent_out": [
+   0.15,
+   -0.8,
+   0.4
+  ],
+  "anchor__heater_core__in": [
+   0.05,
+   0.66,
+   0.6
+  ],
+  "anchor__heater_core__out": [
+   -0.05,
+   0.66,
+   0.58
+  ],
+  "anchor__injector_1__conn": [
+   0.2,
+   1.16,
+   0.71
+  ],
+  "anchor__injector_1__tip": [
+   0.2,
+   1.235,
+   0.615
+  ],
+  "anchor__injector_2__conn": [
+   0.114,
+   1.16,
+   0.71
+  ],
+  "anchor__injector_2__tip": [
+   0.114,
+   1.235,
+   0.615
+  ],
+  "anchor__injector_3__conn": [
+   0.028,
+   1.16,
+   0.71
+  ],
+  "anchor__injector_3__tip": [
+   0.028,
+   1.235,
+   0.615
+  ],
+  "anchor__injector_4__conn": [
+   -0.058,
+   1.16,
+   0.71
+  ],
+  "anchor__injector_4__tip": [
+   -0.058,
+   1.235,
+   0.615
+  ],
+  "anchor__intake_duct__to_throttle": [
+   0.18,
+   1.08,
+   0.82
+  ],
+  "anchor__intake_manifold__plenum": [
+   0.06,
+   1.08,
+   0.68
+  ],
+  "anchor__intake_manifold__runner_1": [
+   0.2,
+   1.22,
+   0.64
+  ],
+  "anchor__intake_manifold__runner_2": [
+   0.114,
+   1.22,
+   0.64
+  ],
+  "anchor__intake_manifold__runner_3": [
+   0.028,
+   1.22,
+   0.64
+  ],
+  "anchor__intake_manifold__runner_4": [
+   -0.058,
+   1.22,
+   0.64
+  ],
+  "anchor__intake_port_1__valve": [
+   0.2,
+   1.3,
+   0.62
+  ],
+  "anchor__intake_port_2__valve": [
+   0.114,
+   1.3,
+   0.62
+  ],
+  "anchor__intake_port_3__valve": [
+   0.028,
+   1.3,
+   0.62
+  ],
+  "anchor__intake_port_4__valve": [
+   -0.058,
+   1.3,
+   0.62
+  ],
+  "anchor__oil_filter__in": [
+   0.32,
+   1.56,
+   0.3
+  ],
+  "anchor__oil_filter__out": [
+   0.3,
+   1.56,
+   0.33
+  ],
+  "anchor__oil_pump__in": [
+   0.32,
+   1.42,
+   0.3
+  ],
+  "anchor__oil_pump__out": [
+   0.33,
+   1.48,
+   0.34
+  ],
+  "anchor__oil_sump__pickup": [
+   0.05,
+   1.4,
+   0.14
+  ],
+  "anchor__purge_valve__in": [
+   0.02,
+   1.1,
+   0.78
+  ],
+  "anchor__purge_valve__out": [
+   0.0,
+   1.1,
+   0.74
+  ],
+  "anchor__radiator__atf_in": [
+   -0.42,
+   1.92,
+   0.38
+  ],
+  "anchor__radiator__atf_out": [
+   -0.42,
+   1.92,
+   0.33
+  ],
+  "anchor__radiator__in": [
+   -0.4,
+   1.92,
+   0.64
+  ],
+  "anchor__radiator__out": [
+   0.4,
+   1.92,
+   0.32
+  ],
+  "anchor__resonator__in": [
+   0.15,
+   1.05,
+   0.86
+  ],
+  "anchor__silencer_middle__in": [
+   0.0,
+   -0.05,
+   0.21
+  ],
+  "anchor__silencer_middle__out": [
+   0.0,
+   -0.55,
+   0.21
+  ],
+  "anchor__silencer_rear__in": [
+   0.25,
+   -1.65,
+   0.28
+  ],
+  "anchor__silencer_rear__out": [
+   -0.35,
+   -1.85,
+   0.28
+  ],
+  "anchor__thermostat_housing__bypass": [
+   -0.13,
+   1.3,
+   0.66
+  ],
+  "anchor__thermostat_housing__in": [
+   -0.14,
+   1.3,
+   0.72
+  ],
+  "anchor__thermostat_housing__to_heater": [
+   -0.15,
+   1.24,
+   0.72
+  ],
+  "anchor__thermostat_housing__to_radiator": [
+   -0.16,
+   1.36,
+   0.76
+  ],
+  "anchor__throttle_body__in": [
+   0.2,
+   1.1,
+   0.8
+  ],
+  "anchor__throttle_body__out": [
+   0.14,
+   1.11,
+   0.76
+  ],
+  "anchor__transmission__atf_cooler_in": [
+   -0.3,
+   1.55,
+   0.31
+  ],
+  "anchor__transmission__atf_cooler_out": [
+   -0.3,
+   1.55,
+   0.35
+  ],
+  "anchor__transmission__atf_pump": [
+   -0.25,
+   1.4,
+   0.35
+  ],
+  "anchor__washer_jet_left__nozzle": [
+   -0.3,
+   1.0,
+   0.95
+  ],
+  "anchor__washer_jet_rear__nozzle": [
+   0.0,
+   -2.03,
+   1.38
+  ],
+  "anchor__washer_jet_right__nozzle": [
+   0.3,
+   1.0,
+   0.95
+  ],
+  "anchor__washer_reservoir__neck": [
+   -0.66,
+   1.86,
+   0.72
+  ],
+  "anchor__washer_reservoir__pump_out": [
+   -0.62,
+   1.9,
+   0.32
+  ],
+  "anchor__water_pump__in": [
+   0.36,
+   1.45,
+   0.38
+  ],
+  "anchor__water_pump__out": [
+   0.33,
+   1.4,
+   0.42
+  ]
+ }
+}

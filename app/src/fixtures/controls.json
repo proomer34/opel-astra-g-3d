@@ -1,0 +1,7 @@
+[
+ {"id":"ignition","mesh":"ctl_ignition","name_tr":"Kontak anahtarı","type":"key","axis":[0,1,0],"states":[{"id":"0","angle":0,"label_tr":"0"},{"id":"I","angle":-30,"label_tr":"I"},{"id":"II","angle":-60,"label_tr":"II"},{"id":"III","angle":-90,"label_tr":"III"}],"default":"0"},
+ {"id":"light_switch","mesh":"ctl_light_switch","name_tr":"Far anahtarı","type":"rotary","axis":[0,1,0],"states":[{"id":"off","angle":0,"label_tr":"Kapalı"},{"id":"park","angle":-35,"label_tr":"Park"},{"id":"dipped","angle":-70,"label_tr":"Kısa far"}],"default":"off","circuits":["dipped_beam_left","dipped_beam_right"]},
+ {"id":"gear_selector","mesh":"ctl_gear_selector","name_tr":"Vites seçici","type":"lever","axis":[0,-1,0],"states":[{"id":"P","travel":0},{"id":"R","travel":0.025},{"id":"N","travel":0.05},{"id":"D","travel":0.075},{"id":"3","travel":0.1},{"id":"2","travel":0.125},{"id":"1","travel":0.15}],"default":"P"},
+ {"id":"hazard","mesh":"ctl_hazard","name_tr":"Dörtlü düğmesi","type":"toggle","axis":[0,1,0],"travel":0.004,"states":[{"id":"off","label_tr":"Kapalı"},{"id":"on","label_tr":"Açık"}],"default":"off"},
+ {"id":"horn","mesh":"ctl_horn","name_tr":"Korna","type":"push","axis":[0,1,0],"travel":0.006,"states":[{"id":"off","label_tr":"Bırak"},{"id":"on","label_tr":"Bas"}],"default":"off"}
+]

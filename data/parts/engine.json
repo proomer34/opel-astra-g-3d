@@ -1,0 +1,2721 @@
+[
+ {
+  "id": "engine_block",
+  "mesh": "part_engine_block",
+  "name_tr": "Silindir bloğu (Z16XE)",
+  "system": "engine_mech",
+  "location_tr": "Motor bölmesi ortası; motor enine, 1. silindir sağda (triger tarafı), şanzıman solda",
+  "function_tr": "Silindirleri, krank milini ve yağ/soğutma kanallarını taşıyan ana gövde.",
+  "description_tr": "Opel/GM Family 1 serisi 1.6 litre 16 supaplı (DOHC) Ecotec motor. 4 silindir sıralı, 5 ana yataklı krank. Motor kodu Z16XE, motor no 20AY9229 (araç belgesi). Blok malzemesi: opelbook alüminyum alaşım diyor; Family 1 bloğu genelde dökme demir bilinir, çelişki var, doğrulanmadı.",
+  "specs": [
+   {
+    "label": "Motor kodu",
+    "value": "Z16XE (motor no 20AY9229)",
+    "verified": true,
+    "source": "teslim damgası 4514, faturalar 4542/4544 (docs/02 §A)"
+   },
+   {
+    "label": "Silindir hacmi",
+    "value": "1598 cm³",
+    "verified": true,
+    "source": "opelbook DOHC tablosu (1.6 l) + resmi veri"
+   },
+   {
+    "label": "Çap × strok",
+    "value": "79,0 × 81,5 mm",
+    "verified": true,
+    "source": "opelbook: power/engine-2/tehnicheskie-dannye (DOHC 1.4/1.6/1.8, img astra_0990, 0991) (1.6 l satırı X16XEL; Z16XE aynı blok ölçüsü — hacimle tutarlı)"
+   },
+   {
+    "label": "Güç",
+    "value": "74 kW (101 PS)",
+    "verified": true,
+    "source": "opelbook: power/engine-2/tehnicheskie-dannye (DOHC 1.4/1.6/1.8, img astra_0990, 0991); Z16XE 74 kW (web: proxyparts/autodoc listeleri)"
+   },
+   {
+    "label": "Maks. tork",
+    "value": "150 Nm (devri kaynakta 3200 d/dk, X16XEL satırı)",
+    "verified": false,
+    "source": "opelbook: power/engine-2/tehnicheskie-dannye (DOHC 1.4/1.6/1.8, img astra_0990, 0991) — Z16XE için ayrıca doğrulanmadı"
+   },
+   {
+    "label": "Sıkıştırma oranı",
+    "value": "10,5:1",
+    "verified": false,
+    "source": "opelbook: power/engine-2/tehnicheskie-dannye (DOHC 1.4/1.6/1.8, img astra_0990, 0991) (X16XEL satırı; Z16XE için doğrulanmadı)"
+   },
+   {
+    "label": "Kompresyon basıncı",
+    "value": "12–15 kgf/cm², silindirler arası fark en çok 1,0 kgf/cm²",
+    "verified": true,
+    "source": "opelbook: power/engine-2/tehnicheskie-dannye (DOHC 1.4/1.6/1.8, img astra_0990, 0991)"
+   },
+   {
+    "label": "Ateşleme sırası",
+    "value": "1-3-4-2 (1. silindir triger kayışı tarafında)",
+    "verified": true,
+    "source": "opelbook: power/ignition/tehnicheskie-dannye (img astra_1318)"
+   },
+   {
+    "label": "Krank dönüş yönü",
+    "value": "Triger tarafından bakınca saat yönünde",
+    "verified": false,
+    "source": "opelbook engine-1 (SOHC X16SZR) tablosu; DOHC için aynı kabul edildi, doğrulanmadı"
+   },
+   {
+    "label": "Silindir aralığı",
+    "value": "86 mm (model: x = +0,200 / +0,114 / +0,028 / −0,058)",
+    "verified": false,
+    "source": "docs/05 §5 yerleşim haritası"
+   },
+   {
+    "label": "Ana yatak kapağı cıvataları",
+    "value": "50 Nm + 45° + 15° (cıvata değişir)",
+    "verified": true,
+    "source": "opelbook: power/engine-2/tehnicheskie-dannye, tork tablosu (img astra_0994, 0995, 0997)"
+   },
+   {
+    "label": "Şanzıman–motor cıvataları (M12)",
+    "value": "60 Nm",
+    "verified": true,
+    "source": "opelbook: power/engine-2/tehnicheskie-dannye, tork tablosu (img astra_0994, 0995, 0997)"
+   }
+  ],
+  "part_numbers": [],
+  "symptoms_tr": [
+   "Karter ve blok birleşiminden yağ terlemesi (2024 muayenesinde karterde terleme, hafif kusur)",
+   "Düşük kompresyon: conta, segman veya supap sorunu"
+  ],
+  "history_tr": [
+   "22.01.2024 HU: motor yağ karterinde terleme (GM, hafif kusur) — 4511",
+   "Silindir kapak contası tamir edildi (kullanıcı bildirimi; tarih belgede yok, büyük olasılıkla 2024 sonrası)"
+  ],
+  "related": [
+   "cylinder_head",
+   "oil_pan",
+   "oil_pump",
+   "crank_pulley",
+   "knock_sensor",
+   "crank_sensor",
+   "starter"
+  ],
+  "sources": [
+   "opelbook: power/engine-2/opisanie-dvigateley",
+   "opelbook: power/engine-2/tehnicheskie-dannye (DOHC 1.4/1.6/1.8, img astra_0990, 0991)",
+   "docs/02-foto-analiz-raporu.md",
+   "foto 4602 / 4603 / 4604"
+  ],
+  "anchors": [
+   "anchor__engine__gnd_strap",
+   "anchor__engine__gnd_e2",
+   "anchor__engine_block__main_gallery",
+   "anchor__engine_block__coolant_jacket"
+  ]
+ },
+ {
+  "id": "cylinder_head",
+  "mesh": "part_cylinder_head",
+  "name_tr": "Silindir kapağı (16 supap, çift eksantrik)",
+  "system": "engine_mech",
+  "location_tr": "Bloğun üstünde; egzoz tarafı öne (radyatöre), emme tarafı arkaya (torpido duvarına)",
+  "function_tr": "Supapları, eksantrik millerini, buji yuvalarını ve yanma odalarını taşır.",
+  "description_tr": "Alüminyum silindir kapağı, hidrolik itecekli çift üstten eksantrik (DOHC). Bujiler ortada, iki kam kapağı arasındaki kanalda. Kafa contası kullanıcı tarafından tamir ettirildi.",
+  "specs": [
+   {
+    "label": "Silindir kapak cıvataları",
+    "value": "25 Nm + 90° + 90° + 90° + 45° (cıvatalar değişir)",
+    "verified": true,
+    "source": "opelbook: power/engine-2/tehnicheskie-dannye, tork tablosu (img astra_0994, 0995, 0997) (1.4/1.6/1.8 satırı)"
+   },
+   {
+    "label": "Kam yatak kapağı cıvataları",
+    "value": "8 Nm",
+    "verified": true,
+    "source": "opelbook: power/engine-2/tehnicheskie-dannye, tork tablosu (img astra_0994, 0995, 0997)"
+   },
+   {
+    "label": "Supap kalkması (emme/egzoz)",
+    "value": "8,5 / 8,0 mm",
+    "verified": true,
+    "source": "opelbook: power/engine-2/tehnicheskie-dannye (DOHC 1.4/1.6/1.8, img astra_0990, 0991)"
+   },
+   {
+    "label": "Eksantrik eksenel boşluğu",
+    "value": "0,04–0,15 mm",
+    "verified": true,
+    "source": "opelbook: power/engine-2/tehnicheskie-dannye (DOHC 1.4/1.6/1.8, img astra_0990, 0991)"
+   }
+  ],
+  "part_numbers": [],
+  "symptoms_tr": [
+   "Kafa contası kaçağı: antifriz eksilmesi, egzozdan beyaz duman, yağda köpük, hararet",
+   "Supap sesi (hidrolik itecek)"
+  ],
+  "history_tr": [
+   "Silindir kapak contası tamir edildi (kullanıcı bildirimi; tarih belgede yok, büyük olasılıkla 2024 sonrası)"
+  ],
+  "related": [
+   "engine_block",
+   "cam_cover_intake",
+   "cam_cover_exhaust",
+   "timing_belt",
+   "thermostat_housing",
+   "coolant_flange"
+  ],
+  "sources": [
+   "opelbook: power/engine-2/opisanie-dvigateley",
+   "opelbook: power/engine-2/tehnicheskie-dannye, tork tablosu (img astra_0994, 0995, 0997)",
+   "docs/02-foto-analiz-raporu.md"
+  ],
+  "anchors": [
+   "anchor__cylinder_head__oil_feed",
+   "anchor__camshaft_intake__oil",
+   "anchor__camshaft_exhaust__oil",
+   "anchor__cylinder_head_cover__breather",
+   "anchor__intake_port_1__valve",
+   "anchor__intake_port_2__valve",
+   "anchor__intake_port_3__valve",
+   "anchor__intake_port_4__valve",
+   "anchor__exhaust_port_1__valve",
+   "anchor__exhaust_port_2__valve",
+   "anchor__exhaust_port_3__valve",
+   "anchor__exhaust_port_4__valve"
+  ]
+ },
+ {
+  "id": "cam_cover_intake",
+  "mesh": "part_cam_cover_intake",
+  "name_tr": "Kam kapağı, emme tarafı (arka)",
+  "system": "engine_mech",
+  "location_tr": "Motorun üstü, arka (torpido) tarafı",
+  "function_tr": "Eksantrik milini örter, yağın dışarı sızmasını önler.",
+  "description_tr": "Nervürlü düz üstlü alüminyum kapak; ortasında 'ECOTEC' yazı alanı. Fotoğraflarda arka kapak bu düz, nervürlü olan. İki kapağın arasında ateşleme kaseti oturur.",
+  "specs": [
+   {
+    "label": "Kapak cıvataları",
+    "value": "8 Nm",
+    "verified": true,
+    "source": "opelbook: power/engine-2/tehnicheskie-dannye, tork tablosu (img astra_0994, 0995, 0997)"
+   }
+  ],
+  "part_numbers": [],
+  "symptoms_tr": [
+   "Kapak contasından yağ sızıntısı (buji kuyularına yağ dolarsa ateşleme kaseti arızalanabilir)"
+  ],
+  "history_tr": [],
+  "related": [
+   "cylinder_head",
+   "ignition_module",
+   "oil_filler_cap"
+  ],
+  "sources": [
+   "opelbook: power/engine-2/tehnicheskie-dannye, tork tablosu (img astra_0994, 0995, 0997)",
+   "foto 4602 / 4603 / 4604"
+  ],
+  "anchors": []
+ },
+ {
+  "id": "cam_cover_exhaust",
+  "mesh": "part_cam_cover_exhaust",
+  "name_tr": "Kam kapağı, egzoz tarafı (ön)",
+  "system": "engine_mech",
+  "location_tr": "Motorun üstü, ön (radyatör) tarafı",
+  "function_tr": "Eksantrik milini örter, yağın dışarı sızmasını önler.",
+  "description_tr": "Yuvarlak üstlü alüminyum kapak; sağ ucunda sarı yağ doldurma kapağı var (foto 4602). İki kapağın arasında ateşleme kaseti oturur.",
+  "specs": [
+   {
+    "label": "Kapak cıvataları",
+    "value": "8 Nm",
+    "verified": true,
+    "source": "opelbook: power/engine-2/tehnicheskie-dannye, tork tablosu (img astra_0994, 0995, 0997)"
+   }
+  ],
+  "part_numbers": [],
+  "symptoms_tr": [
+   "Kapak contasından yağ sızıntısı (buji kuyularına yağ dolarsa ateşleme kaseti arızalanabilir)"
+  ],
+  "history_tr": [],
+  "related": [
+   "cylinder_head",
+   "ignition_module",
+   "oil_filler_cap"
+  ],
+  "sources": [
+   "opelbook: power/engine-2/tehnicheskie-dannye, tork tablosu (img astra_0994, 0995, 0997)",
+   "foto 4602 / 4603 / 4604"
+  ],
+  "anchors": []
+ },
+ {
+  "id": "oil_filler_cap",
+  "mesh": "part_oil_filler_cap",
+  "name_tr": "Yağ doldurma kapağı (sarı)",
+  "system": "lubrication",
+  "location_tr": "Ön (egzoz) kam kapağının sağ ucu, triger tarafı",
+  "function_tr": "Motor yağı ekleme ağzını kapatır.",
+  "description_tr": "Sarı plastik, çeyrek tur kilitli kapak. Kapak altındaki contanın sağlam olması gerekir.",
+  "specs": [
+   {
+    "label": "Yağ kalitesi",
+    "value": "ACEA A3/B3 ya da GM-LL-A-025; 0W-30, 5W-30, 10W-30 veya daha kalın",
+    "verified": true,
+    "source": "servis kitapçığı 4515–4517 (docs/02 §F)"
+   },
+   {
+    "label": "Son kullanılan yağ",
+    "value": "Liqui Moly Super Tronic 5W-30 (LM1309), 3,5 L",
+    "verified": true,
+    "source": "fatura 4547 (11.03.2020)"
+   }
+  ],
+  "part_numbers": [],
+  "symptoms_tr": [
+   "Kapak altında beyaz-krem tortu: kısa mesafe kullanımı veya kafa contası belirtisi"
+  ],
+  "history_tr": [
+   "11.03.2020: yağ ve filtre değişimi (fatura 4547)"
+  ],
+  "related": [
+   "dipstick",
+   "oil_filter",
+   "cam_cover_exhaust"
+  ],
+  "sources": [
+   "foto 4602 / 4603 / 4604",
+   "docs/02-foto-analiz-raporu.md"
+  ],
+  "anchors": []
+ },
+ {
+  "id": "dipstick",
+  "mesh": "part_dipstick",
+  "name_tr": "Yağ seviye çubuğu (sarı tutamak) ve borusu",
+  "system": "lubrication",
+  "location_tr": "Motorun önü, şanzıman ucu, egzoz manifoldunun sol yanında",
+  "function_tr": "Motor yağı seviyesini ölçmeye yarar.",
+  "description_tr": "Sarı halkalı tutamak, çelik boru bloğa iner. Konum fotoğraftan çıkarıldı (4602/4604'te egzoz tarafında sarı tutamak); ±3 cm.",
+  "specs": [
+   {
+    "label": "Yağ miktarı (filtre dahil)",
+    "value": "3,25 L (1.6 DOHC, klimasız 'diğer' satırı); servis kayıtlarında 3,5 L dolduruldu",
+    "verified": true,
+    "source": "opelbook: main/service/tehnicheskie-dannye-avtomobilya; docs/02-foto-analiz-raporu.md §F"
+   },
+   {
+    "label": "Ölçüm",
+    "value": "Motor sıcak, düz zeminde, kapattıktan birkaç dakika sonra; MIN–MAX arası",
+    "verified": false,
+    "source": "genel uygulama, doğrulanmadı"
+   }
+  ],
+  "part_numbers": [],
+  "symptoms_tr": [
+   "Seviye hızla düşüyor: yağ yakma veya sızıntı",
+   "Seviye yükseliyor ve yağ sütlü: antifriz karışması (kafa contası)"
+  ],
+  "history_tr": [],
+  "related": [
+   "oil_pan",
+   "oil_filler_cap"
+  ],
+  "sources": [
+   "foto 4602 / 4603 / 4604",
+   "opelbook: main/service/tehnicheskie-dannye-avtomobilya",
+   "opelbook: main/service/raspolozhenie-uzlov-i-agregatov-v-motornom-otseke (img astra_0739, 0740)"
+  ],
+  "anchors": []
+ },
+ {
+  "id": "oil_pan",
+  "mesh": "part_oil_pan",
+  "name_tr": "Yağ karteri (alüminyum)",
+  "system": "lubrication",
+  "location_tr": "Motorun en altı",
+  "function_tr": "Motor yağını toplar; yağ pompası buradan emer.",
+  "description_tr": "Klimalı modellerde alüminyum karter, şanzımana da M10 cıvatalarla bağlanır (bu araçta klima var: RPO C60).",
+  "specs": [
+   {
+    "label": "Karter–blok cıvataları",
+    "value": "20 Nm (DOHC tablosu); opelbook diğer tabloda 10 Nm",
+    "verified": false,
+    "source": "opelbook: power/engine-2/tehnicheskie-dannye, tork tablosu (img astra_0994, 0995, 0997) — iki farklı değer, doğrulanmadı"
+   },
+   {
+    "label": "Karter flanşı–şanzıman cıvataları (M10)",
+    "value": "40 Nm",
+    "verified": true,
+    "source": "opelbook: power/engine-2/tehnicheskie-dannye, tork tablosu (img astra_0994, 0995, 0997)"
+   },
+   {
+    "label": "Boşaltma tapası",
+    "value": "45 Nm (alüminyum karter, engine-1 tablosu)",
+    "verified": false,
+    "source": "opelbook engine-1 img astra_1085 — DOHC için doğrulanmadı"
+   }
+  ],
+  "part_numbers": [],
+  "symptoms_tr": [
+   "Karter contasından yağ terlemesi (2024 muayenesinde bulundu)",
+   "Çarpma sonrası karter çatlağı: hızlı yağ kaybı"
+  ],
+  "history_tr": [
+   "22.01.2024 HU: motor yağ karterinde terleme (GM, hafif kusur) — 4511"
+  ],
+  "related": [
+   "oil_pump",
+   "dipstick",
+   "engine_block"
+  ],
+  "sources": [
+   "opelbook: power/engine-2/tehnicheskie-dannye, tork tablosu (img astra_0994, 0995, 0997)",
+   "docs/02-foto-analiz-raporu.md"
+  ],
+  "anchors": [
+   "anchor__oil_sump__pickup"
+  ]
+ },
+ {
+  "id": "oil_pump",
+  "mesh": "part_oil_pump",
+  "name_tr": "Yağ pompası (ön kapakta, krank tahrikli)",
+  "system": "lubrication",
+  "location_tr": "Motorun sağ ucu, triger kayışının arkasında, krank milinin etrafında",
+  "function_tr": "Yağı karterden emip filtreye ve yataklara basınçla gönderir.",
+  "description_tr": "Dişli tip pompa, krank milinden doğrudan döner; gövdesi aynı zamanda ön krank keçesini ve yağ filtresi bağlantısını taşır.",
+  "specs": [
+   {
+    "label": "Pompa cıvataları",
+    "value": "8 Nm",
+    "verified": true,
+    "source": "opelbook: power/engine-2/tehnicheskie-dannye, tork tablosu (img astra_0994, 0995, 0997)"
+   },
+   {
+    "label": "Basınç tahliye valfi tapası",
+    "value": "50 Nm",
+    "verified": true,
+    "source": "opelbook: power/engine-2/tehnicheskie-dannye, tork tablosu (img astra_0994, 0995, 0997)"
+   },
+   {
+    "label": "Emme süzgeci cıvataları",
+    "value": "8 Nm (blok/pompa), 20 Nm (yatak çerçevesi)",
+    "verified": true,
+    "source": "opelbook: power/engine-2/tehnicheskie-dannye, tork tablosu (img astra_0994, 0995, 0997)"
+   }
+  ],
+  "part_numbers": [],
+  "symptoms_tr": [
+   "Yağ basınç lambası yanıyor",
+   "Ön krank keçesinden sızıntı (triger kayışını yağlar)"
+  ],
+  "history_tr": [],
+  "related": [
+   "oil_filter",
+   "oil_pressure_switch",
+   "oil_pan",
+   "crank_pulley"
+  ],
+  "sources": [
+   "opelbook: power/engine-2/opisanie-dvigateley",
+   "opelbook: power/engine-2/tehnicheskie-dannye, tork tablosu (img astra_0994, 0995, 0997)"
+  ],
+  "anchors": [
+   "anchor__oil_pump__in",
+   "anchor__oil_pump__out"
+  ]
+ },
+ {
+  "id": "oil_pressure_switch",
+  "mesh": "part_oil_pressure_switch",
+  "name_tr": "Yağ basınç müşiri",
+  "system": "lubrication",
+  "location_tr": "Yağ pompası gövdesi önü, alternatör desteğinin yanında",
+  "function_tr": "Yağ basıncı düşünce gösterge panelindeki yağ lambasını yakar.",
+  "description_tr": "Tek uçlu basınç anahtarı. Vectra-B TIS'te alternatör desteğinin yanındaki kablo braketiyle birlikte anılıyor.",
+  "specs": [
+   {
+    "label": "Sıkma torku",
+    "value": "30 Nm",
+    "verified": true,
+    "source": "opelbook: power/engine-2/tehnicheskie-dannye, tork tablosu (img astra_0994, 0995, 0997)"
+   }
+  ],
+  "part_numbers": [],
+  "symptoms_tr": [
+   "Motor çalışırken yağ lambası yanıyor: yağ az, pompa veya müşir arızası — motoru hemen durdur"
+  ],
+  "history_tr": [],
+  "related": [
+   "oil_pump"
+  ],
+  "sources": [
+   "opelbook: power/engine-2/tehnicheskie-dannye, tork tablosu (img astra_0994, 0995, 0997)",
+   "TIS Vectra-B: Coolant Flange, Remove and Install (X16XEL w/o secondary air, Y16XE, Z16XE)"
+  ],
+  "anchors": [
+   "anchor__oil_pressure_switch__conn"
+  ]
+ },
+ {
+  "id": "oil_filter",
+  "mesh": "part_oil_filter",
+  "name_tr": "Yağ filtresi (Mann W 712/75)",
+  "system": "lubrication",
+  "location_tr": "Motorun önü, sağ altta, krank kasnağına yakın; alttan erişilir",
+  "function_tr": "Motor yağındaki partikülleri süzer.",
+  "description_tr": "Vidalı (spin-on) kartuş filtre. Bu araçta 2020'de Mann W 712/75 takılmış.",
+  "specs": [
+   {
+    "label": "Filtre",
+    "value": "Mann W 712/75",
+    "verified": true,
+    "source": "fatura 4547 (11.03.2020)"
+   },
+   {
+    "label": "Alternatif (kılavuz)",
+    "value": "Champion G102",
+    "verified": true,
+    "source": "opelbook: main/service/tehnicheskie-dannye-avtomobilya"
+   },
+   {
+    "label": "Sıkma",
+    "value": "Elle, conta oturduktan sonra yaklaşık 3/4 tur",
+    "verified": false,
+    "source": "genel uygulama, doğrulanmadı"
+   }
+  ],
+  "part_numbers": [
+   {
+    "number": "W 712/75",
+    "brand": "Mann-Filter",
+    "verified": true,
+    "source": "fatura 4547 (11.03.2020)"
+   }
+  ],
+  "symptoms_tr": [
+   "Filtre contasından sızıntı",
+   "Uzun süre değişmezse yağ basıncı düşer"
+  ],
+  "history_tr": [
+   "11.03.2020: Mann W 712/75 + 3,5 L Liqui Moly 5W-30 (fatura 4547)"
+  ],
+  "related": [
+   "oil_pump",
+   "oil_pan"
+  ],
+  "sources": [
+   "fatura 4547 (11.03.2020)",
+   "opelbook: main/service/raspolozhenie-uzlov-i-agregatov-v-motornom-otseke (img astra_0739, 0740)"
+  ],
+  "anchors": [
+   "anchor__oil_filter__in",
+   "anchor__oil_filter__out"
+  ]
+ },
+ {
+  "id": "crank_pulley",
+  "mesh": "part_crank_pulley",
+  "name_tr": "Krank kasnağı (aksesuar kayışı)",
+  "system": "engine_mech",
+  "location_tr": "Motorun sağ ucu, en dışta, alt",
+  "function_tr": "Krank milinin dönüşünü aksesuar kayışıyla alternatöre ve klima kompresörüne aktarır.",
+  "description_tr": "Titreşim sönümleyicili kasnak. Arkasında triger kayışını süren krank dişlisi var (aynı milde).",
+  "specs": [
+   {
+    "label": "Krank kasnak/dişli cıvatası",
+    "value": "95 Nm + 30° + 15° (cıvata değişir)",
+    "verified": true,
+    "source": "opelbook: power/engine-2/tehnicheskie-dannye, tork tablosu (img astra_0994, 0995, 0997) (1.4/1.6/1.8)"
+   },
+   {
+    "label": "Rölanti devri",
+    "value": "828 d/dk (ölçülen)",
+    "verified": true,
+    "source": "egzoz muayenesi 4545 (11.01.2016, 81 869 km)"
+   }
+  ],
+  "part_numbers": [],
+  "symptoms_tr": [
+   "Sönümleyici kauçuğu ayrılırsa titreşim ve kayış atlaması"
+  ],
+  "history_tr": [],
+  "related": [
+   "aux_belt",
+   "timing_belt",
+   "crank_sensor"
+  ],
+  "sources": [
+   "opelbook: power/engine-2/tehnicheskie-dannye, tork tablosu (img astra_0994, 0995, 0997)",
+   "egzoz muayenesi 4545 (11.01.2016, 81 869 km)"
+  ],
+  "anchors": []
+ },
+ {
+  "id": "crank_sensor",
+  "mesh": "part_crank_sensor",
+  "name_tr": "Krank mili konum (devir) sensörü",
+  "system": "ignition",
+  "location_tr": "Motorun sağ ön alt tarafı, krank kasnağının yanında (yaklaşık konum)",
+  "function_tr": "Krank milinin konumunu ve devrini motor beynine bildirir; ateşleme ve enjeksiyon zamanlaması buna göre yapılır.",
+  "description_tr": "Endüktif sensör. Arızalanırsa motor marşa basınca dönüyor ama çalışmıyor. Model konumu yaklaşık, doğrulanmadı.",
+  "specs": [
+   {
+    "label": "Sensör braketi cıvatası",
+    "value": "8 Nm",
+    "verified": false,
+    "source": "opelbook engine-1 (SOHC) tablosu img astra_0922 — DOHC için doğrulanmadı"
+   }
+  ],
+  "part_numbers": [],
+  "symptoms_tr": [
+   "Motor marşta dönüyor ama hiç çalışmıyor",
+   "Sıcakken aniden stop etme",
+   "Devir saati ibresi düşüyor"
+  ],
+  "history_tr": [],
+  "related": [
+   "ecu",
+   "ignition_module",
+   "crank_pulley"
+  ],
+  "sources": [
+   "opelbook: power/fuel/sistemy-vpryska-obschie-svedeniya (Multec S şeması, img astra_1212)"
+  ],
+  "anchors": [
+   "anchor__crank_sensor__conn"
+  ]
+ },
+ {
+  "id": "cam_sensor",
+  "mesh": "part_cam_sensor",
+  "name_tr": "Eksantrik konum sensörü",
+  "system": "ignition",
+  "location_tr": "Silindir kapağının triger ucu, eksantrik dişlisinin yanında (yaklaşık)",
+  "function_tr": "Hangi silindirin sıkıştırma zamanında olduğunu belirler (sıralı enjeksiyon için).",
+  "description_tr": "Triger kayışı sökülürken 2 cıvatası sökülen sensör (opelbook 7.6б).",
+  "specs": [
+   {
+    "label": "Cıvatalar",
+    "value": "8 Nm",
+    "verified": true,
+    "source": "opelbook: power/engine-2/tehnicheskie-dannye, tork tablosu (img astra_0994, 0995, 0997)"
+   }
+  ],
+  "part_numbers": [],
+  "symptoms_tr": [
+   "Arıza lambası, zor ilk çalışma"
+  ],
+  "history_tr": [],
+  "related": [
+   "ecu",
+   "cam_pulley_exhaust"
+  ],
+  "sources": [
+   "opelbook: power/engine-2/zubchatyy-remen-privoda-raspredvala-snyatie-i-ustanovka",
+   "opelbook: power/fuel/sistemy-vpryska-obschie-svedeniya (Multec S şeması, img astra_1212)",
+   "opelbook: power/engine-2/tehnicheskie-dannye, tork tablosu (img astra_0994, 0995, 0997)"
+  ],
+  "anchors": [
+   "anchor__cam_sensor__conn"
+  ]
+ },
+ {
+  "id": "timing_belt",
+  "mesh": "part_timing_belt",
+  "name_tr": "Triger kayışı",
+  "system": "engine_mech",
+  "location_tr": "Motorun sağ ucu, plastik triger kapaklarının içinde",
+  "function_tr": "Krank milini iki eksantrik miline 2:1 oranında bağlar; devirdaim pompasını da döndürür.",
+  "description_tr": "Dişli kauçuk kayış. Z16XE'de kayış koparsa supaplar pistonlara çarpar (motor hasarı). Değişim aralığı 4 yıl / 60 000 km.",
+  "specs": [
+   {
+    "label": "Değişim aralığı",
+    "value": "4 yıl / 60 000 km (hangisi önce gelirse)",
+    "verified": true,
+    "source": "servis kitapçığı 4515–4517 (docs/02 §F)"
+   },
+   {
+    "label": "Gergi cıvatası",
+    "value": "20 Nm",
+    "verified": true,
+    "source": "opelbook: power/engine-2/tehnicheskie-dannye, tork tablosu (img astra_0994, 0995, 0997)"
+   },
+   {
+    "label": "Avara (yönlendirme makarası) cıvatası",
+    "value": "25 Nm",
+    "verified": true,
+    "source": "opelbook: power/engine-2/tehnicheskie-dannye, tork tablosu (img astra_0994, 0995, 0997)"
+   },
+   {
+    "label": "Eksantrik dişli cıvatası",
+    "value": "50 Nm + 60° + 15° (cıvata değişir)",
+    "verified": true,
+    "source": "opelbook: power/engine-2/tehnicheskie-dannye, tork tablosu (img astra_0994, 0995, 0997)"
+   },
+   {
+    "label": "Ayar işaretleri",
+    "value": "Eksantrik dişli işaretleri kafa üst yüzeyi hizasında; krank işareti yağ pompası gövdesindeki işarette",
+    "verified": true,
+    "source": "opelbook: power/engine-2/zubchatyy-remen-privoda-raspredvala-snyatie-i-ustanovka"
+   }
+  ],
+  "part_numbers": [
+   {
+    "number": "95518060",
+    "brand": "Opel/GM (triger seti)",
+    "verified": true,
+    "source": "fatura 4542 (Dresen, 25.06.2015, 72 224 km)"
+   }
+  ],
+  "symptoms_tr": [
+   "Kayış sesi, çatlak veya diş kaybı",
+   "Koparsa motor anında durur ve supaplar hasar görür"
+  ],
+  "history_tr": [
+   "25.06.2015, 72 224 km: triger seti, gergi, avara ve devirdaim pompası değişti (Dresen, orijinal parça, fatura 4542)",
+   "Kullanıcıya göre silindir kapak contası tamirinde triger seti ve devirdaim tekrar değişti (tarih ve km belgesiz)",
+   "Uyarı: belgeli son değişim 2015 — aralık aşılmış olabilir (docs/02 §G1)"
+  ],
+  "related": [
+   "timing_belt_tensioner",
+   "timing_belt_idler",
+   "cam_pulley_intake",
+   "cam_pulley_exhaust",
+   "water_pump",
+   "crank_pulley"
+  ],
+  "sources": [
+   "opelbook: power/engine-2/zubchatyy-remen-privoda-raspredvala-snyatie-i-ustanovka",
+   "opelbook: power/engine-2/tehnicheskie-dannye, tork tablosu (img astra_0994, 0995, 0997)",
+   "fatura 4542 (Dresen, 25.06.2015, 72 224 km)",
+   "servis kitapçığı 4515–4517 (docs/02 §F)"
+  ],
+  "anchors": []
+ },
+ {
+  "id": "timing_belt_tensioner",
+  "mesh": "part_timing_belt_tensioner",
+  "name_tr": "Triger kayışı gergisi (otomatik)",
+  "system": "engine_mech",
+  "location_tr": "Triger kapağı içinde, emme tarafı",
+  "function_tr": "Kayışın doğru gerginlikte kalmasını sağlar.",
+  "description_tr": "Otomatik gergi; yeni kayışta ibre plakadaki çentikle, eski kayışta çentiğin 4 mm solunda ayarlanır.",
+  "specs": [
+   {
+    "label": "Cıvata",
+    "value": "20 Nm",
+    "verified": true,
+    "source": "opelbook: power/engine-2/tehnicheskie-dannye, tork tablosu (img astra_0994, 0995, 0997)"
+   }
+  ],
+  "part_numbers": [
+   {
+    "number": "95518060",
+    "brand": "Opel/GM (triger seti içinde)",
+    "verified": true,
+    "source": "fatura 4542 (Dresen, 25.06.2015, 72 224 km)"
+   }
+  ],
+  "symptoms_tr": [
+   "Gergi rulmanından uğultu"
+  ],
+  "history_tr": [
+   "25.06.2015, 72 224 km: triger seti, gergi, avara ve devirdaim pompası değişti (Dresen, orijinal parça, fatura 4542)",
+   "Kullanıcıya göre silindir kapak contası tamirinde triger seti ve devirdaim tekrar değişti (tarih ve km belgesiz)"
+  ],
+  "related": [
+   "timing_belt"
+  ],
+  "sources": [
+   "opelbook: power/engine-2/zubchatyy-remen-privoda-raspredvala-snyatie-i-ustanovka",
+   "opelbook: power/engine-2/tehnicheskie-dannye, tork tablosu (img astra_0994, 0995, 0997)",
+   "fatura 4542 (Dresen, 25.06.2015, 72 224 km)"
+  ],
+  "anchors": []
+ },
+ {
+  "id": "timing_belt_idler",
+  "mesh": "part_timing_belt_idler",
+  "name_tr": "Triger avara makarası",
+  "system": "engine_mech",
+  "location_tr": "Triger kapağı içinde, egzoz tarafı",
+  "function_tr": "Kayışı yönlendirir.",
+  "description_tr": "Rulmanlı düz makara; konumu yaklaşık.",
+  "specs": [
+   {
+    "label": "Cıvata",
+    "value": "25 Nm",
+    "verified": true,
+    "source": "opelbook: power/engine-2/tehnicheskie-dannye, tork tablosu (img astra_0994, 0995, 0997)"
+   }
+  ],
+  "part_numbers": [
+   {
+    "number": "95518060",
+    "brand": "Opel/GM (triger seti içinde)",
+    "verified": true,
+    "source": "fatura 4542 (Dresen, 25.06.2015, 72 224 km)"
+   }
+  ],
+  "symptoms_tr": [
+   "Rulman sesi"
+  ],
+  "history_tr": [
+   "25.06.2015, 72 224 km: triger seti, gergi, avara ve devirdaim pompası değişti (Dresen, orijinal parça, fatura 4542)",
+   "Kullanıcıya göre silindir kapak contası tamirinde triger seti ve devirdaim tekrar değişti (tarih ve km belgesiz)"
+  ],
+  "related": [
+   "timing_belt"
+  ],
+  "sources": [
+   "opelbook: power/engine-2/tehnicheskie-dannye, tork tablosu (img astra_0994, 0995, 0997)",
+   "fatura 4542 (Dresen, 25.06.2015, 72 224 km)"
+  ],
+  "anchors": []
+ },
+ {
+  "id": "cam_pulley_intake",
+  "mesh": "part_cam_pulley_intake",
+  "name_tr": "Emme eksantrik dişlisi",
+  "system": "engine_mech",
+  "location_tr": "Triger üst kapağının içinde (gizli, modellendi)",
+  "function_tr": "Triger kayışından gelen dönüşü eksantrik miline verir (krankın yarı devri).",
+  "description_tr": "Dişli kasnak; ayar işareti kafa üst yüzeyiyle hizalanır.",
+  "specs": [
+   {
+    "label": "Cıvata",
+    "value": "50 Nm + 60° + 15° (cıvata değişir)",
+    "verified": true,
+    "source": "opelbook: power/engine-2/tehnicheskie-dannye, tork tablosu (img astra_0994, 0995, 0997)"
+   },
+   {
+    "label": "Devir oranı",
+    "value": "Krank devrinin 1/2'si",
+    "verified": true,
+    "source": "4 zamanlı motor ilkesi"
+   }
+  ],
+  "part_numbers": [],
+  "symptoms_tr": [
+   "Kayış atlamışsa işaretler kayar: güç kaybı, çalışmama"
+  ],
+  "history_tr": [],
+  "related": [
+   "timing_belt",
+   "cam_sensor"
+  ],
+  "sources": [
+   "opelbook: power/engine-2/zubchatyy-remen-privoda-raspredvala-snyatie-i-ustanovka",
+   "opelbook: power/engine-2/tehnicheskie-dannye, tork tablosu (img astra_0994, 0995, 0997)"
+  ],
+  "anchors": []
+ },
+ {
+  "id": "cam_pulley_exhaust",
+  "mesh": "part_cam_pulley_exhaust",
+  "name_tr": "Egzoz eksantrik dişlisi",
+  "system": "engine_mech",
+  "location_tr": "Triger üst kapağının içinde (gizli, modellendi)",
+  "function_tr": "Triger kayışından gelen dönüşü eksantrik miline verir (krankın yarı devri).",
+  "description_tr": "Dişli kasnak; ayar işareti kafa üst yüzeyiyle hizalanır.",
+  "specs": [
+   {
+    "label": "Cıvata",
+    "value": "50 Nm + 60° + 15° (cıvata değişir)",
+    "verified": true,
+    "source": "opelbook: power/engine-2/tehnicheskie-dannye, tork tablosu (img astra_0994, 0995, 0997)"
+   },
+   {
+    "label": "Devir oranı",
+    "value": "Krank devrinin 1/2'si",
+    "verified": true,
+    "source": "4 zamanlı motor ilkesi"
+   }
+  ],
+  "part_numbers": [],
+  "symptoms_tr": [
+   "Kayış atlamışsa işaretler kayar: güç kaybı, çalışmama"
+  ],
+  "history_tr": [],
+  "related": [
+   "timing_belt",
+   "cam_sensor"
+  ],
+  "sources": [
+   "opelbook: power/engine-2/zubchatyy-remen-privoda-raspredvala-snyatie-i-ustanovka",
+   "opelbook: power/engine-2/tehnicheskie-dannye, tork tablosu (img astra_0994, 0995, 0997)"
+  ],
+  "anchors": []
+ },
+ {
+  "id": "timing_cover_upper",
+  "mesh": "part_timing_cover_upper",
+  "name_tr": "Triger kapağı (üst)",
+  "system": "engine_mech",
+  "location_tr": "Motorun sağ ucu, üstte",
+  "function_tr": "Eksantrik dişlilerini ve kayışın üst kısmını tozdan korur.",
+  "description_tr": "Plastik kapak.",
+  "specs": [
+   {
+    "label": "Kapak cıvataları",
+    "value": "3 Nm (üst ve alt), arka kapak 6 Nm",
+    "verified": false,
+    "source": "opelbook: power/engine-2/tehnicheskie-dannye, tork tablosu (img astra_0994, 0995, 0997) — tablo bölümü kesin seçilemedi, doğrulanmadı"
+   }
+  ],
+  "part_numbers": [],
+  "symptoms_tr": [],
+  "history_tr": [],
+  "related": [
+   "timing_belt",
+   "timing_cover_lower"
+  ],
+  "sources": [
+   "opelbook: power/engine-2/tehnicheskie-dannye, tork tablosu (img astra_0994, 0995, 0997)",
+   "foto 4602 / 4603 / 4604"
+  ],
+  "anchors": []
+ },
+ {
+  "id": "timing_cover_lower",
+  "mesh": "part_timing_cover_lower",
+  "name_tr": "Triger kapağı (alt)",
+  "system": "engine_mech",
+  "location_tr": "Motorun sağ ucu, altta, krank kasnağının arkasında",
+  "function_tr": "Krank dişlisi, devirdaim ve kayışın alt kısmını korur.",
+  "description_tr": "Plastik kapak; sökmek için krank kasnağı sökülür.",
+  "specs": [
+   {
+    "label": "Kapak cıvataları",
+    "value": "3 Nm",
+    "verified": false,
+    "source": "opelbook: power/engine-2/tehnicheskie-dannye, tork tablosu (img astra_0994, 0995, 0997) — doğrulanmadı"
+   }
+  ],
+  "part_numbers": [],
+  "symptoms_tr": [],
+  "history_tr": [],
+  "related": [
+   "timing_belt",
+   "timing_cover_upper",
+   "crank_pulley"
+  ],
+  "sources": [
+   "opelbook: power/engine-2/tehnicheskie-dannye, tork tablosu (img astra_0994, 0995, 0997)"
+  ],
+  "anchors": []
+ },
+ {
+  "id": "water_pump",
+  "mesh": "part_water_pump",
+  "name_tr": "Devirdaim (su) pompası",
+  "system": "cooling",
+  "location_tr": "Motorun sağ ucu, triger kayışıyla tahrikli, arka-alt",
+  "function_tr": "Antifrizi motor, radyatör ve kalorifer peteği arasında dolaştırır.",
+  "description_tr": "Triger kayışıyla döner; bu yüzden triger değişiminde birlikte değişir.",
+  "specs": [
+   {
+    "label": "Pompa cıvataları",
+    "value": "8 Nm",
+    "verified": false,
+    "source": "opelbook engine-1 (SOHC) tablosu img astra_0922 — DOHC için doğrulanmadı"
+   },
+   {
+    "label": "Soğutma sıvısı kapasitesi",
+    "value": "6,3 L (1.6 DOHC)",
+    "verified": true,
+    "source": "opelbook: main/service/tehnicheskie-dannye-avtomobilya"
+   }
+  ],
+  "part_numbers": [
+   {
+    "number": "93182038",
+    "brand": "Opel/GM",
+    "verified": true,
+    "source": "fatura 4542 (Dresen, 25.06.2015, 72 224 km)"
+   },
+   {
+    "number": "93169256",
+    "brand": "Opel/GM (conta)",
+    "verified": true,
+    "source": "fatura 4542 (Dresen, 25.06.2015, 72 224 km)"
+   },
+   {
+    "number": "24447224",
+    "brand": "Opel/GM (cıvata)",
+    "verified": true,
+    "source": "fatura 4542 (Dresen, 25.06.2015, 72 224 km)"
+   }
+  ],
+  "symptoms_tr": [
+   "Pompa keçesinden damlama",
+   "Rulman sesi",
+   "Hararet"
+  ],
+  "history_tr": [
+   "25.06.2015, 72 224 km: triger seti, gergi, avara ve devirdaim pompası değişti (Dresen, orijinal parça, fatura 4542)",
+   "Kullanıcıya göre silindir kapak contası tamirinde triger seti ve devirdaim tekrar değişti (tarih ve km belgesiz)"
+  ],
+  "related": [
+   "timing_belt",
+   "thermostat_housing",
+   "upper_radiator_hose"
+  ],
+  "sources": [
+   "opelbook: power/engine-2/opisanie-dvigateley",
+   "fatura 4542 (Dresen, 25.06.2015, 72 224 km)",
+   "opelbook: main/service/tehnicheskie-dannye-avtomobilya"
+  ],
+  "anchors": [
+   "anchor__water_pump__in",
+   "anchor__water_pump__out"
+  ]
+ },
+ {
+  "id": "aux_belt",
+  "mesh": "part_aux_belt",
+  "name_tr": "Aksesuar (V-kanallı) kayış",
+  "system": "electrical",
+  "location_tr": "Motorun sağ ucu, en dışta",
+  "function_tr": "Krank kasnağından alternatöre ve klima kompresörüne güç aktarır.",
+  "description_tr": "Kanallı (poly-V) kayış, otomatik gergili. Yönlendirme tam doğrulanmadı (alternatör ve kompresör konumu yaklaşık).",
+  "specs": [
+   {
+    "label": "Gergi–alternatör desteği cıvatası",
+    "value": "35 Nm",
+    "verified": true,
+    "source": "opelbook: power/engine-2/tehnicheskie-dannye, tork tablosu (img astra_0994, 0995, 0997)"
+   }
+  ],
+  "part_numbers": [],
+  "symptoms_tr": [
+   "Soğuk çalışmada ötme",
+   "Kayış çatlakları",
+   "Akü şarj lambası (kayış koparsa)"
+  ],
+  "history_tr": [],
+  "related": [
+   "crank_pulley",
+   "alternator",
+   "ac_compressor",
+   "aux_belt_tensioner"
+  ],
+  "sources": [
+   "opelbook: power/starter/natyazhitel-remnya-privoda-generatora-snyatie-i-ustanovka",
+   "opelbook: power/engine-2/tehnicheskie-dannye, tork tablosu (img astra_0994, 0995, 0997)",
+   "opelbook: power/starter/generator-snyatie-i-ustanovka"
+  ],
+  "anchors": []
+ },
+ {
+  "id": "aux_belt_tensioner",
+  "mesh": "part_aux_belt_tensioner",
+  "name_tr": "Aksesuar kayışı gergisi",
+  "system": "electrical",
+  "location_tr": "Alternatör desteği üzerinde",
+  "function_tr": "Kayışı yay kuvvetiyle gergin tutar.",
+  "description_tr": "Sökmek için sağ ön tekerlek ve hava filtresi sökülür; pimleri destek deliklerine oturur.",
+  "specs": [
+   {
+    "label": "Cıvata",
+    "value": "35 Nm",
+    "verified": true,
+    "source": "opelbook: power/engine-2/tehnicheskie-dannye, tork tablosu (img astra_0994, 0995, 0997)"
+   }
+  ],
+  "part_numbers": [],
+  "symptoms_tr": [
+   "Gergi yayı zayıflarsa kayış öter"
+  ],
+  "history_tr": [],
+  "related": [
+   "aux_belt",
+   "alternator_bracket"
+  ],
+  "sources": [
+   "opelbook: power/starter/natyazhitel-remnya-privoda-generatora-snyatie-i-ustanovka",
+   "opelbook: power/engine-2/tehnicheskie-dannye, tork tablosu (img astra_0994, 0995, 0997)"
+  ],
+  "anchors": []
+ },
+ {
+  "id": "alternator",
+  "mesh": "part_alternator",
+  "name_tr": "Alternatör (şarj dinamosu)",
+  "system": "electrical",
+  "location_tr": "Motorun sağ önü, alt kısımda, krank kasnağının önünde (konum yaklaşık, doğrulanmadı)",
+  "function_tr": "Motor çalışırken elektrik üretir, aküyü şarj eder.",
+  "description_tr": "Aksesuar kayışıyla döner. Arkada B+ kalın kablo ucu ve şarj lambası (D+) bağlantısı var. Konum: opelbook sökme adımları (üst cıvata + bloğa bağlı destek, klimalı modelde aşağı doğru çıkarılır) ve docs/05 haritasına göre; fotoğraflarda görünmüyor.",
+  "specs": [
+   {
+    "label": "Alt bağlantı cıvatası",
+    "value": "35 Nm",
+    "verified": true,
+    "source": "TIS Vectra-B: Coolant Flange, Remove and Install (X16XEL w/o secondary air, Y16XE, Z16XE) (Vectra-B Z16XE)"
+   },
+   {
+    "label": "Üst bağlantı cıvatası",
+    "value": "20 Nm",
+    "verified": true,
+    "source": "TIS Vectra-B: Coolant Flange, Remove and Install (X16XEL w/o secondary air, Y16XE, Z16XE) (Vectra-B Z16XE)"
+   },
+   {
+    "label": "Destek (support) cıvataları",
+    "value": "35 Nm",
+    "verified": true,
+    "source": "TIS Vectra-B: Coolant Flange, Remove and Install (X16XEL w/o secondary air, Y16XE, Z16XE)"
+   }
+  ],
+  "part_numbers": [],
+  "symptoms_tr": [
+   "Şarj lambası yanıyor",
+   "Akü sürekli boşalıyor",
+   "Rulman uğultusu"
+  ],
+  "history_tr": [],
+  "related": [
+   "aux_belt",
+   "alternator_bracket",
+   "battery"
+  ],
+  "sources": [
+   "opelbook: power/starter/generator-snyatie-i-ustanovka",
+   "TIS Vectra-B: Coolant Flange, Remove and Install (X16XEL w/o secondary air, Y16XE, Z16XE)"
+  ],
+  "anchors": [
+   "anchor__alternator__b_plus",
+   "anchor__alternator__d_plus",
+   "anchor__alternator__gnd"
+  ]
+ },
+ {
+  "id": "alternator_bracket",
+  "mesh": "part_alternator_bracket",
+  "name_tr": "Alternatör ve kompresör desteği",
+  "system": "electrical",
+  "location_tr": "Blok önü, sağ",
+  "function_tr": "Alternatörü, kayış gergisini ve klima kompresörünü bloğa bağlar.",
+  "description_tr": "Döküm alüminyum destek; şekli yaklaşık.",
+  "specs": [
+   {
+    "label": "Destek cıvataları",
+    "value": "35 Nm",
+    "verified": true,
+    "source": "TIS Vectra-B: Coolant Flange, Remove and Install (X16XEL w/o secondary air, Y16XE, Z16XE)"
+   }
+  ],
+  "part_numbers": [],
+  "symptoms_tr": [],
+  "history_tr": [],
+  "related": [
+   "alternator",
+   "ac_compressor",
+   "aux_belt_tensioner"
+  ],
+  "sources": [
+   "opelbook: power/starter/generator-snyatie-i-ustanovka",
+   "TIS Vectra-B: Coolant Flange, Remove and Install (X16XEL w/o secondary air, Y16XE, Z16XE)"
+  ],
+  "anchors": []
+ },
+ {
+  "id": "ac_compressor",
+  "mesh": "part_ac_compressor",
+  "name_tr": "Klima kompresörü",
+  "system": "hvac",
+  "location_tr": "Motorun önü, sağ alt (konum yaklaşık, doğrulanmadı)",
+  "function_tr": "Klima gazını (R134a) sıkıştırıp devrede dolaştırır.",
+  "description_tr": "Elektromanyetik kavramalı; klima açılınca kavrama çeker. Araçta RPO C60 manuel klima var, etiket: R134a 600 g.",
+  "specs": [
+   {
+    "label": "Soğutucu",
+    "value": "R134a, 600 g",
+    "verified": true,
+    "source": "foto 4605 etiket (docs/02 §A)"
+   }
+  ],
+  "part_numbers": [],
+  "symptoms_tr": [
+   "Klima soğutmuyor: gaz eksik veya kavrama arızası",
+   "Kavrama çekince ses"
+  ],
+  "history_tr": [],
+  "related": [
+   "aux_belt",
+   "alternator_bracket"
+  ],
+  "sources": [
+   "docs/02-foto-analiz-raporu.md",
+   "foto 4605"
+  ],
+  "anchors": [
+   "anchor__ac_compressor__clutch",
+   "anchor__ac_compressor__suction",
+   "anchor__ac_compressor__discharge"
+  ]
+ },
+ {
+  "id": "starter",
+  "mesh": "part_starter",
+  "name_tr": "Marş motoru",
+  "system": "electrical",
+  "location_tr": "Motorun arkası, şanzıman tarafı, emme manifoldunun altında",
+  "function_tr": "Kontak III konumunda motoru döndürüp çalıştırır.",
+  "description_tr": "Solenoid (otomatik şalter) üstünde. Sökmek için emme manifoldu altındaki braket sökülür.",
+  "specs": [],
+  "part_numbers": [],
+  "symptoms_tr": [
+   "Tık sesi gelip dönmüyor: solenoid veya akü",
+   "Yavaş dönüyor: akü/kablo"
+  ],
+  "history_tr": [],
+  "related": [
+   "battery",
+   "engine_block"
+  ],
+  "sources": [
+   "opelbook: power/starter/starter-snyatie-i-ustanovka",
+   "TIS Astra-G: Knock Sensor, Remove and Install"
+  ],
+  "anchors": [
+   "anchor__starter__b_plus",
+   "anchor__starter__solenoid",
+   "anchor__starter__gnd"
+  ]
+ },
+ {
+  "id": "knock_sensor",
+  "mesh": "part_knock_sensor",
+  "name_tr": "Vuruntu sensörü",
+  "system": "ignition",
+  "location_tr": "Blok arkası, emme manifoldunun altında, marş motorunun üstü",
+  "function_tr": "Vuruntuyu (erken patlama) algılar; motor beyni ateşleme avansını geri çeker.",
+  "description_tr": "Piezoelektrik sensör. Montajda pul kullanılmaz, temas yüzeyi temiz olmalı.",
+  "specs": [
+   {
+    "label": "Sıkma torku",
+    "value": "20 Nm",
+    "verified": true,
+    "source": "TIS Astra-G: Knock Sensor, Remove and Install"
+   }
+  ],
+  "part_numbers": [],
+  "symptoms_tr": [
+   "Arıza lambası, güç kaybı"
+  ],
+  "history_tr": [],
+  "related": [
+   "ecu",
+   "starter"
+  ],
+  "sources": [
+   "TIS Astra-G: Knock Sensor, Remove and Install"
+  ],
+  "anchors": [
+   "anchor__knock_sensor__conn"
+  ]
+ },
+ {
+  "id": "ignition_module",
+  "mesh": "part_ignition_module",
+  "name_tr": "Ateşleme kaseti (DIS, 4 bobinli modül)",
+  "system": "ignition",
+  "location_tr": "Motorun tam üstü, iki kam kapağının arasında, doğrudan bujilerin üzerinde",
+  "function_tr": "Motor beyninden gelen sinyalle her buji için yüksek gerilim üretir. Buji kablosu yoktur.",
+  "description_tr": "4 bobin tek gövdede, doğrudan bujilere oturur. Soket sol uçta (şanzıman tarafı). Sökerken üst taraftaki dişli deliklere M8 cıvata takılıp çekilir. Z16XE'nin bilinen zayıf noktası.",
+  "specs": [
+   {
+    "label": "Bağlantı cıvataları",
+    "value": "8 Nm",
+    "verified": true,
+    "source": "opelbook: power/ignition/tehnicheskie-dannye (img astra_1318); forum (astra-g.de / motor-talk), docs/03; Vectra-B TIS (koordinatör notu; aynı kaset tipi)"
+   },
+   {
+    "label": "Ateşleme sırası",
+    "value": "1-3-4-2",
+    "verified": true,
+    "source": "opelbook: power/ignition/tehnicheskie-dannye (img astra_1318)"
+   },
+   {
+    "label": "Sistem",
+    "value": "Dağıtıcısız; bobinleri motor beyni sürer",
+    "verified": true,
+    "source": "opelbook: power/ignition/tehnicheskie-dannye (img astra_1318); opelbook: power/ignition/sistema-zazhiganiya-obschie-svedeniya"
+   }
+  ],
+  "part_numbers": [],
+  "symptoms_tr": [
+   "Tekleme, özellikle yağmurlu/nemli havada",
+   "Arıza lambası yanıp sönüyor (ateşleme kaçırma)",
+   "Kaset gövdesinde çatlak veya yanık izi"
+  ],
+  "history_tr": [
+   "23.01.2020, 103 050 km: ateşleme bobini (kaset) değişti, hata kaydı silindi (4546)"
+  ],
+  "related": [
+   "spark_plug_1",
+   "spark_plug_2",
+   "spark_plug_3",
+   "spark_plug_4",
+   "ecu",
+   "cam_cover_intake",
+   "cam_cover_exhaust"
+  ],
+  "sources": [
+   "opelbook: power/ignition/tehnicheskie-dannye (img astra_1318)",
+   "opelbook: power/ignition/blok-zazhiganiya-snyatie-i-ustanovka",
+   "opelbook: power/ignition/sistema-zazhiganiya-obschie-svedeniya",
+   "muayene + fatura 4546 (23.01.2020, 103 050 km)",
+   "foto 4602 / 4603 / 4604"
+  ],
+  "anchors": [
+   "anchor__ignition_module__conn",
+   "anchor__ignition_module__gnd_e3"
+  ]
+ },
+ {
+  "id": "spark_plug_1",
+  "mesh": "part_spark_plug_1",
+  "name_tr": "Buji, 1. silindir",
+  "system": "ignition",
+  "location_tr": "Ateşleme kasetinin altında, kafanın ortasında; 1. silindir (triger tarafı, en sağ)",
+  "function_tr": "Yanma odasındaki hava-yakıt karışımını kıvılcımla ateşler.",
+  "description_tr": "Ateşleme kaseti söküldükten sonra 16 mm buji lokmasıyla sökülür.",
+  "specs": [
+   {
+    "label": "Sıkma torku",
+    "value": "25 Nm",
+    "verified": true,
+    "source": "forum (astra-g.de / motor-talk), docs/03; Vectra-B TIS (koordinatör notu; aynı kaset tipi)"
+   },
+   {
+    "label": "Tip",
+    "value": "Champion RC10DMC (kılavuzun genel Astra G satırı)",
+    "verified": false,
+    "source": "opelbook: main/service/tehnicheskie-dannye-avtomobilya — Z16XE'ye özgü olduğu doğrulanmadı"
+   },
+   {
+    "label": "Tırnak aralığı",
+    "value": "Ayarlanmaz (çok elektrotlu)",
+    "verified": false,
+    "source": "opelbook: main/service/tehnicheskie-dannye-avtomobilya"
+   },
+   {
+    "label": "Değişim aralığı",
+    "value": "4 yıl / 60 000 km",
+    "verified": true,
+    "source": "servis kitapçığı 4515–4517 (docs/02 §F)"
+   },
+   {
+    "label": "Ateşleme sırası",
+    "value": "1-3-4-2",
+    "verified": true,
+    "source": "opelbook: power/ignition/tehnicheskie-dannye (img astra_1318)"
+   }
+  ],
+  "part_numbers": [],
+  "symptoms_tr": [
+   "Tekleme",
+   "Zor çalışma",
+   "Yakıt tüketiminde artış"
+  ],
+  "history_tr": [
+   "23.01.2020, 103 050 km: buji seti değişti (4546)",
+   "22.10.2007 ve 20.04.2012 servislerinde buji değişimi (4520/4521)"
+  ],
+  "related": [
+   "ignition_module"
+  ],
+  "sources": [
+   "opelbook: main/service/tehnicheskie-dannye-avtomobilya",
+   "forum (astra-g.de / motor-talk), docs/03",
+   "muayene + fatura 4546 (23.01.2020, 103 050 km)",
+   "servis kitapçığı 4515–4517 (docs/02 §F)"
+  ],
+  "anchors": [
+   "anchor__spark_plug_1__tip",
+   "anchor__spark_plug_1__top"
+  ]
+ },
+ {
+  "id": "spark_plug_2",
+  "mesh": "part_spark_plug_2",
+  "name_tr": "Buji, 2. silindir",
+  "system": "ignition",
+  "location_tr": "Ateşleme kasetinin altında, kafanın ortasında; 2. silindir (ortada)",
+  "function_tr": "Yanma odasındaki hava-yakıt karışımını kıvılcımla ateşler.",
+  "description_tr": "Ateşleme kaseti söküldükten sonra 16 mm buji lokmasıyla sökülür.",
+  "specs": [
+   {
+    "label": "Sıkma torku",
+    "value": "25 Nm",
+    "verified": true,
+    "source": "forum (astra-g.de / motor-talk), docs/03; Vectra-B TIS (koordinatör notu; aynı kaset tipi)"
+   },
+   {
+    "label": "Tip",
+    "value": "Champion RC10DMC (kılavuzun genel Astra G satırı)",
+    "verified": false,
+    "source": "opelbook: main/service/tehnicheskie-dannye-avtomobilya — Z16XE'ye özgü olduğu doğrulanmadı"
+   },
+   {
+    "label": "Tırnak aralığı",
+    "value": "Ayarlanmaz (çok elektrotlu)",
+    "verified": false,
+    "source": "opelbook: main/service/tehnicheskie-dannye-avtomobilya"
+   },
+   {
+    "label": "Değişim aralığı",
+    "value": "4 yıl / 60 000 km",
+    "verified": true,
+    "source": "servis kitapçığı 4515–4517 (docs/02 §F)"
+   },
+   {
+    "label": "Ateşleme sırası",
+    "value": "1-3-4-2",
+    "verified": true,
+    "source": "opelbook: power/ignition/tehnicheskie-dannye (img astra_1318)"
+   }
+  ],
+  "part_numbers": [],
+  "symptoms_tr": [
+   "Tekleme",
+   "Zor çalışma",
+   "Yakıt tüketiminde artış"
+  ],
+  "history_tr": [
+   "23.01.2020, 103 050 km: buji seti değişti (4546)",
+   "22.10.2007 ve 20.04.2012 servislerinde buji değişimi (4520/4521)"
+  ],
+  "related": [
+   "ignition_module"
+  ],
+  "sources": [
+   "opelbook: main/service/tehnicheskie-dannye-avtomobilya",
+   "forum (astra-g.de / motor-talk), docs/03",
+   "muayene + fatura 4546 (23.01.2020, 103 050 km)",
+   "servis kitapçığı 4515–4517 (docs/02 §F)"
+  ],
+  "anchors": [
+   "anchor__spark_plug_2__tip",
+   "anchor__spark_plug_2__top"
+  ]
+ },
+ {
+  "id": "spark_plug_3",
+  "mesh": "part_spark_plug_3",
+  "name_tr": "Buji, 3. silindir",
+  "system": "ignition",
+  "location_tr": "Ateşleme kasetinin altında, kafanın ortasında; 3. silindir (ortada)",
+  "function_tr": "Yanma odasındaki hava-yakıt karışımını kıvılcımla ateşler.",
+  "description_tr": "Ateşleme kaseti söküldükten sonra 16 mm buji lokmasıyla sökülür.",
+  "specs": [
+   {
+    "label": "Sıkma torku",
+    "value": "25 Nm",
+    "verified": true,
+    "source": "forum (astra-g.de / motor-talk), docs/03; Vectra-B TIS (koordinatör notu; aynı kaset tipi)"
+   },
+   {
+    "label": "Tip",
+    "value": "Champion RC10DMC (kılavuzun genel Astra G satırı)",
+    "verified": false,
+    "source": "opelbook: main/service/tehnicheskie-dannye-avtomobilya — Z16XE'ye özgü olduğu doğrulanmadı"
+   },
+   {
+    "label": "Tırnak aralığı",
+    "value": "Ayarlanmaz (çok elektrotlu)",
+    "verified": false,
+    "source": "opelbook: main/service/tehnicheskie-dannye-avtomobilya"
+   },
+   {
+    "label": "Değişim aralığı",
+    "value": "4 yıl / 60 000 km",
+    "verified": true,
+    "source": "servis kitapçığı 4515–4517 (docs/02 §F)"
+   },
+   {
+    "label": "Ateşleme sırası",
+    "value": "1-3-4-2",
+    "verified": true,
+    "source": "opelbook: power/ignition/tehnicheskie-dannye (img astra_1318)"
+   }
+  ],
+  "part_numbers": [],
+  "symptoms_tr": [
+   "Tekleme",
+   "Zor çalışma",
+   "Yakıt tüketiminde artış"
+  ],
+  "history_tr": [
+   "23.01.2020, 103 050 km: buji seti değişti (4546)",
+   "22.10.2007 ve 20.04.2012 servislerinde buji değişimi (4520/4521)"
+  ],
+  "related": [
+   "ignition_module"
+  ],
+  "sources": [
+   "opelbook: main/service/tehnicheskie-dannye-avtomobilya",
+   "forum (astra-g.de / motor-talk), docs/03",
+   "muayene + fatura 4546 (23.01.2020, 103 050 km)",
+   "servis kitapçığı 4515–4517 (docs/02 §F)"
+  ],
+  "anchors": [
+   "anchor__spark_plug_3__tip",
+   "anchor__spark_plug_3__top"
+  ]
+ },
+ {
+  "id": "spark_plug_4",
+  "mesh": "part_spark_plug_4",
+  "name_tr": "Buji, 4. silindir",
+  "system": "ignition",
+  "location_tr": "Ateşleme kasetinin altında, kafanın ortasında; 4. silindir (şanzıman tarafı, en sol)",
+  "function_tr": "Yanma odasındaki hava-yakıt karışımını kıvılcımla ateşler.",
+  "description_tr": "Ateşleme kaseti söküldükten sonra 16 mm buji lokmasıyla sökülür.",
+  "specs": [
+   {
+    "label": "Sıkma torku",
+    "value": "25 Nm",
+    "verified": true,
+    "source": "forum (astra-g.de / motor-talk), docs/03; Vectra-B TIS (koordinatör notu; aynı kaset tipi)"
+   },
+   {
+    "label": "Tip",
+    "value": "Champion RC10DMC (kılavuzun genel Astra G satırı)",
+    "verified": false,
+    "source": "opelbook: main/service/tehnicheskie-dannye-avtomobilya — Z16XE'ye özgü olduğu doğrulanmadı"
+   },
+   {
+    "label": "Tırnak aralığı",
+    "value": "Ayarlanmaz (çok elektrotlu)",
+    "verified": false,
+    "source": "opelbook: main/service/tehnicheskie-dannye-avtomobilya"
+   },
+   {
+    "label": "Değişim aralığı",
+    "value": "4 yıl / 60 000 km",
+    "verified": true,
+    "source": "servis kitapçığı 4515–4517 (docs/02 §F)"
+   },
+   {
+    "label": "Ateşleme sırası",
+    "value": "1-3-4-2",
+    "verified": true,
+    "source": "opelbook: power/ignition/tehnicheskie-dannye (img astra_1318)"
+   }
+  ],
+  "part_numbers": [],
+  "symptoms_tr": [
+   "Tekleme",
+   "Zor çalışma",
+   "Yakıt tüketiminde artış"
+  ],
+  "history_tr": [
+   "23.01.2020, 103 050 km: buji seti değişti (4546)",
+   "22.10.2007 ve 20.04.2012 servislerinde buji değişimi (4520/4521)"
+  ],
+  "related": [
+   "ignition_module"
+  ],
+  "sources": [
+   "opelbook: main/service/tehnicheskie-dannye-avtomobilya",
+   "forum (astra-g.de / motor-talk), docs/03",
+   "muayene + fatura 4546 (23.01.2020, 103 050 km)",
+   "servis kitapçığı 4515–4517 (docs/02 §F)"
+  ],
+  "anchors": [
+   "anchor__spark_plug_4__tip",
+   "anchor__spark_plug_4__top"
+  ]
+ },
+ {
+  "id": "thermostat_housing",
+  "mesh": "part_thermostat_housing",
+  "name_tr": "Termostat yuvası",
+  "system": "cooling",
+  "location_tr": "Silindir kapağının ön-sağ ucu (egzoz tarafı, triger ucu), yağ kapağının altında; üst radyatör hortumu buradan çıkar",
+  "function_tr": "Motor ısınınca termostat açılır ve sıcak sıvıyı radyatöre gönderir.",
+  "description_tr": "1.4/1.6 DOHC'de termostat kapağı, kafaya bağlı termostat yuvası parçasının üstüne takılır (opelbook). Fotoğrafta (4602) kalın üst radyatör hortumu (GM 24 413 975 yazılı) kafanın ön-sağ ucundaki bu flanştan çıkıyor.",
+  "specs": [
+   {
+    "label": "Konum",
+    "value": "Kafa ön-sağ ucu (foto 4602 + opelbook)",
+    "verified": true,
+    "source": "foto 4602 / 4603 / 4604; opelbook: power/cooling/termostat-snyatie-i-ustanovka"
+   },
+   {
+    "label": "Açılma sıcaklığı",
+    "value": "—",
+    "verified": false,
+    "source": "kaynak yok, doğrulanmadı"
+   }
+  ],
+  "part_numbers": [],
+  "symptoms_tr": [
+   "Termostat açık kalırsa motor geç ısınır, kalorifer zayıf",
+   "Kapalı kalırsa hararet",
+   "Flanş contasından sızıntı"
+  ],
+  "history_tr": [],
+  "related": [
+   "water_pump",
+   "upper_radiator_hose",
+   "coolant_temp_sensor"
+  ],
+  "sources": [
+   "opelbook: power/cooling/termostat-snyatie-i-ustanovka",
+   "foto 4602 / 4603 / 4604"
+  ],
+  "anchors": [
+   "anchor__thermostat_housing__in",
+   "anchor__thermostat_housing__to_radiator",
+   "anchor__thermostat_housing__to_heater",
+   "anchor__thermostat_housing__bypass"
+  ]
+ },
+ {
+  "id": "coolant_temp_sensor",
+  "mesh": "part_coolant_temp_sensor",
+  "name_tr": "Soğutma sıvısı sıcaklık sensörü",
+  "system": "cooling",
+  "location_tr": "Termostat yuvası üzerinde, kafanın ön-sağ ucu (yaklaşık)",
+  "function_tr": "Motor sıcaklığını motor beynine bildirir (karışım, rölanti, fan).",
+  "description_tr": "NTC sensör. opelbook Multec S şemasında (no. 10) motorun ön-sağında gösteriliyor; 1.4/1.6'da termostat yuvasından sökülür.",
+  "specs": [],
+  "part_numbers": [],
+  "symptoms_tr": [
+   "Soğukta zor çalışma, yüksek tüketim",
+   "Fan zamansız çalışması",
+   "Arıza lambası"
+  ],
+  "history_tr": [],
+  "related": [
+   "ecu",
+   "thermostat_housing"
+  ],
+  "sources": [
+   "opelbook: power/fuel/sistemy-vpryska-obschie-svedeniya (Multec S şeması, img astra_1212)",
+   "opelbook: power/cooling/termostat-snyatie-i-ustanovka"
+  ],
+  "anchors": [
+   "anchor__coolant_temp_sensor__conn"
+  ]
+ },
+ {
+  "id": "coolant_flange",
+  "mesh": "part_coolant_flange",
+  "name_tr": "Soğutma sıvısı flanşı (şanzıman tarafı)",
+  "system": "cooling",
+  "location_tr": "Silindir kapağının sol (şanzıman) ucu, emme tarafına yakın",
+  "function_tr": "Kafadan kalorifer peteğine ve geri dönüşe giden sıvı bağlantısı.",
+  "description_tr": "Contası emme manifoldu flanşıyla ortak (eski tip tek parça, yeni tip delikli/kesilebilir).",
+  "specs": [
+   {
+    "label": "Cıvatalar",
+    "value": "20 Nm",
+    "verified": true,
+    "source": "TIS Vectra-B: Coolant Flange, Remove and Install (X16XEL w/o secondary air, Y16XE, Z16XE)"
+   }
+  ],
+  "part_numbers": [],
+  "symptoms_tr": [
+   "Conta sızıntısı: sol uçta antifriz izi"
+  ],
+  "history_tr": [
+   "Silindir kapak contası tamir edildi (kullanıcı bildirimi; tarih belgede yok, büyük olasılıkla 2024 sonrası)"
+  ],
+  "related": [
+   "cylinder_head",
+   "intake_manifold"
+  ],
+  "sources": [
+   "TIS Vectra-B: Coolant Flange, Remove and Install (X16XEL w/o secondary air, Y16XE, Z16XE)",
+   "foto 4602 / 4603 / 4604"
+  ],
+  "anchors": [
+   "anchor__coolant_flange__heater_out",
+   "anchor__coolant_flange__in"
+  ]
+ },
+ {
+  "id": "upper_radiator_hose",
+  "mesh": "part_upper_radiator_hose",
+  "name_tr": "Üst radyatör hortumu",
+  "system": "cooling",
+  "location_tr": "Termostat yuvasından radyatörün sağ üst ucuna, S kıvrımlı",
+  "function_tr": "Sıcak antifrizi motordan radyatöre taşır.",
+  "description_tr": "Hortum üzerinde 'GM 24 413 975' yazısı okunuyor (foto 4602/4605). Radyatör tarafı Ajan B2'nin radyatörüne bağlanır.",
+  "specs": [
+   {
+    "label": "Yazı",
+    "value": "GM 24 413 975 (TEKLAS)",
+    "verified": true,
+    "source": "foto 4602, 4605"
+   }
+  ],
+  "part_numbers": [
+   {
+    "number": "24413975",
+    "brand": "GM (hortum üzerindeki baskı)",
+    "verified": false,
+    "source": "foto 4605 — parça numarası olduğu doğrulanmadı"
+   }
+  ],
+  "symptoms_tr": [
+   "Hortum şişmesi, çatlak",
+   "Kelepçeden sızıntı"
+  ],
+  "history_tr": [],
+  "related": [
+   "thermostat_housing",
+   "radiator"
+  ],
+  "sources": [
+   "foto 4602 / 4603 / 4604"
+  ],
+  "anchors": [
+   "anchor__upper_radiator_hose__radiator_end"
+  ]
+ },
+ {
+  "id": "intake_manifold",
+  "mesh": "part_intake_manifold",
+  "name_tr": "Emme manifoldu",
+  "system": "intake",
+  "location_tr": "Motorun arkası (torpido tarafı), alçak hazneli",
+  "function_tr": "Gaz kelebeğinden gelen havayı 4 silindire dağıtır.",
+  "description_tr": "Hazne (plenum) + 4 kanal. Z16XE'de plastik olduğu düşünülüyor, doğrulanmadı. Fotoğraflarda rezonatör kutusunun altında kalıyor, görünmüyor.",
+  "specs": [
+   {
+    "label": "Malzeme",
+    "value": "Plastik (tahmin)",
+    "verified": false,
+    "source": "doğrulanmadı"
+   }
+  ],
+  "part_numbers": [],
+  "symptoms_tr": [
+   "Vakum kaçağı: düzensiz rölanti",
+   "Conta kaçağı"
+  ],
+  "history_tr": [],
+  "related": [
+   "throttle_body",
+   "map_sensor",
+   "fuel_rail",
+   "egr_valve",
+   "coolant_flange"
+  ],
+  "sources": [
+   "opelbook: power/fuel/sistemy-vpryska-obschie-svedeniya (Multec S şeması, img astra_1212)",
+   "foto 4602 / 4603 / 4604"
+  ],
+  "anchors": [
+   "anchor__intake_manifold__runner_1",
+   "anchor__intake_manifold__runner_2",
+   "anchor__intake_manifold__runner_3",
+   "anchor__intake_manifold__runner_4",
+   "anchor__intake_manifold__plenum",
+   "anchor__intake_manifold__vacuum"
+  ]
+ },
+ {
+  "id": "throttle_body",
+  "mesh": "part_throttle_body",
+  "name_tr": "Gaz kelebeği gövdesi (elektronik)",
+  "system": "intake",
+  "location_tr": "Emme manifoldu haznesinin sağ ucu (konum yaklaşık; hava kanalı rezonatörden gelir)",
+  "function_tr": "Motora giren hava miktarını ayarlar; rölantiyi de bu kelebek yönetir.",
+  "description_tr": "Z16XE'de elektronik gaz kelebeği (drive-by-wire): kelebek motoru ve konum sensörü gövdede, gaz pedalında ayrı sensör var. Bu yüzden ayrı rölanti valfi (IAC) yok; IAC eski X16XEL Multec-S'te vardı.",
+  "specs": [
+   {
+    "label": "Tip",
+    "value": "Elektronik kelebek modülü, entegre kelebek konum sensörü (TPS)",
+    "verified": true,
+    "source": "scribd.com 'z16xe' bileşen listesi (arama özeti: MAP sensörü, gaz kelebeği kontrol ünitesi + motoru, EGR valf aktüatörü Y151 ve konum sensörü B149); perfectpower.com kablo şeması 'Astra-G 1.6 (Z16XE) 2000-2006 – GM MULTEC-S (F)'; mhhauto.com 'Astra G 1.6 Z16XE … EGR Opel multec ECU'"
+   },
+   {
+    "label": "Hortum kelepçesi torku",
+    "value": "3,5 Nm",
+    "verified": true,
+    "source": "TIS Vectra-B: Coolant Flange, Remove and Install (X16XEL w/o secondary air, Y16XE, Z16XE)"
+   }
+  ],
+  "part_numbers": [],
+  "symptoms_tr": [
+   "Rölanti dalgalanması, motor stop",
+   "Acil mod: güç kısıtlı, arıza lambası",
+   "Kirli kelebek: soğukta düzensiz rölanti"
+  ],
+  "history_tr": [],
+  "related": [
+   "intake_manifold",
+   "ecu",
+   "air_intake_duct"
+  ],
+  "sources": [
+   "scribd.com 'z16xe' bileşen listesi (arama özeti: MAP sensörü, gaz kelebeği kontrol ünitesi + motoru, EGR valf aktüatörü Y151 ve konum sensörü B149)",
+   "perfectpower.com kablo şeması 'Astra-G 1.6 (Z16XE) 2000-2006 – GM MULTEC-S (F)'; mhhauto.com 'Astra G 1.6 Z16XE … EGR Opel multec ECU'",
+   "TIS Vectra-B: Coolant Flange, Remove and Install (X16XEL w/o secondary air, Y16XE, Z16XE)"
+  ],
+  "anchors": [
+   "anchor__throttle_body__in",
+   "anchor__throttle_body__out",
+   "anchor__throttle_body__conn"
+  ]
+ },
+ {
+  "id": "map_sensor",
+  "mesh": "part_map_sensor",
+  "name_tr": "Emme manifoldu basınç sensörü (MAP)",
+  "system": "intake",
+  "location_tr": "Emme manifoldu haznesinin üstü (yaklaşık)",
+  "function_tr": "Manifold basıncından motorun çektiği hava miktarını hesaplatır (Z16XE'de hava kütle ölçer yok).",
+  "description_tr": "Multec-S sistemi MAP sensörü kullanır; hava kütle ölçer (MAF) Simtec 70 (1.8/2.0) sistemlerinde var.",
+  "specs": [
+   {
+    "label": "Yük ölçümü",
+    "value": "MAP (manifold basıncı); MAF yok",
+    "verified": true,
+    "source": "opelbook: power/fuel/sistemy-vpryska-obschie-svedeniya (Multec S şeması, img astra_1212); scribd.com 'z16xe' bileşen listesi (arama özeti: MAP sensörü, gaz kelebeği kontrol ünitesi + motoru, EGR valf aktüatörü Y151 ve konum sensörü B149)"
+   }
+  ],
+  "part_numbers": [],
+  "symptoms_tr": [
+   "Siyah duman, yüksek tüketim",
+   "Rölanti sorunu",
+   "Arıza lambası"
+  ],
+  "history_tr": [],
+  "related": [
+   "ecu",
+   "intake_manifold"
+  ],
+  "sources": [
+   "opelbook: power/fuel/sistemy-vpryska-obschie-svedeniya (Multec S şeması, img astra_1212)",
+   "scribd.com 'z16xe' bileşen listesi (arama özeti: MAP sensörü, gaz kelebeği kontrol ünitesi + motoru, EGR valf aktüatörü Y151 ve konum sensörü B149)"
+  ],
+  "anchors": [
+   "anchor__map_sensor__conn"
+  ]
+ },
+ {
+  "id": "egr_valve",
+  "mesh": "part_egr_valve",
+  "name_tr": "EGR (egzoz gazı geri dönüş) valfi",
+  "system": "exhaust",
+  "location_tr": "Silindir kapağının sol (şanzıman) ucu, ön tarafta; borusu emme manifolduna gider (konum fotoğraftan tahmin)",
+  "function_tr": "Egzoz gazının bir kısmını emmeye geri vererek NOx emisyonunu düşürür.",
+  "description_tr": "Elektrikli EGR valfi, konum sensörlü. Z16XE'de sık kurumlanır.",
+  "specs": [
+   {
+    "label": "Tip",
+    "value": "Elektrikli aktüatör + konum sensörü",
+    "verified": true,
+    "source": "scribd.com 'z16xe' bileşen listesi (arama özeti: MAP sensörü, gaz kelebeği kontrol ünitesi + motoru, EGR valf aktüatörü Y151 ve konum sensörü B149); perfectpower.com kablo şeması 'Astra-G 1.6 (Z16XE) 2000-2006 – GM MULTEC-S (F)'; mhhauto.com 'Astra G 1.6 Z16XE … EGR Opel multec ECU'"
+   }
+  ],
+  "part_numbers": [],
+  "symptoms_tr": [
+   "Kurumlanma: rölantide tekleme, stop etme",
+   "P0400/P1405 tipi EGR hata kodları",
+   "Arıza lambası"
+  ],
+  "history_tr": [],
+  "related": [
+   "intake_manifold",
+   "exhaust_manifold",
+   "ecu"
+  ],
+  "sources": [
+   "scribd.com 'z16xe' bileşen listesi (arama özeti: MAP sensörü, gaz kelebeği kontrol ünitesi + motoru, EGR valf aktüatörü Y151 ve konum sensörü B149)",
+   "perfectpower.com kablo şeması 'Astra-G 1.6 (Z16XE) 2000-2006 – GM MULTEC-S (F)'; mhhauto.com 'Astra G 1.6 Z16XE … EGR Opel multec ECU'",
+   "opelbook: power/fuel/sistemy-vpryska-obschie-svedeniya (Multec S şeması, img astra_1212)",
+   "foto 4602 / 4603 / 4604"
+  ],
+  "anchors": [
+   "anchor__egr_valve__in",
+   "anchor__egr_valve__out",
+   "anchor__egr_valve__conn"
+  ]
+ },
+ {
+  "id": "fuel_rail",
+  "mesh": "part_fuel_rail",
+  "name_tr": "Yakıt rampası (enjektör borusu)",
+  "system": "fuel",
+  "location_tr": "Emme manifoldu kanallarının üstü, kafanın arka yüzüne yakın",
+  "function_tr": "Basınçlı yakıtı dört enjektöre dağıtır.",
+  "description_tr": "Z16XE dönüşsüz (returnless) sistem: rampada basınç regülatörü ve dönüş hattı yok; üzerinde basınç ölçme ventili (test port) var.",
+  "specs": [
+   {
+    "label": "Sistem",
+    "value": "Dönüşsüz; yakıt basınç regülatörü depoda (pompa modülünde)",
+    "verified": true,
+    "source": "TIS Astra-G: Check fuel pressure (X14XE, Z14XE, X16XEL, Z16XE, Z16YNG) (vakum hortumu yalnız X14XE/X16XEL için); TIS Vectra-B (başlık): Fuel pressure regulator remove and install (Y16XE, X18XE1, Z16XE, Z18XE, Z18XEL, Z22SE) — 'electric fuel pump' bölümü altında"
+   },
+   {
+    "label": "Basınç ölçümü",
+    "value": "Test portuna KM-J-34730-91 basınç ölçer, rölantide",
+    "verified": true,
+    "source": "TIS Astra-G: Check fuel pressure (X14XE, Z14XE, X16XEL, Z16XE, Z16YNG)"
+   },
+   {
+    "label": "Nominal basınç",
+    "value": "—",
+    "verified": false,
+    "source": "kaynak yok, doğrulanmadı"
+   }
+  ],
+  "part_numbers": [],
+  "symptoms_tr": [
+   "Benzin kokusu, bağlantıdan sızıntı (yangın riski)",
+   "Basınç düşük: zor çalışma, güç kaybı"
+  ],
+  "history_tr": [],
+  "related": [
+   "injector_1",
+   "injector_2",
+   "injector_3",
+   "injector_4",
+   "fuel_line_feed",
+   "fuel_pressure_regulator"
+  ],
+  "sources": [
+   "TIS Astra-G: Check fuel pressure (X14XE, Z14XE, X16XEL, Z16XE, Z16YNG)",
+   "TIS Vectra-B (başlık): Fuel pressure regulator remove and install (Y16XE, X18XE1, Z16XE, Z18XE, Z18XEL, Z22SE) — 'electric fuel pump' bölümü altında",
+   "TIS Astra-G: Injection valves remove and install (X14XE, Z14XE, X16XEL, Z16XE, Z16YNG) — başlık"
+  ],
+  "anchors": [
+   "anchor__fuel_rail__in",
+   "anchor__fuel_rail__test_port"
+  ]
+ },
+ {
+  "id": "injector_1",
+  "mesh": "part_injector_1",
+  "name_tr": "Enjektör, 1. silindir",
+  "system": "fuel",
+  "location_tr": "Yakıt rampası ile 1. emme kanalı arasında",
+  "function_tr": "Motor beyninin açtığı süre boyunca yakıtı emme supabının önüne püskürtür (sıralı enjeksiyon).",
+  "description_tr": "Elektromanyetik enjektör, O-ringli. Ateşleme sırasıyla (1-3-4-2) püskürtür.",
+  "specs": [
+   {
+    "label": "Enjeksiyon",
+    "value": "Sıralı çok noktalı (Multec-S)",
+    "verified": true,
+    "source": "opelbook: power/fuel/sistemy-vpryska-obschie-svedeniya (Multec S şeması, img astra_1212); perfectpower.com kablo şeması 'Astra-G 1.6 (Z16XE) 2000-2006 – GM MULTEC-S (F)'; mhhauto.com 'Astra G 1.6 Z16XE … EGR Opel multec ECU'"
+   }
+  ],
+  "part_numbers": [],
+  "symptoms_tr": [
+   "Tıkalı enjektör: tekleme",
+   "Damlatma: sıcak motorda zor çalışma",
+   "O-ring sızıntısı"
+  ],
+  "history_tr": [],
+  "related": [
+   "fuel_rail",
+   "ecu"
+  ],
+  "sources": [
+   "opelbook: power/fuel/sistemy-vpryska-obschie-svedeniya (Multec S şeması, img astra_1212)",
+   "TIS Astra-G: Injection valves remove and install (X14XE, Z14XE, X16XEL, Z16XE, Z16YNG) — başlık"
+  ],
+  "anchors": [
+   "anchor__injector_1__tip",
+   "anchor__injector_1__conn",
+   "anchor__injector_1__in"
+  ]
+ },
+ {
+  "id": "injector_2",
+  "mesh": "part_injector_2",
+  "name_tr": "Enjektör, 2. silindir",
+  "system": "fuel",
+  "location_tr": "Yakıt rampası ile 2. emme kanalı arasında",
+  "function_tr": "Motor beyninin açtığı süre boyunca yakıtı emme supabının önüne püskürtür (sıralı enjeksiyon).",
+  "description_tr": "Elektromanyetik enjektör, O-ringli. Ateşleme sırasıyla (1-3-4-2) püskürtür.",
+  "specs": [
+   {
+    "label": "Enjeksiyon",
+    "value": "Sıralı çok noktalı (Multec-S)",
+    "verified": true,
+    "source": "opelbook: power/fuel/sistemy-vpryska-obschie-svedeniya (Multec S şeması, img astra_1212); perfectpower.com kablo şeması 'Astra-G 1.6 (Z16XE) 2000-2006 – GM MULTEC-S (F)'; mhhauto.com 'Astra G 1.6 Z16XE … EGR Opel multec ECU'"
+   }
+  ],
+  "part_numbers": [],
+  "symptoms_tr": [
+   "Tıkalı enjektör: tekleme",
+   "Damlatma: sıcak motorda zor çalışma",
+   "O-ring sızıntısı"
+  ],
+  "history_tr": [],
+  "related": [
+   "fuel_rail",
+   "ecu"
+  ],
+  "sources": [
+   "opelbook: power/fuel/sistemy-vpryska-obschie-svedeniya (Multec S şeması, img astra_1212)",
+   "TIS Astra-G: Injection valves remove and install (X14XE, Z14XE, X16XEL, Z16XE, Z16YNG) — başlık"
+  ],
+  "anchors": [
+   "anchor__injector_2__tip",
+   "anchor__injector_2__conn",
+   "anchor__injector_2__in"
+  ]
+ },
+ {
+  "id": "injector_3",
+  "mesh": "part_injector_3",
+  "name_tr": "Enjektör, 3. silindir",
+  "system": "fuel",
+  "location_tr": "Yakıt rampası ile 3. emme kanalı arasında",
+  "function_tr": "Motor beyninin açtığı süre boyunca yakıtı emme supabının önüne püskürtür (sıralı enjeksiyon).",
+  "description_tr": "Elektromanyetik enjektör, O-ringli. Ateşleme sırasıyla (1-3-4-2) püskürtür.",
+  "specs": [
+   {
+    "label": "Enjeksiyon",
+    "value": "Sıralı çok noktalı (Multec-S)",
+    "verified": true,
+    "source": "opelbook: power/fuel/sistemy-vpryska-obschie-svedeniya (Multec S şeması, img astra_1212); perfectpower.com kablo şeması 'Astra-G 1.6 (Z16XE) 2000-2006 – GM MULTEC-S (F)'; mhhauto.com 'Astra G 1.6 Z16XE … EGR Opel multec ECU'"
+   }
+  ],
+  "part_numbers": [],
+  "symptoms_tr": [
+   "Tıkalı enjektör: tekleme",
+   "Damlatma: sıcak motorda zor çalışma",
+   "O-ring sızıntısı"
+  ],
+  "history_tr": [],
+  "related": [
+   "fuel_rail",
+   "ecu"
+  ],
+  "sources": [
+   "opelbook: power/fuel/sistemy-vpryska-obschie-svedeniya (Multec S şeması, img astra_1212)",
+   "TIS Astra-G: Injection valves remove and install (X14XE, Z14XE, X16XEL, Z16XE, Z16YNG) — başlık"
+  ],
+  "anchors": [
+   "anchor__injector_3__tip",
+   "anchor__injector_3__conn",
+   "anchor__injector_3__in"
+  ]
+ },
+ {
+  "id": "injector_4",
+  "mesh": "part_injector_4",
+  "name_tr": "Enjektör, 4. silindir",
+  "system": "fuel",
+  "location_tr": "Yakıt rampası ile 4. emme kanalı arasında",
+  "function_tr": "Motor beyninin açtığı süre boyunca yakıtı emme supabının önüne püskürtür (sıralı enjeksiyon).",
+  "description_tr": "Elektromanyetik enjektör, O-ringli. Ateşleme sırasıyla (1-3-4-2) püskürtür.",
+  "specs": [
+   {
+    "label": "Enjeksiyon",
+    "value": "Sıralı çok noktalı (Multec-S)",
+    "verified": true,
+    "source": "opelbook: power/fuel/sistemy-vpryska-obschie-svedeniya (Multec S şeması, img astra_1212); perfectpower.com kablo şeması 'Astra-G 1.6 (Z16XE) 2000-2006 – GM MULTEC-S (F)'; mhhauto.com 'Astra G 1.6 Z16XE … EGR Opel multec ECU'"
+   }
+  ],
+  "part_numbers": [],
+  "symptoms_tr": [
+   "Tıkalı enjektör: tekleme",
+   "Damlatma: sıcak motorda zor çalışma",
+   "O-ring sızıntısı"
+  ],
+  "history_tr": [],
+  "related": [
+   "fuel_rail",
+   "ecu"
+  ],
+  "sources": [
+   "opelbook: power/fuel/sistemy-vpryska-obschie-svedeniya (Multec S şeması, img astra_1212)",
+   "TIS Astra-G: Injection valves remove and install (X14XE, Z14XE, X16XEL, Z16XE, Z16YNG) — başlık"
+  ],
+  "anchors": [
+   "anchor__injector_4__tip",
+   "anchor__injector_4__conn",
+   "anchor__injector_4__in"
+  ]
+ },
+ {
+  "id": "purge_valve",
+  "mesh": "part_purge_valve",
+  "name_tr": "Karbon kutusu boşaltma (purge) valfi",
+  "system": "fuel",
+  "location_tr": "Emme manifoldunun sağ arka tarafı, gaz kelebeğine yakın (yaklaşık)",
+  "function_tr": "Karbon kutusunda biriken benzin buharını motor çalışırken emmeye çektirir.",
+  "description_tr": "Motor beyninin sürdüğü elektromanyetik valf (Multec S şemasında no. 7).",
+  "specs": [],
+  "part_numbers": [],
+  "symptoms_tr": [
+   "Takılı kalırsa: yakıt doldurduktan sonra zor çalışma, rölanti sorunu",
+   "Tıkırtı sesi normaldir"
+  ],
+  "history_tr": [],
+  "related": [
+   "evap_canister",
+   "intake_manifold",
+   "ecu"
+  ],
+  "sources": [
+   "opelbook: power/fuel/sistemy-vpryska-obschie-svedeniya (Multec S şeması, img astra_1212)"
+  ],
+  "anchors": [
+   "anchor__purge_valve__in",
+   "anchor__purge_valve__out",
+   "anchor__purge_valve__conn"
+  ]
+ },
+ {
+  "id": "exhaust_manifold",
+  "mesh": "part_exhaust_manifold",
+  "name_tr": "Egzoz manifoldu",
+  "system": "exhaust",
+  "location_tr": "Motorun önü (radyatör tarafı), ısı kalkanının arkasında",
+  "function_tr": "Dört silindirin egzoz gazını toplayıp ön boruya verir.",
+  "description_tr": "Dökme manifold; üstü alüminyum ısı kalkanıyla kapalı (foto 4602).",
+  "specs": [
+   {
+    "label": "Manifold somunları",
+    "value": "22 Nm",
+    "verified": false,
+    "source": "forum (astra-g.de / motor-talk), docs/03 — Haynes ile çapraz kontrol bekliyor"
+   }
+  ],
+  "part_numbers": [],
+  "symptoms_tr": [
+   "Çatlak veya conta kaçağı: soğukta tıkırtı",
+   "Lambda okumasında sapma"
+  ],
+  "history_tr": [],
+  "related": [
+   "exhaust_heat_shield",
+   "lambda_sensor_front",
+   "downpipe",
+   "egr_valve"
+  ],
+  "sources": [
+   "foto 4602 / 4603 / 4604",
+   "forum (astra-g.de / motor-talk), docs/03"
+  ],
+  "anchors": [
+   "anchor__exhaust_manifold__in_1",
+   "anchor__exhaust_manifold__in_2",
+   "anchor__exhaust_manifold__in_3",
+   "anchor__exhaust_manifold__in_4",
+   "anchor__exhaust_manifold__out"
+  ]
+ },
+ {
+  "id": "exhaust_heat_shield",
+  "mesh": "part_exhaust_heat_shield",
+  "name_tr": "Egzoz manifoldu ısı kalkanı",
+  "system": "exhaust",
+  "location_tr": "Motorun önü, manifoldun üstü ve önü",
+  "function_tr": "Manifold ısısının çevredeki parçalara yayılmasını önler.",
+  "description_tr": "Preslenmiş büyük sac kalkan; egzoz kam kapağının altından lambda sondasının üstüne kadar manifoldun önünü sarar (foto 4602, 4604).",
+  "specs": [],
+  "part_numbers": [],
+  "symptoms_tr": [
+   "Gevşek kalkan: tıkırtı/çınlama sesi"
+  ],
+  "history_tr": [],
+  "related": [
+   "exhaust_manifold"
+  ],
+  "sources": [
+   "foto 4602 / 4603 / 4604"
+  ],
+  "anchors": []
+ },
+ {
+  "id": "lambda_sensor_front",
+  "mesh": "part_lambda_sensor_front",
+  "name_tr": "Ön lambda (oksijen) sensörü",
+  "system": "exhaust",
+  "location_tr": "Egzoz manifoldu toplayıcısı, motor önü alt (foto 4602'de görünür)",
+  "function_tr": "Egzozdaki oksijeni ölçer; motor beyni karışımı buna göre ayarlar.",
+  "description_tr": "Isıtıcılı sensör. 2016 egzoz muayenesinde lambda 1,002 ölçüldü (normal).",
+  "specs": [
+   {
+    "label": "Ölçülen lambda",
+    "value": "1,002 (CO %0,00, rölanti 828 d/dk)",
+    "verified": true,
+    "source": "egzoz muayenesi 4545 (11.01.2016, 81 869 km)"
+   }
+  ],
+  "part_numbers": [],
+  "symptoms_tr": [
+   "Yüksek yakıt tüketimi",
+   "Arıza lambası",
+   "Egzoz muayenesinden kalma"
+  ],
+  "history_tr": [],
+  "related": [
+   "ecu",
+   "exhaust_manifold"
+  ],
+  "sources": [
+   "foto 4602 / 4603 / 4604",
+   "egzoz muayenesi 4545 (11.01.2016, 81 869 km)",
+   "opelbook: power/fuel/sistemy-vpryska-obschie-svedeniya (Multec S şeması, img astra_1212)"
+  ],
+  "anchors": [
+   "anchor__lambda_sensor_front__tip",
+   "anchor__lambda_sensor_front__conn"
+  ]
+ },
+ {
+  "id": "lambda_sensor_rear",
+  "mesh": "part_lambda_sensor_rear",
+  "name_tr": "Arka lambda sensörü (katalizör sonrası)",
+  "system": "exhaust",
+  "location_tr": "Katalizörün çıkışı, gövde altı",
+  "function_tr": "Katalizörün verimini izler (OBD).",
+  "description_tr": "G-Kat mit OBD belgeli (4545); katalizör sonrası sensörün varlığı ve konumu doğrulanmadı.",
+  "specs": [
+   {
+    "label": "Varlık",
+    "value": "OBD'li araçta beklenir",
+    "verified": false,
+    "source": "4545 'G-Kat mit OBD'; konum doğrulanmadı"
+   }
+  ],
+  "part_numbers": [],
+  "symptoms_tr": [
+   "Katalizör verim hatası (P0420)"
+  ],
+  "history_tr": [],
+  "related": [
+   "catalytic_converter",
+   "ecu"
+  ],
+  "sources": [
+   "4545"
+  ],
+  "anchors": [
+   "anchor__lambda_sensor_rear__conn"
+  ]
+ },
+ {
+  "id": "downpipe",
+  "mesh": "part_downpipe",
+  "name_tr": "Ön egzoz borusu (esnek bağlantılı)",
+  "system": "exhaust",
+  "location_tr": "Manifolddan aşağı, motorun altından geriye",
+  "function_tr": "Egzoz gazını manifolddan katalizöre taşır.",
+  "description_tr": "Örgülü esnek bağlantı (körük) motor sallantısını emer (opelbook alt görünüm 16V: 'ön egzoz borusu körüklü bağlantılı').",
+  "specs": [],
+  "part_numbers": [],
+  "symptoms_tr": [
+   "Körük çatlarsa egzoz sesi ve koku"
+  ],
+  "history_tr": [],
+  "related": [
+   "exhaust_manifold",
+   "catalytic_converter"
+  ],
+  "sources": [
+   "opelbook: main/service/raspolozhenie-uzlov-i-agregatov-v-motornom-otseke (img astra_0739, 0740)"
+  ],
+  "anchors": []
+ },
+ {
+  "id": "catalytic_converter",
+  "mesh": "part_catalytic_converter",
+  "name_tr": "Katalitik konvertör (başlangıcı)",
+  "system": "exhaust",
+  "location_tr": "Gövde altı, orta tünelin önü",
+  "function_tr": "Zararlı egzoz gazlarını (CO, HC, NOx) dönüştürür.",
+  "description_tr": "Konum ve şekil yaklaşık; egzozun devamı (orta ve arka susturucu) bu modelde yok.",
+  "specs": [],
+  "part_numbers": [],
+  "symptoms_tr": [
+   "Tıkanma: güç kaybı",
+   "Verim düşüklüğü: arıza lambası"
+  ],
+  "history_tr": [],
+  "related": [
+   "downpipe",
+   "lambda_sensor_rear"
+  ],
+  "sources": [
+   "opelbook: main/service/raspolozhenie-uzlov-i-agregatov-v-motornom-otseke (img astra_0739, 0740)",
+   "4545"
+  ],
+  "anchors": [
+   "anchor__catalytic_converter__in",
+   "anchor__catalytic_converter__out"
+  ]
+ },
+ {
+  "id": "ecu",
+  "mesh": "part_ecu",
+  "name_tr": "Motor beyni (ECU, GM Multec-S(F))",
+  "system": "electrical",
+  "location_tr": "Motorun sol (şanzıman) ucunda, kafa ucundaki braket üzerinde dik (fotoğraftan tahmin, doğrulanmadı)",
+  "function_tr": "Sensörleri okuyup enjeksiyonu, ateşlemeyi, elektronik gaz kelebeğini, EGR'yi ve yakıt pompası rölesini yönetir.",
+  "description_tr": "Delco/Delphi Multec-S(F). İki soket ve bir şase kablosu var (TIS). Değiştirilirse güvenlik kodu TECH 2 ile sıfırlanmalı (immobilizer).",
+  "specs": [
+   {
+    "label": "Sistem",
+    "value": "GM Multec-S (F)",
+    "verified": true,
+    "source": "perfectpower.com kablo şeması 'Astra-G 1.6 (Z16XE) 2000-2006 – GM MULTEC-S (F)'; mhhauto.com 'Astra G 1.6 Z16XE … EGR Opel multec ECU'"
+   },
+   {
+    "label": "Konum",
+    "value": "Motorun şanzıman ucu (foto 4602'de DIS soketinin yanında şase kablolu gri kutu)",
+    "verified": false,
+    "source": "foto 4602 / 4603 / 4604 — doğrulanmadı"
+   },
+   {
+    "label": "Teşhis soketi",
+    "value": "El freni kolunun yanında, kapağın altında",
+    "verified": true,
+    "source": "opelbook: power/fuel/sistemy-vpryska-obschie-svedeniya (Multec S şeması, img astra_1212)"
+   }
+  ],
+  "part_numbers": [],
+  "symptoms_tr": [
+   "Motor hiç çalışmıyor (immobilizer/ECU)",
+   "Rastgele arıza kodları, nemlenme"
+  ],
+  "history_tr": [
+   "11.01.2016: hata kaydı 0 (4545)",
+   "23.01.2020: hata kaydı silindi (4546)"
+  ],
+  "related": [
+   "ignition_module",
+   "injector_1",
+   "throttle_body",
+   "map_sensor",
+   "crank_sensor",
+   "coolant_temp_sensor",
+   "lambda_sensor_front",
+   "egr_valve"
+  ],
+  "sources": [
+   "TIS Astra-G: Engine Control Unit, Remove and Install",
+   "perfectpower.com kablo şeması 'Astra-G 1.6 (Z16XE) 2000-2006 – GM MULTEC-S (F)'; mhhauto.com 'Astra G 1.6 Z16XE … EGR Opel multec ECU'",
+   "foto 4602 / 4603 / 4604"
+  ],
+  "anchors": [
+   "anchor__ecu__conn",
+   "anchor__ecu__conn_b",
+   "anchor__ecu__gnd"
+  ]
+ },
+ {
+  "id": "engine_mount_right",
+  "mesh": "part_engine_mount_right",
+  "name_tr": "Motor takozu, sağ (triger tarafı)",
+  "system": "engine_mech",
+  "location_tr": "Motorun sağ ucu; sağ dodik kulesinin önünde, sağ şasi kolunun üstünde",
+  "function_tr": "Motoru gövdeye bağlar, titreşimi sönümler.",
+  "description_tr": "Kauçuk takoz. Şekil ve konum yaklaşık. Sağ takoz triger kayışı değişiminde sökülür (3+3 cıvata).",
+  "specs": [],
+  "part_numbers": [],
+  "symptoms_tr": [
+   "Vites değişiminde/kalkışta vuruntu",
+   "Rölantide kabinde titreşim"
+  ],
+  "history_tr": [],
+  "related": [
+   "engine_block"
+  ],
+  "sources": [
+   "opelbook: power/engine-2/zubchatyy-remen-privoda-raspredvala-snyatie-i-ustanovka",
+   "opelbook: main/service/raspolozhenie-uzlov-i-agregatov-v-motornom-otseke (img astra_0739, 0740)"
+  ],
+  "anchors": []
+ },
+ {
+  "id": "engine_mount_left",
+  "mesh": "part_engine_mount_left",
+  "name_tr": "Motor/şanzıman takozu, sol",
+  "system": "engine_mech",
+  "location_tr": "Şanzımanın üstü, sol şasi koluna",
+  "function_tr": "Motoru gövdeye bağlar, titreşimi sönümler.",
+  "description_tr": "Kauçuk takoz. Şekil ve konum yaklaşık. Sağ takoz triger kayışı değişiminde sökülür (3+3 cıvata).",
+  "specs": [],
+  "part_numbers": [],
+  "symptoms_tr": [
+   "Vites değişiminde/kalkışta vuruntu",
+   "Rölantide kabinde titreşim"
+  ],
+  "history_tr": [],
+  "related": [
+   "engine_block"
+  ],
+  "sources": [
+   "opelbook: power/engine-2/zubchatyy-remen-privoda-raspredvala-snyatie-i-ustanovka",
+   "opelbook: main/service/raspolozhenie-uzlov-i-agregatov-v-motornom-otseke (img astra_0739, 0740)"
+  ],
+  "anchors": []
+ },
+ {
+  "id": "engine_mount_front",
+  "mesh": "part_engine_mount_front",
+  "name_tr": "Ön motor takozu (tork kolu)",
+  "system": "engine_mech",
+  "location_tr": "Motorun önü, alt travers (subframe)",
+  "function_tr": "Motoru gövdeye bağlar, titreşimi sönümler.",
+  "description_tr": "Kauçuk takoz. Şekil ve konum yaklaşık. Sağ takoz triger kayışı değişiminde sökülür (3+3 cıvata).",
+  "specs": [],
+  "part_numbers": [],
+  "symptoms_tr": [
+   "Vites değişiminde/kalkışta vuruntu",
+   "Rölantide kabinde titreşim"
+  ],
+  "history_tr": [],
+  "related": [
+   "engine_block"
+  ],
+  "sources": [
+   "opelbook: power/engine-2/zubchatyy-remen-privoda-raspredvala-snyatie-i-ustanovka",
+   "opelbook: main/service/raspolozhenie-uzlov-i-agregatov-v-motornom-otseke (img astra_0739, 0740)"
+  ],
+  "anchors": []
+ },
+ {
+  "id": "engine_mount_rear",
+  "mesh": "part_engine_mount_rear",
+  "name_tr": "Arka motor takozu (tork kolu)",
+  "system": "engine_mech",
+  "location_tr": "Motorun arkası, alt travers (subframe)",
+  "function_tr": "Motoru gövdeye bağlar, titreşimi sönümler.",
+  "description_tr": "Kauçuk takoz. Şekil ve konum yaklaşık. Sağ takoz triger kayışı değişiminde sökülür (3+3 cıvata).",
+  "specs": [],
+  "part_numbers": [],
+  "symptoms_tr": [
+   "Vites değişiminde/kalkışta vuruntu",
+   "Rölantide kabinde titreşim"
+  ],
+  "history_tr": [],
+  "related": [
+   "engine_block"
+  ],
+  "sources": [
+   "opelbook: power/engine-2/zubchatyy-remen-privoda-raspredvala-snyatie-i-ustanovka",
+   "opelbook: main/service/raspolozhenie-uzlov-i-agregatov-v-motornom-otseke (img astra_0739, 0740)"
+  ],
+  "anchors": []
+ },
+ {
+  "id": "fuel_tank",
+  "mesh": "part_fuel_tank",
+  "name_tr": "Yakıt deposu",
+  "system": "fuel",
+  "location_tr": "Gövde altı, arka koltuğun altı, arka aksın önü",
+  "function_tr": "Benzini depolar.",
+  "description_tr": "Plastik depo, iki bağlama kayışıyla gövdeye bağlı; boşaltma tapası yok. Şekil yaklaşık (ortadan egzoz geçişi için tünelli).",
+  "specs": [
+   {
+    "label": "Kapasite",
+    "value": "52 L (Astra)",
+    "verified": true,
+    "source": "opelbook: main/service/tehnicheskie-dannye-avtomobilya"
+   }
+  ],
+  "part_numbers": [],
+  "symptoms_tr": [
+   "Benzin kokusu",
+   "Depo havalandırma sorunu: kapak açınca 'fıss' ve yakıt doldururken taşma"
+  ],
+  "history_tr": [],
+  "related": [
+   "fuel_pump",
+   "fuel_level_sender",
+   "filler_neck",
+   "fuel_filter",
+   "evap_line"
+  ],
+  "sources": [
+   "opelbook: power/fuel/toplivnyy-bak-snyatie-i-ustanovka (foto 9.11: yakıt filtresi depo bağlama kayışında)",
+   "opelbook: main/service/tehnicheskie-dannye-avtomobilya"
+  ],
+  "anchors": [
+   "anchor__fuel_tank__pump_out",
+   "anchor__fuel_tank__vent_out",
+   "anchor__fuel_tank__pump_conn",
+   "anchor__fuel_tank__filler_bottom",
+   "anchor__fuel_tank__filler_top",
+   "anchor__fuel_tank__level"
+  ]
+ },
+ {
+  "id": "fuel_pump",
+  "mesh": "part_fuel_pump",
+  "name_tr": "Yakıt pompası (depo içi modül)",
+  "system": "fuel",
+  "location_tr": "Depo içinde, sağ yarıda; arka koltuk altındaki servis kapağından erişilir",
+  "function_tr": "Benzini depodan rampaya basınçla gönderir. Kontak açılınca 1–2 saniye ön basınç verir.",
+  "description_tr": "Elektrikli pompa, süzgeç ve hazneli modül; 3 mandalla gövdeden çıkar. Depo seviye göstergesi ve basınç regülatörü aynı modülde.",
+  "specs": [
+   {
+    "label": "Erişim",
+    "value": "Arka koltuk katlanır, halı kaldırılır, plastik servis kapağı açılır",
+    "verified": true,
+    "source": "opelbook: power/fuel/toplivnyy-nasos-snyatie-i-ustanovka"
+   },
+   {
+    "label": "Ön basınç süresi",
+    "value": "~1–2 sn (docs/05 §7)",
+    "verified": false,
+    "source": "docs/05 — doğrulanmadı"
+   }
+  ],
+  "part_numbers": [],
+  "symptoms_tr": [
+   "Kontak açınca vızıltı yok: röle/sigorta/pompa",
+   "Yüksek devirde güç kaybı",
+   "Marşta uzun dönme"
+  ],
+  "history_tr": [],
+  "related": [
+   "fuel_tank",
+   "fuel_filter",
+   "fuel_pressure_regulator",
+   "fuel_level_sender",
+   "ecu"
+  ],
+  "sources": [
+   "opelbook: power/fuel/toplivnyy-nasos-snyatie-i-ustanovka"
+  ],
+  "anchors": [
+   "anchor__fuel_pump__in",
+   "anchor__fuel_pump__out",
+   "anchor__fuel_pump__conn"
+  ]
+ },
+ {
+  "id": "fuel_level_sender",
+  "mesh": "part_fuel_level_sender",
+  "name_tr": "Yakıt seviye şamandırası (gösterge vericisi)",
+  "system": "instruments",
+  "location_tr": "Depo içinde, pompa modülüne bağlı",
+  "function_tr": "Depodaki yakıt seviyesini gösterge paneline bildirir.",
+  "description_tr": "Şamandıralı direnç (potansiyometre).",
+  "specs": [],
+  "part_numbers": [],
+  "symptoms_tr": [
+   "Gösterge yanlış veya oynak"
+  ],
+  "history_tr": [],
+  "related": [
+   "fuel_pump",
+   "fuel_tank"
+  ],
+  "sources": [
+   "opelbook: power/fuel/toplivnyy-nasos-snyatie-i-ustanovka",
+   "opelbook: power/fuel/datchik-urovnya-topliva-snyatie-i-ustanovka"
+  ],
+  "anchors": [
+   "anchor__fuel_level_sender__conn"
+  ]
+ },
+ {
+  "id": "fuel_pressure_regulator",
+  "mesh": "part_fuel_pressure_regulator",
+  "name_tr": "Yakıt basınç regülatörü (depoda)",
+  "system": "fuel",
+  "location_tr": "Depo içi pompa modülünde",
+  "function_tr": "Rampa basıncını sabit tutar, fazla yakıtı doğrudan depoya bırakır.",
+  "description_tr": "Z16XE'de rampada vakumlu regülatör yok (dönüşsüz sistem). Regülatör pompa modülünde kabul edildi; Vectra-B TIS başlığı Z16XE'yi 'electric fuel pump' bölümünde sayıyor. Astra G için tam doğrulanmadı.",
+  "specs": [
+   {
+    "label": "Konum",
+    "value": "Depo/pompa modülü",
+    "verified": false,
+    "source": "TIS Vectra-B (başlık): Fuel pressure regulator remove and install (Y16XE, X18XE1, Z16XE, Z18XE, Z18XEL, Z22SE) — 'electric fuel pump' bölümü altında; TIS Astra-G: Check fuel pressure (X14XE, Z14XE, X16XEL, Z16XE, Z16YNG)"
+   }
+  ],
+  "part_numbers": [],
+  "symptoms_tr": [
+   "Basınç düşük: zor çalışma, güç kaybı",
+   "Basınç yüksek: zengin karışım"
+  ],
+  "history_tr": [],
+  "related": [
+   "fuel_pump",
+   "fuel_rail"
+  ],
+  "sources": [
+   "TIS Vectra-B (başlık): Fuel pressure regulator remove and install (Y16XE, X18XE1, Z16XE, Z18XE, Z18XEL, Z22SE) — 'electric fuel pump' bölümü altında",
+   "TIS Astra-G: Check fuel pressure (X14XE, Z14XE, X16XEL, Z16XE, Z16YNG)"
+  ],
+  "anchors": [
+   "anchor__fuel_pressure_regulator__return_to_tank"
+  ]
+ },
+ {
+  "id": "fuel_filter",
+  "mesh": "part_fuel_filter",
+  "name_tr": "Yakıt filtresi",
+  "system": "fuel",
+  "location_tr": "Gövde altı, deponun önü, depo bağlama kayışına tutturulmuş",
+  "function_tr": "Benzindeki parçacıkları süzer.",
+  "description_tr": "Metal gövdeli hat filtresi; üzerindeki ok akış yönünü gösterir.",
+  "specs": [
+   {
+    "label": "Değişim",
+    "value": "Bir kez, 30 000 km'de (servis planı); 2007 ve 2012 servislerinde de değişmiş görünüyor",
+    "verified": true,
+    "source": "servis kitapçığı 4515–4517 (docs/02 §F); 4520/4521"
+   },
+   {
+    "label": "Montaj",
+    "value": "Depo bağlama kayışında",
+    "verified": true,
+    "source": "opelbook: power/fuel/toplivnyy-bak-snyatie-i-ustanovka (foto 9.11: yakıt filtresi depo bağlama kayışında)"
+   }
+  ],
+  "part_numbers": [],
+  "symptoms_tr": [
+   "Tıkanma: yüksek devirde güç kaybı, zor çalışma"
+  ],
+  "history_tr": [
+   "22.10.2007 (28 996 km) ve 20.04.2012 (54 618 km) servislerinde yakıt filtresi 'Ja' (4520/4521)"
+  ],
+  "related": [
+   "fuel_pump",
+   "fuel_line_feed"
+  ],
+  "sources": [
+   "opelbook: power/fuel/toplivnyy-bak-snyatie-i-ustanovka (foto 9.11: yakıt filtresi depo bağlama kayışında)",
+   "opelbook: main/service/obsluzhivanie-cherez-kazhdye-60000-km-ili-4-goda (yakıt filtresi değişimi)",
+   "servis kitapçığı 4515–4517 (docs/02 §F)"
+  ],
+  "anchors": [
+   "anchor__fuel_filter__in",
+   "anchor__fuel_filter__out"
+  ]
+ },
+ {
+  "id": "fuel_line_feed",
+  "mesh": "part_fuel_line_feed",
+  "name_tr": "Yakıt besleme hattı",
+  "system": "fuel",
+  "location_tr": "Depodan filtreye, oradan gövde altı boyunca motor bölmesine ve rampaya",
+  "function_tr": "Basınçlı benzini taşır.",
+  "description_tr": "Tek hat (dönüş hattı yok, dönüşsüz sistem). Güzergâh yaklaşık.",
+  "specs": [],
+  "part_numbers": [],
+  "symptoms_tr": [
+   "Korozyon/sürtünme ile delinme: benzin kokusu, damlama"
+  ],
+  "history_tr": [],
+  "related": [
+   "fuel_filter",
+   "fuel_rail",
+   "fuel_pump"
+  ],
+  "sources": [
+   "TIS Astra-G: Check fuel pressure (X14XE, Z14XE, X16XEL, Z16XE, Z16YNG)",
+   "opelbook: power/fuel/toplivnyy-bak-snyatie-i-ustanovka (foto 9.11: yakıt filtresi depo bağlama kayışında)"
+  ],
+  "anchors": [
+   "anchor__fuel_line_feed__underbody_mid",
+   "anchor__fuel_line_feed__bay_entry"
+  ]
+ },
+ {
+  "id": "evap_line",
+  "mesh": "part_evap_line",
+  "name_tr": "Yakıt buharı (EVAP) hattı",
+  "system": "fuel",
+  "location_tr": "Depodan karbon kutusuna, gövde altı",
+  "function_tr": "Depodaki benzin buharını karbon kutusuna taşır.",
+  "description_tr": "Güzergâh ve karbon kutusu konumu doğrulanmadı.",
+  "specs": [],
+  "part_numbers": [],
+  "symptoms_tr": [
+   "Benzin kokusu"
+  ],
+  "history_tr": [],
+  "related": [
+   "fuel_tank",
+   "evap_canister"
+  ],
+  "sources": [
+   "opelbook: power/fuel/sistemy-vpryska-obschie-svedeniya (Multec S şeması, img astra_1212)"
+  ],
+  "anchors": []
+ },
+ {
+  "id": "filler_neck",
+  "mesh": "part_filler_neck",
+  "name_tr": "Yakıt doldurma borusu",
+  "system": "fuel",
+  "location_tr": "Sağ arka çamurluk içinden depoya",
+  "function_tr": "Yakıtı dolum ağzından depoya iletir; yanındaki ince hortum havalandırmadır.",
+  "description_tr": "Kapak (flap) Ajan A'nın gövde parçası; boru ve tapa bu sette.",
+  "specs": [],
+  "part_numbers": [],
+  "symptoms_tr": [
+   "Boru bağlantısından sızıntı (dolu depoda koku)"
+  ],
+  "history_tr": [],
+  "related": [
+   "fuel_tank",
+   "fuel_cap"
+  ],
+  "sources": [
+   "opelbook: power/fuel/toplivnyy-bak-snyatie-i-ustanovka (foto 9.11: yakıt filtresi depo bağlama kayışında)",
+   "foto 4612 (yakıt kapağı sağ arkada)"
+  ],
+  "anchors": []
+ },
+ {
+  "id": "fuel_cap",
+  "mesh": "part_fuel_cap",
+  "name_tr": "Depo tapası",
+  "system": "fuel",
+  "location_tr": "Sağ arka, yakıt kapağının (flap) arkasında",
+  "function_tr": "Doldurma ağzını kapatır.",
+  "description_tr": "Plastik, çevirmeli tapa.",
+  "specs": [],
+  "part_numbers": [],
+  "symptoms_tr": [
+   "Tapa contası bozuksa benzin kokusu, EVAP hatası"
+  ],
+  "history_tr": [],
+  "related": [
+   "filler_neck"
+  ],
+  "sources": [
+   "foto 4612"
+  ],
+  "anchors": []
+ },
+ {
+  "id": "evap_canister",
+  "mesh": "part_evap_canister",
+  "name_tr": "Karbon (aktif kömür) kutusu",
+  "system": "fuel",
+  "location_tr": "Motor bölmesi sağ ön alt, hava filtresi kutusunun altı (tahmin, doğrulanmadı)",
+  "function_tr": "Benzin buharını tutar; purge valfi açılınca motor bu buharı yakar.",
+  "description_tr": "Konum doğrulanmadı.",
+  "specs": [],
+  "part_numbers": [],
+  "symptoms_tr": [
+   "Benzin kokusu, doldururken pompanın sık atması"
+  ],
+  "history_tr": [],
+  "related": [
+   "purge_valve",
+   "evap_line"
+  ],
+  "sources": [
+   "opelbook: power/fuel/sistemy-vpryska-obschie-svedeniya (Multec S şeması, img astra_1212)"
+  ],
+  "anchors": [
+   "anchor__evap_canister__in",
+   "anchor__evap_canister__out",
+   "anchor__evap_canister__atm"
+  ]
+ }
+]

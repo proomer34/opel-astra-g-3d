@@ -1,0 +1,3752 @@
+{
+ "part_firewall": {
+  "type": "mesh",
+  "min": [
+   -0.7,
+   0.6578,
+   0.1219
+  ],
+  "max": [
+   0.7,
+   0.8196,
+   0.865
+  ]
+ },
+ "part_plenum": {
+  "type": "mesh",
+  "min": [
+   -0.7,
+   0.8,
+   0.84
+  ],
+  "max": [
+   0.7,
+   0.96,
+   0.9275
+  ]
+ },
+ "part_cowl_cover": {
+  "type": "mesh",
+  "min": [
+   -0.66,
+   0.86,
+   0.8595
+  ],
+  "max": [
+   0.66,
+   0.974,
+   1.0
+  ]
+ },
+ "fastener_cowl_cover_1": {
+  "type": "mesh",
+  "min": [
+   -0.456,
+   0.966,
+   0.959
+  ],
+  "max": [
+   -0.444,
+   0.972,
+   0.971
+  ]
+ },
+ "fastener_cowl_cover_2": {
+  "type": "mesh",
+  "min": [
+   -0.156,
+   0.966,
+   0.959
+  ],
+  "max": [
+   -0.144,
+   0.972,
+   0.971
+  ]
+ },
+ "fastener_cowl_cover_3": {
+  "type": "mesh",
+  "min": [
+   0.144,
+   0.966,
+   0.959
+  ],
+  "max": [
+   0.156,
+   0.972,
+   0.971
+  ]
+ },
+ "fastener_cowl_cover_4": {
+  "type": "mesh",
+  "min": [
+   0.444,
+   0.966,
+   0.959
+  ],
+  "max": [
+   0.456,
+   0.972,
+   0.971
+  ]
+ },
+ "part_inner_fender_left": {
+  "type": "mesh",
+  "min": [
+   -0.78,
+   0.8,
+   0.66
+  ],
+  "max": [
+   0.6987,
+   1.66,
+   0.865
+  ]
+ },
+ "part_strut_mount_left": {
+  "type": "mesh",
+  "min": [
+   0.5175,
+   1.2084,
+   0.852
+  ],
+  "max": [
+   0.6375,
+   1.3284,
+   0.867
+  ]
+ },
+ "fastener_strut_mount_left_1": {
+  "type": "mesh",
+  "min": [
+   0.5698,
+   1.2612,
+   0.8739
+  ],
+  "max": [
+   0.5802,
+   1.2732,
+   0.8805
+  ]
+ },
+ "fastener_strut_mount_left_2": {
+  "type": "mesh",
+  "min": [
+   0.5723,
+   1.3344,
+   0.8519
+  ],
+  "max": [
+   0.5827,
+   1.3464,
+   0.8585
+  ]
+ },
+ "fastener_strut_mount_left_3": {
+  "type": "mesh",
+  "min": [
+   0.51,
+   1.2264,
+   0.8519
+  ],
+  "max": [
+   0.5204,
+   1.2384,
+   0.8585
+  ]
+ },
+ "fastener_strut_mount_left_4": {
+  "type": "mesh",
+  "min": [
+   0.6347,
+   1.2264,
+   0.8519
+  ],
+  "max": [
+   0.6451,
+   1.2384,
+   0.8585
+  ]
+ },
+ "anchor__strut_mount_left__top": {
+  "type": "empty",
+  "loc": [
+   0.575,
+   1.2672,
+   0.874
+  ]
+ },
+ "part_chassis_leg_left": {
+  "type": "mesh",
+  "min": [
+   -0.6,
+   0.76,
+   0.265
+  ],
+  "max": [
+   -0.48,
+   1.87,
+   0.56
+  ]
+ },
+ "part_inner_fender_right": {
+  "type": "mesh",
+  "min": [
+   -0.6987,
+   0.8,
+   0.66
+  ],
+  "max": [
+   0.78,
+   1.66,
+   0.865
+  ]
+ },
+ "part_strut_mount_right": {
+  "type": "mesh",
+  "min": [
+   -0.6375,
+   1.2084,
+   0.852
+  ],
+  "max": [
+   -0.5175,
+   1.3284,
+   0.867
+  ]
+ },
+ "fastener_strut_mount_right_1": {
+  "type": "mesh",
+  "min": [
+   -0.5802,
+   1.2612,
+   0.8739
+  ],
+  "max": [
+   -0.5698,
+   1.2732,
+   0.8805
+  ]
+ },
+ "fastener_strut_mount_right_2": {
+  "type": "mesh",
+  "min": [
+   -0.5827,
+   1.3344,
+   0.8519
+  ],
+  "max": [
+   -0.5723,
+   1.3464,
+   0.8585
+  ]
+ },
+ "fastener_strut_mount_right_3": {
+  "type": "mesh",
+  "min": [
+   -0.6451,
+   1.2264,
+   0.8519
+  ],
+  "max": [
+   -0.6347,
+   1.2384,
+   0.8585
+  ]
+ },
+ "fastener_strut_mount_right_4": {
+  "type": "mesh",
+  "min": [
+   -0.5204,
+   1.2264,
+   0.8519
+  ],
+  "max": [
+   -0.51,
+   1.2384,
+   0.8585
+  ]
+ },
+ "anchor__strut_mount_right__top": {
+  "type": "empty",
+  "loc": [
+   -0.575,
+   1.2672,
+   0.874
+  ]
+ },
+ "part_chassis_leg_right": {
+  "type": "mesh",
+  "min": [
+   0.48,
+   0.76,
+   0.265
+  ],
+  "max": [
+   0.6,
+   1.87,
+   0.56
+  ]
+ },
+ "part_bonnet_lock": {
+  "type": "mesh",
+  "min": [
+   -0.0775,
+   1.886,
+   0.675
+  ],
+  "max": [
+   0.035,
+   1.9374,
+   0.7678
+  ]
+ },
+ "fastener_bonnet_lock_1": {
+  "type": "mesh",
+  "min": [
+   -0.0302,
+   1.889,
+   0.7449
+  ],
+  "max": [
+   -0.0198,
+   1.901,
+   0.7515
+  ]
+ },
+ "fastener_bonnet_lock_2": {
+  "type": "mesh",
+  "min": [
+   0.0198,
+   1.889,
+   0.7449
+  ],
+  "max": [
+   0.0302,
+   1.901,
+   0.7515
+  ]
+ },
+ "anchor__bonnet_lock__striker": {
+  "type": "empty",
+  "loc": [
+   0.0,
+   1.895,
+   0.75
+  ]
+ },
+ "part_bonnet_release_cable": {
+  "type": "mesh",
+  "min": [
+   -0.7037,
+   0.7986,
+   0.697
+  ],
+  "max": [
+   0.0304,
+   1.908,
+   0.8185
+  ]
+ },
+ "part_vin_plate": {
+  "type": "mesh",
+  "min": [
+   0.0625,
+   1.866,
+   0.7451
+  ],
+  "max": [
+   0.1775,
+   1.926,
+   0.7466
+  ]
+ },
+ "fastener_vin_plate_1": {
+  "type": "mesh",
+  "min": [
+   0.0665,
+   1.8925,
+   0.7458
+  ],
+  "max": [
+   0.0735,
+   1.8995,
+   0.7478
+  ]
+ },
+ "fastener_vin_plate_2": {
+  "type": "mesh",
+  "min": [
+   0.1665,
+   1.8925,
+   0.7458
+  ],
+  "max": [
+   0.1735,
+   1.8995,
+   0.7478
+  ]
+ },
+ "part_caution_label": {
+  "type": "mesh",
+  "min": [
+   0.205,
+   1.8585,
+   0.745
+  ],
+  "max": [
+   0.335,
+   1.9335,
+   0.7465
+  ]
+ },
+ "part_service_label": {
+  "type": "mesh",
+  "min": [
+   -0.3325,
+   1.871,
+   0.745
+  ],
+  "max": [
+   -0.2475,
+   1.921,
+   0.746
+  ]
+ },
+ "part_battery": {
+  "type": "mesh",
+  "min": [
+   -0.5388,
+   1.499,
+   0.555
+  ],
+  "max": [
+   -0.359,
+   1.743,
+   0.763
+  ]
+ },
+ "anchor__battery__pos": {
+  "type": "empty",
+  "loc": [
+   -0.508,
+   1.532,
+   0.763
+  ]
+ },
+ "anchor__battery__neg": {
+  "type": "empty",
+  "loc": [
+   -0.508,
+   1.708,
+   0.763
+  ]
+ },
+ "fastener_battery_1": {
+  "type": "mesh",
+  "min": [
+   -0.366,
+   1.521,
+   0.561
+  ],
+  "max": [
+   -0.346,
+   1.721,
+   0.573
+  ]
+ },
+ "fastener_battery_2": {
+  "type": "mesh",
+  "min": [
+   -0.3532,
+   1.615,
+   0.5729
+  ],
+  "max": [
+   -0.3428,
+   1.627,
+   0.5795
+  ]
+ },
+ "part_battery_tray": {
+  "type": "mesh",
+  "min": [
+   -0.556,
+   1.485,
+   0.385
+  ],
+  "max": [
+   -0.337,
+   1.815,
+   0.645
+  ]
+ },
+ "fastener_battery_tray_1": {
+  "type": "mesh",
+  "min": [
+   -0.5502,
+   1.514,
+   0.5549
+  ],
+  "max": [
+   -0.5398,
+   1.526,
+   0.5615
+  ]
+ },
+ "fastener_battery_tray_2": {
+  "type": "mesh",
+  "min": [
+   -0.5502,
+   1.716,
+   0.5549
+  ],
+  "max": [
+   -0.5398,
+   1.728,
+   0.5615
+  ]
+ },
+ "part_battery_terminal_pos": {
+  "type": "mesh",
+  "min": [
+   -0.5602,
+   1.4986,
+   0.7483
+  ],
+  "max": [
+   -0.494,
+   1.546,
+   0.7716
+  ]
+ },
+ "fastener_battery_terminal_pos_1": {
+  "type": "mesh",
+  "min": [
+   -0.5073,
+   1.5489,
+   0.752
+  ],
+  "max": [
+   -0.4987,
+   1.5545,
+   0.762
+  ]
+ },
+ "part_battery_terminal_neg": {
+  "type": "mesh",
+  "min": [
+   -0.543,
+   1.694,
+   0.749
+  ],
+  "max": [
+   -0.494,
+   1.722,
+   0.765
+  ]
+ },
+ "fastener_battery_terminal_neg_1": {
+  "type": "mesh",
+  "min": [
+   -0.5073,
+   1.7249,
+   0.752
+  ],
+  "max": [
+   -0.4987,
+   1.7305,
+   0.762
+  ]
+ },
+ "wire_battery_pos_1": {
+  "type": "mesh",
+  "min": [
+   -0.5584,
+   1.0816,
+   0.7511
+  ],
+  "max": [
+   -0.4423,
+   1.5353,
+   0.8165
+  ]
+ },
+ "wire_battery_pos_2": {
+  "type": "mesh",
+  "min": [
+   -0.5452,
+   1.1885,
+   0.4464
+  ],
+  "max": [
+   0.0206,
+   1.5345,
+   0.764
+  ]
+ },
+ "anchor__battery__starter_cable_end": {
+  "type": "empty",
+  "loc": [
+   0.016,
+   1.205,
+   0.452
+  ]
+ },
+ "wire_battery_neg_1": {
+  "type": "mesh",
+  "min": [
+   -0.704,
+   1.7027,
+   0.6137
+  ],
+  "max": [
+   -0.5325,
+   1.7669,
+   0.7619
+  ]
+ },
+ "gnd_bolt_body": {
+  "type": "mesh",
+  "min": [
+   -0.718,
+   1.7131,
+   0.612
+  ],
+  "max": [
+   -0.706,
+   1.7269,
+   0.628
+  ]
+ },
+ "anchor__battery__gnd_body": {
+  "type": "empty",
+  "loc": [
+   -0.712,
+   1.72,
+   0.62
+  ]
+ },
+ "anchor__body__gnd_e1": {
+  "type": "empty",
+  "loc": [
+   -0.712,
+   1.72,
+   0.62
+  ]
+ },
+ "wire_battery_neg_2": {
+  "type": "mesh",
+  "min": [
+   -0.5696,
+   1.5249,
+   0.4947
+  ],
+  "max": [
+   -0.1259,
+   1.7715,
+   0.76
+  ]
+ },
+ "anchor__battery__engine_gnd_end": {
+  "type": "empty",
+  "loc": [
+   -0.13,
+   1.53,
+   0.5
+  ]
+ },
+ "part_fuse_box_engine": {
+  "type": "mesh",
+  "min": [
+   -0.545,
+   0.955,
+   0.655
+  ],
+  "max": [
+   -0.435,
+   1.085,
+   0.845
+  ]
+ },
+ "fastener_fuse_box_engine_1": {
+  "type": "mesh",
+  "min": [
+   -0.5555,
+   0.9648,
+   0.769
+  ],
+  "max": [
+   -0.5489,
+   0.9752,
+   0.781
+  ]
+ },
+ "fastener_fuse_box_engine_2": {
+  "type": "mesh",
+  "min": [
+   -0.5555,
+   1.0648,
+   0.769
+  ],
+  "max": [
+   -0.5489,
+   1.0752,
+   0.781
+  ]
+ },
+ "part_fuse_box_engine_lid": {
+  "type": "mesh",
+  "min": [
+   -0.548,
+   0.952,
+   0.844
+  ],
+  "max": [
+   -0.432,
+   1.088,
+   0.874
+  ]
+ },
+ "fastener_fuse_box_engine_lid_1": {
+  "type": "mesh",
+  "min": [
+   -0.434,
+   1.01,
+   0.84
+  ],
+  "max": [
+   -0.428,
+   1.03,
+   0.86
+  ]
+ },
+ "fastener_fuse_box_engine_lid_2": {
+  "type": "mesh",
+  "min": [
+   -0.552,
+   1.01,
+   0.84
+  ],
+  "max": [
+   -0.546,
+   1.03,
+   0.86
+  ]
+ },
+ "anchor__fuse_box_engine__in": {
+  "type": "empty",
+  "loc": [
+   -0.49,
+   1.085,
+   0.785
+  ]
+ },
+ "part_fuse_f1": {
+  "type": "mesh",
+  "min": [
+   -0.5045,
+   0.9625,
+   0.819
+  ],
+  "max": [
+   -0.4755,
+   0.9715,
+   0.853
+  ]
+ },
+ "anchor__fuse_box_engine__f1": {
+  "type": "empty",
+  "loc": [
+   -0.49,
+   0.967,
+   0.854
+  ]
+ },
+ "part_fuse_f2": {
+  "type": "mesh",
+  "min": [
+   -0.5045,
+   0.9777,
+   0.819
+  ],
+  "max": [
+   -0.4755,
+   0.9867,
+   0.853
+  ]
+ },
+ "anchor__fuse_box_engine__f2": {
+  "type": "empty",
+  "loc": [
+   -0.49,
+   0.9822,
+   0.854
+  ]
+ },
+ "part_fuse_f3": {
+  "type": "mesh",
+  "min": [
+   -0.5045,
+   0.9929,
+   0.819
+  ],
+  "max": [
+   -0.4755,
+   1.0019,
+   0.853
+  ]
+ },
+ "anchor__fuse_box_engine__f3": {
+  "type": "empty",
+  "loc": [
+   -0.49,
+   0.9974,
+   0.854
+  ]
+ },
+ "part_fuse_f4": {
+  "type": "mesh",
+  "min": [
+   -0.5045,
+   1.0081,
+   0.819
+  ],
+  "max": [
+   -0.4755,
+   1.0171,
+   0.853
+  ]
+ },
+ "anchor__fuse_box_engine__f4": {
+  "type": "empty",
+  "loc": [
+   -0.49,
+   1.0126,
+   0.854
+  ]
+ },
+ "part_fuse_f5": {
+  "type": "mesh",
+  "min": [
+   -0.5045,
+   1.0233,
+   0.819
+  ],
+  "max": [
+   -0.4755,
+   1.0323,
+   0.853
+  ]
+ },
+ "anchor__fuse_box_engine__f5": {
+  "type": "empty",
+  "loc": [
+   -0.49,
+   1.0278,
+   0.854
+  ]
+ },
+ "part_fuse_f6": {
+  "type": "mesh",
+  "min": [
+   -0.5045,
+   1.0385,
+   0.819
+  ],
+  "max": [
+   -0.4755,
+   1.0475,
+   0.853
+  ]
+ },
+ "anchor__fuse_box_engine__f6": {
+  "type": "empty",
+  "loc": [
+   -0.49,
+   1.043,
+   0.854
+  ]
+ },
+ "part_fuse_f7": {
+  "type": "mesh",
+  "min": [
+   -0.5045,
+   1.0537,
+   0.819
+  ],
+  "max": [
+   -0.4755,
+   1.0627,
+   0.853
+  ]
+ },
+ "anchor__fuse_box_engine__f7": {
+  "type": "empty",
+  "loc": [
+   -0.49,
+   1.0582,
+   0.854
+  ]
+ },
+ "part_fuse_f8": {
+  "type": "mesh",
+  "min": [
+   -0.5045,
+   1.0689,
+   0.819
+  ],
+  "max": [
+   -0.4755,
+   1.0779,
+   0.853
+  ]
+ },
+ "anchor__fuse_box_engine__f8": {
+  "type": "empty",
+  "loc": [
+   -0.49,
+   1.0734,
+   0.854
+  ]
+ },
+ "anchor__fuse_box_engine__f9": {
+  "type": "empty",
+  "loc": [
+   -0.49,
+   1.081,
+   0.841
+  ]
+ },
+ "part_relay_box": {
+  "type": "mesh",
+  "min": [
+   -0.42,
+   0.96,
+   0.765
+  ],
+  "max": [
+   -0.3,
+   1.079,
+   0.85
+  ]
+ },
+ "fastener_relay_box_1": {
+  "type": "mesh",
+  "min": [
+   -0.2961,
+   1.0073,
+   0.779
+  ],
+  "max": [
+   -0.2895,
+   1.0177,
+   0.791
+  ]
+ },
+ "part_relay_box_lid": {
+  "type": "mesh",
+  "min": [
+   -0.423,
+   0.957,
+   0.849
+  ],
+  "max": [
+   -0.297,
+   1.068,
+   0.877
+  ]
+ },
+ "fastener_relay_box_lid_1": {
+  "type": "mesh",
+  "min": [
+   -0.37,
+   1.066,
+   0.844
+  ],
+  "max": [
+   -0.35,
+   1.072,
+   0.864
+  ]
+ },
+ "fastener_relay_box_lid_2": {
+  "type": "mesh",
+  "min": [
+   -0.37,
+   0.953,
+   0.844
+  ],
+  "max": [
+   -0.35,
+   0.959,
+   0.864
+  ]
+ },
+ "part_relay_pos2": {
+  "type": "mesh",
+  "min": [
+   -0.402,
+   0.9795,
+   0.827
+  ],
+  "max": [
+   -0.378,
+   1.0055,
+   0.853
+  ]
+ },
+ "anchor__relay_box__pos2": {
+  "type": "empty",
+  "loc": [
+   -0.39,
+   0.9925,
+   0.854
+  ]
+ },
+ "part_relay_fuel_pump_relay": {
+  "type": "mesh",
+  "min": [
+   -0.372,
+   0.9795,
+   0.827
+  ],
+  "max": [
+   -0.348,
+   1.0055,
+   0.853
+  ]
+ },
+ "anchor__relay_box__fuel_pump_relay": {
+  "type": "empty",
+  "loc": [
+   -0.36,
+   0.9925,
+   0.854
+  ]
+ },
+ "rb_socket_pos4": {
+  "type": "mesh",
+  "min": [
+   -0.342,
+   0.9795,
+   0.837
+  ],
+  "max": [
+   -0.318,
+   1.0055,
+   0.839
+  ]
+ },
+ "anchor__relay_box__pos4": {
+  "type": "empty",
+  "loc": [
+   -0.33,
+   0.9925,
+   0.84
+  ]
+ },
+ "rb_socket_pos5": {
+  "type": "mesh",
+  "min": [
+   -0.402,
+   1.0195,
+   0.837
+  ],
+  "max": [
+   -0.378,
+   1.0455,
+   0.839
+  ]
+ },
+ "anchor__relay_box__pos5": {
+  "type": "empty",
+  "loc": [
+   -0.39,
+   1.0325,
+   0.84
+  ]
+ },
+ "part_relay_pos6": {
+  "type": "mesh",
+  "min": [
+   -0.372,
+   1.0195,
+   0.827
+  ],
+  "max": [
+   -0.348,
+   1.0455,
+   0.853
+  ]
+ },
+ "anchor__relay_box__pos6": {
+  "type": "empty",
+  "loc": [
+   -0.36,
+   1.0325,
+   0.854
+  ]
+ },
+ "rb_socket_pos7": {
+  "type": "mesh",
+  "min": [
+   -0.342,
+   1.0195,
+   0.837
+  ],
+  "max": [
+   -0.318,
+   1.0455,
+   0.839
+  ]
+ },
+ "anchor__relay_box__pos7": {
+  "type": "empty",
+  "loc": [
+   -0.33,
+   1.0325,
+   0.84
+  ]
+ },
+ "part_junction_box_front": {
+  "type": "mesh",
+  "min": [
+   -0.61,
+   1.76,
+   0.56
+  ],
+  "max": [
+   -0.49,
+   1.81,
+   0.62
+  ]
+ },
+ "fastener_junction_box_front_1": {
+  "type": "mesh",
+  "min": [
+   -0.56,
+   1.809,
+   0.6075
+  ],
+  "max": [
+   -0.54,
+   1.815,
+   0.6225
+  ]
+ },
+ "anchor__junction_box_front__in": {
+  "type": "empty",
+  "loc": [
+   -0.55,
+   1.76,
+   0.59
+  ]
+ },
+ "wire_harness_front_left": {
+  "type": "mesh",
+  "min": [
+   -0.6384,
+   0.9864,
+   0.6043
+  ],
+  "max": [
+   -0.3896,
+   1.7964,
+   0.7735
+  ]
+ },
+ "wire_harness_front_cross": {
+  "type": "mesh",
+  "min": [
+   -0.6052,
+   1.7811,
+   0.5768
+  ],
+  "max": [
+   0.5655,
+   1.8959,
+   0.713
+  ]
+ },
+ "wire_harness_fan": {
+  "type": "mesh",
+  "min": [
+   -0.3704,
+   1.0562,
+   0.5421
+  ],
+  "max": [
+   -0.1908,
+   1.8447,
+   0.7733
+  ]
+ },
+ "wire_harness_engine": {
+  "type": "mesh",
+  "min": [
+   -0.4296,
+   0.8065,
+   0.6892
+  ],
+  "max": [
+   0.002,
+   1.2309,
+   0.7545
+  ]
+ },
+ "wire_harness_battery_front": {
+  "type": "mesh",
+  "min": [
+   -0.5703,
+   1.0681,
+   0.5791
+  ],
+  "max": [
+   -0.4561,
+   1.7654,
+   0.7704
+  ]
+ },
+ "anchor__wire_harness_engine__engine_end": {
+  "type": "empty",
+  "loc": [
+   0.0,
+   1.22,
+   0.7
+  ]
+ },
+ "anchor__wire_harness_engine__firewall": {
+  "type": "empty",
+  "loc": [
+   -0.42,
+   0.81,
+   0.7
+  ]
+ },
+ "part_radiator": {
+  "type": "mesh",
+  "min": [
+   -0.45,
+   1.853,
+   0.2825
+  ],
+  "max": [
+   0.43,
+   1.9295,
+   0.688
+  ]
+ },
+ "fastener_radiator_1": {
+  "type": "mesh",
+  "min": [
+   -0.41,
+   1.892,
+   0.674
+  ],
+  "max": [
+   -0.38,
+   1.922,
+   0.686
+  ]
+ },
+ "fastener_radiator_2": {
+  "type": "mesh",
+  "min": [
+   0.38,
+   1.892,
+   0.674
+  ],
+  "max": [
+   0.41,
+   1.922,
+   0.686
+  ]
+ },
+ "anchor__radiator__in": {
+  "type": "empty",
+  "loc": [
+   0.4,
+   1.875,
+   0.555
+  ]
+ },
+ "anchor__radiator__out": {
+  "type": "empty",
+  "loc": [
+   0.405,
+   1.853,
+   0.34
+  ]
+ },
+ "anchor__radiator__vent": {
+  "type": "empty",
+  "loc": [
+   -0.4,
+   1.9,
+   0.69
+  ]
+ },
+ "anchor__radiator__atf_in": {
+  "type": "empty",
+  "loc": [
+   -0.45,
+   1.9,
+   0.45
+  ]
+ },
+ "anchor__radiator__atf_out": {
+  "type": "empty",
+  "loc": [
+   -0.45,
+   1.9,
+   0.39
+  ]
+ },
+ "part_fan_shroud": {
+  "type": "mesh",
+  "min": [
+   -0.36,
+   1.8288,
+   0.3
+  ],
+  "max": [
+   0.36,
+   1.878,
+   0.66
+  ]
+ },
+ "part_fan_resistor": {
+  "type": "mesh",
+  "min": [
+   0.225,
+   1.856,
+   0.605
+  ],
+  "max": [
+   0.275,
+   1.876,
+   0.635
+  ]
+ },
+ "part_cooling_fan": {
+  "type": "empty",
+  "loc": [
+   -0.06,
+   1.852,
+   0.48
+  ]
+ },
+ "fan_motor_body": {
+  "type": "mesh",
+  "min": [
+   -0.105,
+   1.785,
+   0.435
+  ],
+  "max": [
+   0.0,
+   1.845,
+   0.525
+  ]
+ },
+ "rotor_cooling_fan": {
+  "type": "mesh",
+  "min": [
+   -0.215,
+   1.8405,
+   0.3185
+  ],
+  "max": [
+   0.1,
+   1.8755,
+   0.6415
+  ]
+ },
+ "fastener_cooling_fan_1": {
+  "type": "mesh",
+  "min": [
+   -0.3352,
+   1.8645,
+   0.634
+  ],
+  "max": [
+   -0.3248,
+   1.8711,
+   0.646
+  ]
+ },
+ "fastener_cooling_fan_2": {
+  "type": "mesh",
+  "min": [
+   0.3248,
+   1.8645,
+   0.634
+  ],
+  "max": [
+   0.3352,
+   1.8711,
+   0.646
+  ]
+ },
+ "anchor__radiator_fan__motor": {
+  "type": "empty",
+  "loc": [
+   -0.01,
+   1.8,
+   0.5
+  ]
+ },
+ "anchor__radiator_fan__gnd": {
+  "type": "empty",
+  "loc": [
+   -0.01,
+   1.8,
+   0.485
+  ]
+ },
+ "part_fan_control_unit": {
+  "type": "mesh",
+  "min": [
+   -0.44,
+   1.96,
+   0.465
+  ],
+  "max": [
+   -0.36,
+   2.0025,
+   0.55
+  ]
+ },
+ "fastener_fan_control_unit_1": {
+  "type": "mesh",
+  "min": [
+   -0.4352,
+   1.9705,
+   0.494
+  ],
+  "max": [
+   -0.4248,
+   1.9771,
+   0.506
+  ]
+ },
+ "anchor__fan_control_unit__conn": {
+  "type": "empty",
+  "loc": [
+   -0.4,
+   1.96,
+   0.54
+  ]
+ },
+ "part_radiator_hose_lower": {
+  "type": "mesh",
+  "min": [
+   0.2905,
+   1.1852,
+   0.2753
+  ],
+  "max": [
+   0.4706,
+   1.8673,
+   0.4871
+  ]
+ },
+ "anchor__radiator_hose_lower__engine_end": {
+  "type": "empty",
+  "loc": [
+   0.3,
+   1.2,
+   0.47
+  ]
+ },
+ "anchor__radiator_hose_lower__radiator_end": {
+  "type": "empty",
+  "loc": [
+   0.405,
+   1.853,
+   0.34
+  ]
+ },
+ "part_coolant_tank": {
+  "type": "mesh",
+  "min": [
+   -0.69,
+   1.385,
+   0.6096
+  ],
+  "max": [
+   -0.5445,
+   1.62,
+   0.824
+  ]
+ },
+ "fastener_coolant_tank_1": {
+  "type": "mesh",
+  "min": [
+   -0.6965,
+   1.4548,
+   0.739
+  ],
+  "max": [
+   -0.6899,
+   1.4652,
+   0.751
+  ]
+ },
+ "part_coolant_tank_cap": {
+  "type": "mesh",
+  "min": [
+   -0.659,
+   1.386,
+   0.824
+  ],
+  "max": [
+   -0.591,
+   1.454,
+   0.846
+  ]
+ },
+ "anchor__expansion_tank__cap": {
+  "type": "empty",
+  "loc": [
+   -0.625,
+   1.42,
+   0.847
+  ]
+ },
+ "anchor__expansion_tank__out": {
+  "type": "empty",
+  "loc": [
+   -0.64,
+   1.62,
+   0.625
+  ]
+ },
+ "anchor__expansion_tank__vent_in": {
+  "type": "empty",
+  "loc": [
+   -0.545,
+   1.41,
+   0.785
+  ]
+ },
+ "anchor__expansion_tank__vent_radiator": {
+  "type": "empty",
+  "loc": [
+   -0.61,
+   1.62,
+   0.78
+  ]
+ },
+ "hose_coolant_radiator_vent": {
+  "type": "mesh",
+  "min": [
+   -0.6134,
+   1.6171,
+   0.6836
+  ],
+  "max": [
+   -0.3957,
+   1.9014,
+   0.7974
+  ]
+ },
+ "hose_coolant_engine_vent": {
+  "type": "mesh",
+  "min": [
+   -0.5444,
+   1.3345,
+   0.7345
+  ],
+  "max": [
+   -0.117,
+   1.446,
+   0.791
+  ]
+ },
+ "anchor__hose_coolant_engine_vent__engine_end": {
+  "type": "empty",
+  "loc": [
+   -0.12,
+   1.34,
+   0.74
+  ]
+ },
+ "hose_coolant_tank_feed": {
+  "type": "mesh",
+  "min": [
+   -0.6477,
+   1.6148,
+   0.2921
+  ],
+  "max": [
+   0.426,
+   1.8531,
+   0.631
+  ]
+ },
+ "anchor__hose_coolant_tank_feed__pump_side_end": {
+  "type": "empty",
+  "loc": [
+   0.42,
+   1.7,
+   0.3
+  ]
+ },
+ "part_ac_condenser": {
+  "type": "mesh",
+  "min": [
+   -0.401,
+   1.939,
+   0.295
+  ],
+  "max": [
+   0.401,
+   1.961,
+   0.645
+  ]
+ },
+ "part_ac_receiver_drier": {
+  "type": "mesh",
+  "min": [
+   0.396,
+   1.931,
+   0.38
+  ],
+  "max": [
+   0.444,
+   1.979,
+   0.56
+  ]
+ },
+ "pipe_ac_liquid": {
+  "type": "mesh",
+  "min": [
+   0.3959,
+   0.8086,
+   0.3614
+  ],
+  "max": [
+   0.4844,
+   1.9558,
+   0.7864
+  ]
+ },
+ "pipe_ac_suction": {
+  "type": "mesh",
+  "min": [
+   0.2459,
+   0.8083,
+   0.2909
+  ],
+  "max": [
+   0.4479,
+   1.6325,
+   0.7076
+  ]
+ },
+ "pipe_ac_discharge": {
+  "type": "mesh",
+  "min": [
+   0.2851,
+   1.5976,
+   0.2834
+  ],
+  "max": [
+   0.4054,
+   1.9515,
+   0.3354
+  ]
+ },
+ "anchor__ac_condenser__in": {
+  "type": "empty",
+  "loc": [
+   0.4,
+   1.95,
+   0.33
+  ]
+ },
+ "anchor__ac_condenser__out": {
+  "type": "empty",
+  "loc": [
+   0.4,
+   1.95,
+   0.4
+  ]
+ },
+ "anchor__ac_receiver_drier__out": {
+  "type": "empty",
+  "loc": [
+   0.42,
+   1.955,
+   0.38
+  ]
+ },
+ "anchor__ac_expansion_valve__in": {
+  "type": "empty",
+  "loc": [
+   0.4,
+   0.81,
+   0.74
+  ]
+ },
+ "anchor__ac_evaporator__out": {
+  "type": "empty",
+  "loc": [
+   0.36,
+   0.81,
+   0.7
+  ]
+ },
+ "part_horn": {
+  "type": "mesh",
+  "min": [
+   0.485,
+   1.903,
+   0.285
+  ],
+  "max": [
+   0.575,
+   1.94,
+   0.385
+  ]
+ },
+ "fastener_horn_1": {
+  "type": "mesh",
+  "min": [
+   0.5248,
+   1.8965,
+   0.379
+  ],
+  "max": [
+   0.5352,
+   1.9031,
+   0.391
+  ]
+ },
+ "anchor__horn__conn": {
+  "type": "empty",
+  "loc": [
+   0.55,
+   1.91,
+   0.31
+  ]
+ },
+ "anchor__horn__conn_2": {
+  "type": "empty",
+  "loc": [
+   0.51,
+   1.91,
+   0.31
+  ]
+ },
+ "part_washer_reservoir": {
+  "type": "mesh",
+  "min": [
+   -0.735,
+   1.6247,
+   0.28
+  ],
+  "max": [
+   -0.585,
+   1.89,
+   0.6946
+  ]
+ },
+ "fastener_washer_reservoir_1": {
+  "type": "mesh",
+  "min": [
+   -0.5851,
+   1.7448,
+   0.494
+  ],
+  "max": [
+   -0.5785,
+   1.7552,
+   0.506
+  ]
+ },
+ "part_washer_cap": {
+  "type": "mesh",
+  "min": [
+   -0.694,
+   1.616,
+   0.689
+  ],
+  "max": [
+   -0.646,
+   1.664,
+   0.711
+  ]
+ },
+ "part_washer_pump": {
+  "type": "mesh",
+  "min": [
+   -0.607,
+   1.854,
+   0.314
+  ],
+  "max": [
+   -0.525,
+   1.886,
+   0.37
+  ]
+ },
+ "anchor__washer_pump__conn": {
+  "type": "empty",
+  "loc": [
+   -0.53,
+   1.87,
+   0.33
+  ]
+ },
+ "anchor__washer_reservoir__pump_out": {
+  "type": "empty",
+  "loc": [
+   -0.56,
+   1.87,
+   0.37
+  ]
+ },
+ "anchor__washer_reservoir__neck": {
+  "type": "empty",
+  "loc": [
+   -0.67,
+   1.64,
+   0.71
+  ]
+ },
+ "hose_washer_front": {
+  "type": "mesh",
+  "min": [
+   -0.7117,
+   0.9516,
+   0.3679
+  ],
+  "max": [
+   -0.4493,
+   1.8678,
+   0.9813
+  ]
+ },
+ "hose_washer_rear": {
+  "type": "mesh",
+  "min": [
+   -0.7189,
+   0.8395,
+   0.3678
+  ],
+  "max": [
+   -0.5572,
+   1.8797,
+   0.8234
+  ]
+ },
+ "anchor__washer_pump__to_jets": {
+  "type": "empty",
+  "loc": [
+   -0.45,
+   0.955,
+   0.978
+  ]
+ },
+ "anchor__washer_pump__to_rear": {
+  "type": "empty",
+  "loc": [
+   -0.7,
+   0.84,
+   0.82
+  ]
+ },
+ "part_brake_servo": {
+  "type": "mesh",
+  "min": [
+   -0.336,
+   0.81,
+   0.584
+  ],
+  "max": [
+   -0.104,
+   0.94,
+   0.816
+  ]
+ },
+ "fastener_brake_servo_1": {
+  "type": "mesh",
+  "min": [
+   -0.1732,
+   0.9419,
+   0.724
+  ],
+  "max": [
+   -0.1628,
+   0.9485,
+   0.736
+  ]
+ },
+ "fastener_brake_servo_2": {
+  "type": "mesh",
+  "min": [
+   -0.2772,
+   0.9419,
+   0.724
+  ],
+  "max": [
+   -0.2668,
+   0.9485,
+   0.736
+  ]
+ },
+ "anchor__brake_servo__check_valve": {
+  "type": "empty",
+  "loc": [
+   -0.29,
+   0.97,
+   0.76
+  ]
+ },
+ "part_brake_vacuum_hose": {
+  "type": "mesh",
+  "min": [
+   -0.3017,
+   0.94,
+   0.6122
+  ],
+  "max": [
+   -0.044,
+   1.137,
+   0.8065
+  ]
+ },
+ "anchor__brake_servo__vacuum": {
+  "type": "empty",
+  "loc": [
+   -0.05,
+   1.12,
+   0.615
+  ]
+ },
+ "part_brake_master_cylinder": {
+  "type": "mesh",
+  "min": [
+   -0.27,
+   0.94,
+   0.693
+  ],
+  "max": [
+   -0.17,
+   1.12,
+   0.747
+  ]
+ },
+ "fastener_brake_master_cylinder_1": {
+  "type": "mesh",
+  "min": [
+   -0.2652,
+   0.9599,
+   0.714
+  ],
+  "max": [
+   -0.2548,
+   0.9665,
+   0.726
+  ]
+ },
+ "fastener_brake_master_cylinder_2": {
+  "type": "mesh",
+  "min": [
+   -0.1852,
+   0.9599,
+   0.714
+  ],
+  "max": [
+   -0.1748,
+   0.9665,
+   0.726
+  ]
+ },
+ "part_brake_fluid_reservoir": {
+  "type": "mesh",
+  "min": [
+   -0.275,
+   0.9825,
+   0.7575
+  ],
+  "max": [
+   -0.165,
+   1.079,
+   0.87
+  ]
+ },
+ "part_brake_fluid_cap": {
+  "type": "mesh",
+  "min": [
+   -0.228,
+   0.982,
+   0.869
+  ],
+  "max": [
+   -0.172,
+   1.038,
+   0.906
+  ]
+ },
+ "part_brake_fluid_label": {
+  "type": "mesh",
+  "min": [
+   -0.155,
+   1.005,
+   0.859
+  ],
+  "max": [
+   -0.115,
+   1.055,
+   0.861
+  ]
+ },
+ "anchor__brake_fluid_level_sensor__conn": {
+  "type": "empty",
+  "loc": [
+   -0.2,
+   1.01,
+   0.906
+  ]
+ },
+ "anchor__brake_reservoir__out": {
+  "type": "empty",
+  "loc": [
+   -0.22,
+   1.03,
+   0.757
+  ]
+ },
+ "anchor__brake_master_cylinder__out": {
+  "type": "empty",
+  "loc": [
+   -0.25,
+   1.0,
+   0.745
+  ]
+ },
+ "part_abs_unit": {
+  "type": "mesh",
+  "min": [
+   -0.425,
+   0.96,
+   0.617
+  ],
+  "max": [
+   -0.305,
+   1.115,
+   0.705
+  ]
+ },
+ "fastener_abs_unit_1": {
+  "type": "mesh",
+  "min": [
+   -0.4152,
+   1.044,
+   0.6095
+  ],
+  "max": [
+   -0.4048,
+   1.056,
+   0.6161
+  ]
+ },
+ "fastener_abs_unit_2": {
+  "type": "mesh",
+  "min": [
+   -0.3252,
+   1.044,
+   0.6095
+  ],
+  "max": [
+   -0.3148,
+   1.056,
+   0.6161
+  ]
+ },
+ "anchor__abs_unit__in": {
+  "type": "empty",
+  "loc": [
+   -0.385,
+   1.03,
+   0.705
+  ]
+ },
+ "anchor__abs_unit__in_2": {
+  "type": "empty",
+  "loc": [
+   -0.345,
+   1.03,
+   0.705
+  ]
+ },
+ "anchor__abs_unit__out": {
+  "type": "empty",
+  "loc": [
+   -0.41,
+   1.06,
+   0.705
+  ]
+ },
+ "pipe_brake_mc_1": {
+  "type": "mesh",
+  "min": [
+   -0.3865,
+   0.9954,
+   0.7032
+  ],
+  "max": [
+   -0.2492,
+   1.0323,
+   0.7636
+  ]
+ },
+ "pipe_brake_mc_2": {
+  "type": "mesh",
+  "min": [
+   -0.347,
+   1.0379,
+   0.7034
+  ],
+  "max": [
+   -0.2492,
+   1.0746,
+   0.7635
+  ]
+ },
+ "pipe_brake_fl": {
+  "type": "mesh",
+  "min": [
+   -0.6223,
+   1.0583,
+   0.4989
+  ],
+  "max": [
+   -0.4083,
+   1.252,
+   0.707
+  ]
+ },
+ "pipe_brake_fr": {
+  "type": "mesh",
+  "min": [
+   -0.3923,
+   0.8126,
+   0.4989
+  ],
+  "max": [
+   0.6221,
+   1.2522,
+   0.6368
+  ]
+ },
+ "pipe_brake_rl": {
+  "type": "mesh",
+  "min": [
+   -0.3839,
+   0.7184,
+   0.1785
+  ],
+  "max": [
+   -0.3376,
+   1.0515,
+   0.6366
+  ]
+ },
+ "pipe_brake_rr": {
+  "type": "mesh",
+  "min": [
+   -0.3739,
+   0.7184,
+   0.1785
+  ],
+  "max": [
+   -0.3276,
+   1.0515,
+   0.6366
+  ]
+ },
+ "anchor__pipe_brake_fl__wheel_end": {
+  "type": "empty",
+  "loc": [
+   -0.62,
+   1.25,
+   0.5
+  ]
+ },
+ "anchor__pipe_brake_fr__wheel_end": {
+  "type": "empty",
+  "loc": [
+   0.62,
+   1.25,
+   0.5
+  ]
+ },
+ "anchor__pipe_brake_rl__rear_end": {
+  "type": "empty",
+  "loc": [
+   -0.38,
+   0.72,
+   0.18
+  ]
+ },
+ "anchor__pipe_brake_rr__rear_end": {
+  "type": "empty",
+  "loc": [
+   -0.37,
+   0.72,
+   0.18
+  ]
+ },
+ "part_air_box": {
+  "type": "mesh",
+  "min": [
+   0.36,
+   1.4,
+   0.55
+  ],
+  "max": [
+   0.625,
+   1.76,
+   0.745
+  ]
+ },
+ "part_air_box_lid": {
+  "type": "mesh",
+  "min": [
+   0.36,
+   1.375,
+   0.745
+  ],
+  "max": [
+   0.62,
+   1.76,
+   0.835
+  ]
+ },
+ "fastener_air_box_1": {
+  "type": "mesh",
+  "min": [
+   0.62,
+   1.47,
+   0.73
+  ],
+  "max": [
+   0.626,
+   1.49,
+   0.76
+  ]
+ },
+ "fastener_air_box_2": {
+  "type": "mesh",
+  "min": [
+   0.62,
+   1.67,
+   0.73
+  ],
+  "max": [
+   0.626,
+   1.69,
+   0.76
+  ]
+ },
+ "fastener_air_box_3": {
+  "type": "mesh",
+  "min": [
+   0.43,
+   1.76,
+   0.73
+  ],
+  "max": [
+   0.45,
+   1.766,
+   0.76
+  ]
+ },
+ "fastener_air_box_4": {
+  "type": "mesh",
+  "min": [
+   0.55,
+   1.76,
+   0.73
+  ],
+  "max": [
+   0.57,
+   1.766,
+   0.76
+  ]
+ },
+ "part_air_filter_element": {
+  "type": "mesh",
+  "min": [
+   0.37,
+   1.42,
+   0.712
+  ],
+  "max": [
+   0.61,
+   1.74,
+   0.746
+  ]
+ },
+ "part_air_intake_snorkel": {
+  "type": "mesh",
+  "min": [
+   0.49,
+   1.7406,
+   0.5109
+  ],
+  "max": [
+   0.55,
+   1.933,
+   0.6077
+  ]
+ },
+ "anchor__air_intake__inlet": {
+  "type": "empty",
+  "loc": [
+   0.52,
+   1.93,
+   0.54
+  ]
+ },
+ "anchor__air_filter_box__in": {
+  "type": "empty",
+  "loc": [
+   0.52,
+   1.75,
+   0.58
+  ]
+ },
+ "anchor__air_filter_box__out": {
+  "type": "empty",
+  "loc": [
+   0.45,
+   1.375,
+   0.795
+  ]
+ },
+ "part_intake_duct": {
+  "type": "mesh",
+  "min": [
+   0.1644,
+   1.0629,
+   0.7598
+  ],
+  "max": [
+   0.4914,
+   1.3891,
+   0.8984
+  ]
+ },
+ "fastener_intake_duct_1": {
+  "type": "mesh",
+  "min": [
+   0.408,
+   1.35,
+   0.7558
+  ],
+  "max": [
+   0.492,
+   1.382,
+   0.8402
+  ]
+ },
+ "fastener_intake_duct_2": {
+  "type": "mesh",
+  "min": [
+   0.1672,
+   1.062,
+   0.818
+  ],
+  "max": [
+   0.2028,
+   1.146,
+   0.902
+  ]
+ },
+ "part_intake_resonator": {
+  "type": "mesh",
+  "min": [
+   -0.02,
+   1.0,
+   0.8
+  ],
+  "max": [
+   0.17,
+   1.16,
+   0.922
+  ]
+ },
+ "fastener_intake_resonator_1": {
+  "type": "mesh",
+  "min": [
+   -0.0152,
+   1.0035,
+   0.814
+  ],
+  "max": [
+   -0.0048,
+   1.0101,
+   0.826
+  ]
+ },
+ "anchor__resonator__in": {
+  "type": "empty",
+  "loc": [
+   0.17,
+   1.1,
+   0.86
+  ]
+ },
+ "part_intake_elbow": {
+  "type": "mesh",
+  "min": [
+   0.132,
+   1.0848,
+   0.5198
+  ],
+  "max": [
+   0.3735,
+   1.1607,
+   0.8289
+  ]
+ },
+ "fastener_intake_elbow_1": {
+  "type": "mesh",
+  "min": [
+   0.2916,
+   1.081,
+   0.5162
+  ],
+  "max": [
+   0.3084,
+   1.149,
+   0.5848
+  ]
+ },
+ "anchor__intake_duct__to_throttle": {
+  "type": "empty",
+  "loc": [
+   0.281,
+   1.115,
+   0.55
+  ]
+ },
+ "anchor__intake_duct__from_air_box": {
+  "type": "empty",
+  "loc": [
+   0.45,
+   1.375,
+   0.795
+  ]
+ },
+ "part_power_steering_pump": {
+  "type": "mesh",
+  "min": [
+   -0.49,
+   0.985,
+   0.245
+  ],
+  "max": [
+   -0.29,
+   1.075,
+   0.417
+  ]
+ },
+ "fastener_power_steering_pump_1": {
+  "type": "mesh",
+  "min": [
+   -0.4752,
+   1.024,
+   0.2509
+  ],
+  "max": [
+   -0.4648,
+   1.036,
+   0.2575
+  ]
+ },
+ "fastener_power_steering_pump_2": {
+  "type": "mesh",
+  "min": [
+   -0.3152,
+   1.024,
+   0.2509
+  ],
+  "max": [
+   -0.3048,
+   1.036,
+   0.2575
+  ]
+ },
+ "anchor__power_steering_pump__conn": {
+  "type": "empty",
+  "loc": [
+   -0.475,
+   0.985,
+   0.31
+  ]
+ },
+ "anchor__power_steering_pump__pressure_out": {
+  "type": "empty",
+  "loc": [
+   -0.3,
+   1.05,
+   0.33
+  ]
+ },
+ "pipe_power_steering_pressure": {
+  "type": "mesh",
+  "min": [
+   -0.3009,
+   1.0398,
+   0.3194
+  ],
+  "max": [
+   -0.1778,
+   1.1275,
+   0.3423
+  ]
+ },
+ "hose_power_steering_return": {
+  "type": "mesh",
+  "min": [
+   -0.4027,
+   0.9835,
+   0.3392
+  ],
+  "max": [
+   -0.2295,
+   1.0836,
+   0.396
+  ]
+ },
+ "anchor__power_steering_pump__to_rack": {
+  "type": "empty",
+  "loc": [
+   -0.207,
+   1.124,
+   0.323
+  ]
+ },
+ "part_headlamp_left": {
+  "type": "mesh",
+  "min": [
+   -0.755,
+   1.557,
+   0.6415
+  ],
+  "max": [
+   -0.3427,
+   1.9993,
+   0.7688
+  ]
+ },
+ "fastener_headlamp_left_1": {
+  "type": "mesh",
+  "min": [
+   -0.4552,
+   1.8206,
+   0.684
+  ],
+  "max": [
+   -0.4448,
+   1.8272,
+   0.696
+  ]
+ },
+ "fastener_headlamp_left_2": {
+  "type": "mesh",
+  "min": [
+   -0.6252,
+   1.7563,
+   0.714
+  ],
+  "max": [
+   -0.6148,
+   1.7629,
+   0.726
+  ]
+ },
+ "fastener_headlamp_left_3": {
+  "type": "mesh",
+  "min": [
+   -0.7452,
+   1.6456,
+   0.694
+  ],
+  "max": [
+   -0.7348,
+   1.6522,
+   0.706
+  ]
+ },
+ "lamp_headlamp_left_low": {
+  "type": "mesh",
+  "min": [
+   -0.6617,
+   1.8517,
+   0.6849
+  ],
+  "max": [
+   -0.5992,
+   1.9033,
+   0.7517
+  ]
+ },
+ "lamp_headlamp_left_high": {
+  "type": "mesh",
+  "min": [
+   -0.5276,
+   1.9354,
+   0.6788
+  ],
+  "max": [
+   -0.467,
+   1.9649,
+   0.7399
+  ]
+ },
+ "lamp_indicator_front_left": {
+  "type": "mesh",
+  "min": [
+   -0.73,
+   1.7748,
+   0.6838
+  ],
+  "max": [
+   -0.7064,
+   1.8094,
+   0.7197
+  ]
+ },
+ "lamp_side_front_left": {
+  "type": "mesh",
+  "min": [
+   -0.5922,
+   1.915,
+   0.6757
+  ],
+  "max": [
+   -0.5704,
+   1.9287,
+   0.6986
+  ]
+ },
+ "part_headlamp_cap_low_left": {
+  "type": "mesh",
+  "min": [
+   -0.671,
+   1.728,
+   0.686
+  ],
+  "max": [
+   -0.599,
+   1.749,
+   0.758
+  ]
+ },
+ "fastener_headlamp_cap_low_left_1": {
+  "type": "mesh",
+  "min": [
+   -0.641,
+   1.75,
+   0.759
+  ],
+  "max": [
+   -0.629,
+   1.756,
+   0.765
+  ]
+ },
+ "fastener_headlamp_cap_low_left_2": {
+  "type": "mesh",
+  "min": [
+   -0.641,
+   1.75,
+   0.679
+  ],
+  "max": [
+   -0.629,
+   1.756,
+   0.685
+  ]
+ },
+ "part_bulb_low_left": {
+  "type": "mesh",
+  "min": [
+   -0.6485,
+   1.743,
+   0.7085
+  ],
+  "max": [
+   -0.6215,
+   1.7945,
+   0.7355
+  ]
+ },
+ "fastener_bulb_low_left_1": {
+  "type": "mesh",
+  "min": [
+   -0.65,
+   1.7529,
+   0.7069
+  ],
+  "max": [
+   -0.6197,
+   1.7666,
+   0.7373
+  ]
+ },
+ "anchor__headlamp_left__low_beam": {
+  "type": "empty",
+  "loc": [
+   -0.635,
+   1.776,
+   0.722
+  ]
+ },
+ "part_headlamp_plug_low_left": {
+  "type": "mesh",
+  "min": [
+   -0.646,
+   1.6761,
+   0.6598
+  ],
+  "max": [
+   -0.5931,
+   1.735,
+   0.726
+  ]
+ },
+ "anchor__headlamp_left__low_plug": {
+  "type": "empty",
+  "loc": [
+   -0.635,
+   1.711,
+   0.718
+  ]
+ },
+ "part_headlamp_cap_high_left": {
+  "type": "mesh",
+  "min": [
+   -0.532,
+   1.7856,
+   0.68
+  ],
+  "max": [
+   -0.468,
+   1.8066,
+   0.744
+  ]
+ },
+ "fastener_headlamp_cap_high_left_1": {
+  "type": "mesh",
+  "min": [
+   -0.506,
+   1.8076,
+   0.745
+  ],
+  "max": [
+   -0.494,
+   1.8136,
+   0.751
+  ]
+ },
+ "fastener_headlamp_cap_high_left_2": {
+  "type": "mesh",
+  "min": [
+   -0.506,
+   1.8076,
+   0.673
+  ],
+  "max": [
+   -0.494,
+   1.8136,
+   0.679
+  ]
+ },
+ "part_bulb_high_left": {
+  "type": "mesh",
+  "min": [
+   -0.5135,
+   1.8006,
+   0.6985
+  ],
+  "max": [
+   -0.4865,
+   1.8521,
+   0.7255
+  ]
+ },
+ "fastener_bulb_high_left_1": {
+  "type": "mesh",
+  "min": [
+   -0.515,
+   1.8106,
+   0.6969
+  ],
+  "max": [
+   -0.4847,
+   1.8243,
+   0.7273
+  ]
+ },
+ "anchor__headlamp_left__high_beam": {
+  "type": "empty",
+  "loc": [
+   -0.5,
+   1.8336,
+   0.712
+  ]
+ },
+ "part_headlamp_plug_high_left": {
+  "type": "mesh",
+  "min": [
+   -0.511,
+   1.7337,
+   0.6498
+  ],
+  "max": [
+   -0.4581,
+   1.7926,
+   0.716
+  ]
+ },
+ "anchor__headlamp_left__high_plug": {
+  "type": "empty",
+  "loc": [
+   -0.5,
+   1.7686,
+   0.708
+  ]
+ },
+ "part_bulb_holder_side_left": {
+  "type": "mesh",
+  "min": [
+   -0.5993,
+   1.7782,
+   0.679
+  ],
+  "max": [
+   -0.5707,
+   1.7982,
+   0.701
+  ]
+ },
+ "part_bulb_side_left": {
+  "type": "mesh",
+  "min": [
+   -0.5895,
+   1.7992,
+   0.6855
+  ],
+  "max": [
+   -0.5805,
+   1.8172,
+   0.6945
+  ]
+ },
+ "anchor__headlamp_left__side_light": {
+  "type": "empty",
+  "loc": [
+   -0.585,
+   1.8102,
+   0.69
+  ]
+ },
+ "part_bulb_holder_indicator_left": {
+  "type": "mesh",
+  "min": [
+   -0.7458,
+   1.6623,
+   0.689
+  ],
+  "max": [
+   -0.7042,
+   1.6823,
+   0.721
+  ]
+ },
+ "part_bulb_indicator_left": {
+  "type": "mesh",
+  "min": [
+   -0.7373,
+   1.6793,
+   0.6925
+  ],
+  "max": [
+   -0.7127,
+   1.7163,
+   0.7175
+  ]
+ },
+ "anchor__headlamp_left__indicator": {
+  "type": "empty",
+  "loc": [
+   -0.725,
+   1.6943,
+   0.705
+  ]
+ },
+ "part_headlamp_motor_left": {
+  "type": "mesh",
+  "min": [
+   -0.5787,
+   1.7582,
+   0.661
+  ],
+  "max": [
+   -0.5413,
+   1.8157,
+   0.699
+  ]
+ },
+ "fastener_headlamp_motor_left_1": {
+  "type": "mesh",
+  "min": [
+   -0.5435,
+   1.8069,
+   0.676
+  ],
+  "max": [
+   -0.5365,
+   1.8113,
+   0.684
+  ]
+ },
+ "anchor__headlamp_left__range_motor": {
+  "type": "empty",
+  "loc": [
+   -0.56,
+   1.7592,
+   0.688
+  ]
+ },
+ "anchor__headlamp_left__gnd": {
+  "type": "empty",
+  "loc": [
+   -0.57,
+   1.7241,
+   0.66
+  ]
+ },
+ "anchor__headlamp_left__connector": {
+  "type": "empty",
+  "loc": [
+   -0.57,
+   1.7241,
+   0.66
+  ]
+ },
+ "part_headlamp_right": {
+  "type": "mesh",
+  "min": [
+   0.3427,
+   1.557,
+   0.6415
+  ],
+  "max": [
+   0.755,
+   1.9993,
+   0.7688
+  ]
+ },
+ "fastener_headlamp_right_1": {
+  "type": "mesh",
+  "min": [
+   0.4448,
+   1.8206,
+   0.684
+  ],
+  "max": [
+   0.4552,
+   1.8272,
+   0.696
+  ]
+ },
+ "fastener_headlamp_right_2": {
+  "type": "mesh",
+  "min": [
+   0.6148,
+   1.7563,
+   0.714
+  ],
+  "max": [
+   0.6252,
+   1.7629,
+   0.726
+  ]
+ },
+ "fastener_headlamp_right_3": {
+  "type": "mesh",
+  "min": [
+   0.7348,
+   1.6456,
+   0.694
+  ],
+  "max": [
+   0.7452,
+   1.6522,
+   0.706
+  ]
+ },
+ "lamp_headlamp_right_low": {
+  "type": "mesh",
+  "min": [
+   0.5992,
+   1.8517,
+   0.6849
+  ],
+  "max": [
+   0.6617,
+   1.9033,
+   0.7517
+  ]
+ },
+ "lamp_headlamp_right_high": {
+  "type": "mesh",
+  "min": [
+   0.467,
+   1.9354,
+   0.6788
+  ],
+  "max": [
+   0.5276,
+   1.9649,
+   0.7399
+  ]
+ },
+ "lamp_indicator_front_right": {
+  "type": "mesh",
+  "min": [
+   0.7064,
+   1.7748,
+   0.6838
+  ],
+  "max": [
+   0.73,
+   1.8094,
+   0.7197
+  ]
+ },
+ "lamp_side_front_right": {
+  "type": "mesh",
+  "min": [
+   0.5704,
+   1.915,
+   0.6757
+  ],
+  "max": [
+   0.5922,
+   1.9287,
+   0.6986
+  ]
+ },
+ "part_headlamp_cap_low_right": {
+  "type": "mesh",
+  "min": [
+   0.599,
+   1.728,
+   0.686
+  ],
+  "max": [
+   0.671,
+   1.749,
+   0.758
+  ]
+ },
+ "fastener_headlamp_cap_low_right_1": {
+  "type": "mesh",
+  "min": [
+   0.629,
+   1.75,
+   0.759
+  ],
+  "max": [
+   0.641,
+   1.756,
+   0.765
+  ]
+ },
+ "fastener_headlamp_cap_low_right_2": {
+  "type": "mesh",
+  "min": [
+   0.629,
+   1.75,
+   0.679
+  ],
+  "max": [
+   0.641,
+   1.756,
+   0.685
+  ]
+ },
+ "part_bulb_low_right": {
+  "type": "mesh",
+  "min": [
+   0.6215,
+   1.743,
+   0.7085
+  ],
+  "max": [
+   0.6485,
+   1.7945,
+   0.7355
+  ]
+ },
+ "fastener_bulb_low_right_1": {
+  "type": "mesh",
+  "min": [
+   0.62,
+   1.7529,
+   0.7069
+  ],
+  "max": [
+   0.6503,
+   1.7666,
+   0.7373
+  ]
+ },
+ "anchor__headlamp_right__low_beam": {
+  "type": "empty",
+  "loc": [
+   0.635,
+   1.776,
+   0.722
+  ]
+ },
+ "part_headlamp_plug_low_right": {
+  "type": "mesh",
+  "min": [
+   0.5931,
+   1.6761,
+   0.6598
+  ],
+  "max": [
+   0.646,
+   1.735,
+   0.726
+  ]
+ },
+ "anchor__headlamp_right__low_plug": {
+  "type": "empty",
+  "loc": [
+   0.635,
+   1.711,
+   0.718
+  ]
+ },
+ "part_headlamp_cap_high_right": {
+  "type": "mesh",
+  "min": [
+   0.468,
+   1.7856,
+   0.68
+  ],
+  "max": [
+   0.532,
+   1.8066,
+   0.744
+  ]
+ },
+ "fastener_headlamp_cap_high_right_1": {
+  "type": "mesh",
+  "min": [
+   0.494,
+   1.8076,
+   0.745
+  ],
+  "max": [
+   0.506,
+   1.8136,
+   0.751
+  ]
+ },
+ "fastener_headlamp_cap_high_right_2": {
+  "type": "mesh",
+  "min": [
+   0.494,
+   1.8076,
+   0.673
+  ],
+  "max": [
+   0.506,
+   1.8136,
+   0.679
+  ]
+ },
+ "part_bulb_high_right": {
+  "type": "mesh",
+  "min": [
+   0.4865,
+   1.8006,
+   0.6985
+  ],
+  "max": [
+   0.5135,
+   1.8521,
+   0.7255
+  ]
+ },
+ "fastener_bulb_high_right_1": {
+  "type": "mesh",
+  "min": [
+   0.485,
+   1.8106,
+   0.6969
+  ],
+  "max": [
+   0.5153,
+   1.8243,
+   0.7273
+  ]
+ },
+ "anchor__headlamp_right__high_beam": {
+  "type": "empty",
+  "loc": [
+   0.5,
+   1.8336,
+   0.712
+  ]
+ },
+ "part_headlamp_plug_high_right": {
+  "type": "mesh",
+  "min": [
+   0.4581,
+   1.7337,
+   0.6498
+  ],
+  "max": [
+   0.511,
+   1.7926,
+   0.716
+  ]
+ },
+ "anchor__headlamp_right__high_plug": {
+  "type": "empty",
+  "loc": [
+   0.5,
+   1.7686,
+   0.708
+  ]
+ },
+ "part_bulb_holder_side_right": {
+  "type": "mesh",
+  "min": [
+   0.5707,
+   1.7782,
+   0.679
+  ],
+  "max": [
+   0.5993,
+   1.7982,
+   0.701
+  ]
+ },
+ "part_bulb_side_right": {
+  "type": "mesh",
+  "min": [
+   0.5805,
+   1.7992,
+   0.6855
+  ],
+  "max": [
+   0.5895,
+   1.8172,
+   0.6945
+  ]
+ },
+ "anchor__headlamp_right__side_light": {
+  "type": "empty",
+  "loc": [
+   0.585,
+   1.8102,
+   0.69
+  ]
+ },
+ "part_bulb_holder_indicator_right": {
+  "type": "mesh",
+  "min": [
+   0.7042,
+   1.6623,
+   0.689
+  ],
+  "max": [
+   0.7458,
+   1.6823,
+   0.721
+  ]
+ },
+ "part_bulb_indicator_right": {
+  "type": "mesh",
+  "min": [
+   0.7127,
+   1.6793,
+   0.6925
+  ],
+  "max": [
+   0.7373,
+   1.7163,
+   0.7175
+  ]
+ },
+ "anchor__headlamp_right__indicator": {
+  "type": "empty",
+  "loc": [
+   0.725,
+   1.6943,
+   0.705
+  ]
+ },
+ "part_headlamp_motor_right": {
+  "type": "mesh",
+  "min": [
+   0.5413,
+   1.7582,
+   0.661
+  ],
+  "max": [
+   0.5787,
+   1.8157,
+   0.699
+  ]
+ },
+ "fastener_headlamp_motor_right_1": {
+  "type": "mesh",
+  "min": [
+   0.5765,
+   1.8069,
+   0.676
+  ],
+  "max": [
+   0.5835,
+   1.8113,
+   0.684
+  ]
+ },
+ "anchor__headlamp_right__range_motor": {
+  "type": "empty",
+  "loc": [
+   0.56,
+   1.7592,
+   0.688
+  ]
+ },
+ "anchor__headlamp_right__gnd": {
+  "type": "empty",
+  "loc": [
+   0.57,
+   1.7241,
+   0.66
+  ]
+ },
+ "anchor__headlamp_right__connector": {
+  "type": "empty",
+  "loc": [
+   0.57,
+   1.7241,
+   0.66
+  ]
+ },
+ "part_front_crossmember": {
+  "type": "mesh",
+  "min": [
+   -0.744,
+   1.574,
+   0.255
+  ],
+  "max": [
+   0.744,
+   1.9625,
+   0.7706
+  ]
+ },
+ "fastener_front_crossmember_1": {
+  "type": "mesh",
+  "min": [
+   -0.3352,
+   1.889,
+   0.7449
+  ],
+  "max": [
+   -0.3248,
+   1.901,
+   0.7515
+  ]
+ },
+ "fastener_front_crossmember_2": {
+  "type": "mesh",
+  "min": [
+   0.3248,
+   1.889,
+   0.7449
+  ],
+  "max": [
+   0.3352,
+   1.901,
+   0.7515
+  ]
+ },
+ "part_transmission": {
+  "type": "mesh",
+  "min": [
+   -0.56,
+   1.159,
+   0.202
+  ],
+  "max": [
+   -0.18,
+   1.578,
+   0.6
+  ]
+ },
+ "fastener_transmission_1": {
+  "type": "mesh",
+  "min": [
+   -0.1801,
+   1.5527,
+   0.4315
+  ],
+  "max": [
+   -0.1735,
+   1.5631,
+   0.4435
+  ]
+ },
+ "fastener_transmission_2": {
+  "type": "mesh",
+  "min": [
+   -0.1801,
+   1.424,
+   0.5394
+  ],
+  "max": [
+   -0.1735,
+   1.4344,
+   0.5514
+  ]
+ },
+ "fastener_transmission_3": {
+  "type": "mesh",
+  "min": [
+   -0.1801,
+   1.2661,
+   0.482
+  ],
+  "max": [
+   -0.1735,
+   1.2765,
+   0.494
+  ]
+ },
+ "fastener_transmission_4": {
+  "type": "mesh",
+  "min": [
+   -0.1801,
+   1.2369,
+   0.3165
+  ],
+  "max": [
+   -0.1735,
+   1.2473,
+   0.3285
+  ]
+ },
+ "fastener_transmission_5": {
+  "type": "mesh",
+  "min": [
+   -0.1801,
+   1.3656,
+   0.2086
+  ],
+  "max": [
+   -0.1735,
+   1.376,
+   0.2206
+  ]
+ },
+ "fastener_transmission_6": {
+  "type": "mesh",
+  "min": [
+   -0.1801,
+   1.5235,
+   0.266
+  ],
+  "max": [
+   -0.1735,
+   1.5339,
+   0.278
+  ]
+ },
+ "anchor__transmission__engine_flange": {
+  "type": "empty",
+  "loc": [
+   -0.18,
+   1.4,
+   0.38
+  ]
+ },
+ "anchor__transmission__atf_cooler_out": {
+  "type": "empty",
+  "loc": [
+   -0.5,
+   1.55,
+   0.42
+  ]
+ },
+ "anchor__transmission__atf_cooler_in": {
+  "type": "empty",
+  "loc": [
+   -0.47,
+   1.55,
+   0.4
+  ]
+ },
+ "anchor__transmission__drive_left": {
+  "type": "empty",
+  "loc": [
+   -0.48,
+   1.29,
+   0.3
+  ]
+ },
+ "anchor__transmission__drive_right": {
+  "type": "empty",
+  "loc": [
+   -0.19,
+   1.29,
+   0.3
+  ]
+ },
+ "anchor__transmission__selector_shaft": {
+  "type": "empty",
+  "loc": [
+   -0.45,
+   1.262,
+   0.565
+  ]
+ },
+ "anchor__selector_switch__conn": {
+  "type": "empty",
+  "loc": [
+   -0.49,
+   1.3,
+   0.575
+  ]
+ },
+ "part_transmission_mount": {
+  "type": "mesh",
+  "min": [
+   -0.56,
+   1.365,
+   0.493
+  ],
+  "max": [
+   -0.47,
+   1.435,
+   0.597
+  ]
+ },
+ "fastener_transmission_mount_1": {
+  "type": "mesh",
+  "min": [
+   -0.5402,
+   1.369,
+   0.5959
+  ],
+  "max": [
+   -0.5298,
+   1.381,
+   0.6025
+  ]
+ },
+ "fastener_transmission_mount_2": {
+  "type": "mesh",
+  "min": [
+   -0.5402,
+   1.419,
+   0.5959
+  ],
+  "max": [
+   -0.5298,
+   1.431,
+   0.6025
+  ]
+ },
+ "part_selector_lever": {
+  "type": "mesh",
+  "min": [
+   -0.461,
+   1.2394,
+   0.551
+  ],
+  "max": [
+   -0.439,
+   1.276,
+   0.6145
+  ]
+ },
+ "fastener_selector_lever_1": {
+  "type": "mesh",
+  "min": [
+   -0.4321,
+   1.2568,
+   0.559
+  ],
+  "max": [
+   -0.4255,
+   1.2672,
+   0.571
+  ]
+ },
+ "anchor__selector_lever__pin": {
+  "type": "empty",
+  "loc": [
+   -0.45,
+   1.25,
+   0.61
+  ]
+ },
+ "part_selector_cable_bush": {
+  "type": "mesh",
+  "min": [
+   -0.457,
+   1.241,
+   0.603
+  ],
+  "max": [
+   -0.439,
+   1.259,
+   0.617
+  ]
+ },
+ "part_selector_cable": {
+  "type": "mesh",
+  "min": [
+   -0.4468,
+   0.7462,
+   0.4455
+  ],
+  "max": [
+   -0.0479,
+   1.2625,
+   0.6225
+  ]
+ },
+ "fastener_selector_cable_1": {
+  "type": "mesh",
+  "min": [
+   -0.432,
+   1.241,
+   0.6093
+  ],
+  "max": [
+   -0.4288,
+   1.2589,
+   0.6201
+  ]
+ },
+ "fastener_selector_cable_2": {
+  "type": "mesh",
+  "min": [
+   -0.457,
+   1.155,
+   0.564
+  ],
+  "max": [
+   -0.423,
+   1.161,
+   0.584
+  ]
+ },
+ "anchor__selector_cable__lever_end": {
+  "type": "empty",
+  "loc": [
+   -0.438,
+   1.25,
+   0.61
+  ]
+ },
+ "anchor__selector_cable__firewall": {
+  "type": "empty",
+  "loc": [
+   -0.18,
+   0.806,
+   0.47
+  ]
+ },
+ "anchor__selector_cable__cabin_end": {
+  "type": "empty",
+  "loc": [
+   -0.05,
+   0.75,
+   0.45
+  ]
+ },
+ "part_atf_dipstick_tube": {
+  "type": "mesh",
+  "min": [
+   -0.3357,
+   1.4641,
+   0.4667
+  ],
+  "max": [
+   -0.3143,
+   1.487,
+   0.691
+  ]
+ },
+ "part_atf_dipstick": {
+  "type": "mesh",
+  "min": [
+   -0.335,
+   1.466,
+   0.685
+  ],
+  "max": [
+   -0.305,
+   1.474,
+   0.7325
+  ]
+ },
+ "anchor__atf_dipstick__handle": {
+  "type": "empty",
+  "loc": [
+   -0.32,
+   1.47,
+   0.735
+  ]
+ },
+ "pipe_atf_cooler_feed": {
+  "type": "mesh",
+  "min": [
+   -0.5042,
+   1.5498,
+   0.4143
+  ],
+  "max": [
+   -0.4469,
+   1.9028,
+   0.4549
+  ]
+ },
+ "pipe_atf_cooler_return": {
+  "type": "mesh",
+  "min": [
+   -0.4793,
+   1.5496,
+   0.3851
+  ],
+  "max": [
+   -0.446,
+   1.9011,
+   0.4042
+  ]
+ }
+}
